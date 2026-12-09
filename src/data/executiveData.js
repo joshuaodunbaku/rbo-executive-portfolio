@@ -8,69 +8,103 @@
 
 export const EXECUTIVE_PROFILE = {
   fullName: "Richard Ogundele",
-  credentials: "FIAMN",
-  displayName: "Richard Ogundele, FIAMN",
+  credentials: "FIAMN, FHSN",
+  displayName: "Richard Ogundele, FIAMN, FHSN",
+
   tagline:
-    "Agribusiness & Private-Sector Development Executive | Advancing Agricultural Value Chains, Market Systems and Strategic Partnerships",
+    "Agribusiness & Private-Sector Development Executive",
+
   shortHeadline:
-    "Advancing Agricultural Value Chains, Market Systems & Evidence-Based Investment Across Nigeria and Africa",
+    "Advancing Agricultural Value Chains, Market Systems and Private-Sector Development",
+
   experienceSpan: "Over 25 Years",
-  locations: ["Abuja, Federal Capital Territory", "Lagos, Nigeria"],
+
+  locations: [
+    "Abuja, Federal Capital Territory, Nigeria",
+    "Lagos, Nigeria",
+  ],
+
   portrait: "/images/richard-portrait.jpg",
+
   portraitAlt:
-    "Executive portrait of Richard Ogundele, Agribusiness and Private-Sector Development Executive",
-  linkedinUrl: "https://www.linkedin.com/in/richard-ogundele-b6bb0023/",
-  jmsfUrl: "https://jmsfagribusiness.com/",
+    "Richard Ogundele, Agribusiness and Private-Sector Development Executive",
+
+  linkedinUrl:
+    "https://www.linkedin.com/in/richard-ogundele-b6bb0023/",
+
+  jmsfUrl:
+    "https://jmsfagribusiness.com/",
+
   lbsNadihNewsUrl:
     "https://www.lbs.edu.ng/building-agricultural-intelligence-for-better-investment-and-food-systems-outcomes/",
+
   contactDeskEmail: "advisory@jmsfagribusiness.com",
+
   professionalBioLead:
-    "Richard Ogundele is an Agribusiness and Private-Sector Development Executive with over 25 years of progressive leadership spanning agricultural value chain development, market systems transformation (M4P), enterprise development, post-harvest logistics reform, agricultural data infrastructure, and institutional programme management.",
+    "Richard Ogundele is an Agribusiness and Private-Sector Development Executive with over 25 years of experience in agricultural value chain development, market systems development, enterprise development, and programme management. His work has focused on strengthening agricultural markets, improving supply-chain efficiency, supporting agribusiness enterprises, and facilitating collaboration between public- and private-sector stakeholders.",
 };
 
 export const HERO_SLIDES = [
   {
-    id: "nadih-intelligence",
-    eyebrow: "Technical Director · NADIH · Lagos Business School",
-    headline:
-      "Building Agricultural Data Infrastructure That Unlocks Capital and Policy Clarity",
-    subheadline:
-      "Directing technical architecture and ecosystem coordination at the Nigeria Agribusiness Data & Investment Hub (NADIH), anchored at Lagos Business School, Pan-Atlantic University.",
-    image: "/images/hero-nadih-forum.jpg",
-    imageAlt:
-      "Senior Nigerian agribusiness executives and policymakers reviewing agricultural intelligence at an executive leadership forum in Lagos",
-    ctaLabel: "Explore Leadership & Projects",
-    ctaPath: "/leadership-projects",
-    contextTag: "Agricultural Intelligence & Policy Alignment",
-  },
+  id: "nadih-intelligence",
+  eyebrow: "Technical Director · NADIH · Lagos Business School",
+
+  headline:
+    "Strengthening Agricultural Intelligence for Better Investment and Policy Decisions",
+
+  subheadline:
+    "Contributing technical leadership to the Nigeria Agribusiness Data & Investment Hub, an initiative anchored at Lagos Business School, Pan-Atlantic University, in collaboration with Augmentum Advisory.",
+
+  image: "/images/hero-nadih-forum.jpg",
+
+  imageAlt:
+    "Participants at the Nigeria Agribusiness Data and Investment Forum hosted at Lagos Business School",
+
+  ctaLabel: "Explore Leadership & Projects",
+  ctaPath: "/leadership-projects",
+
+  contextTag: "Agricultural Data & Investment Intelligence",
+},
   {
-    id: "value-chain-systems",
-    eyebrow: "Founder & CEO · JMSF Agribusiness Nigeria Limited",
-    headline:
-      "Strengthening Agricultural Value Chains Through Market-Led Private Sector Solutions",
-    subheadline:
-      "Over 25 years partnering with governments, development agencies, investors, and agribusiness operators to deliver commercial viability, post-harvest efficiency, and inclusive rural growth.",
-    image: "/images/hero-rice-valuechain.jpg",
-    imageAlt:
-      "Irrigated emerald paddy rice fields and modern agricultural aggregation infrastructure in Nigeria at dawn",
-    ctaLabel: "View Areas of Expertise",
-    ctaPath: "/expertise",
-    contextTag: "Value Chain & Market Systems Development",
-  },
+  id: "value-chain-systems",
+  eyebrow: "Founder & CEO · JMSF Agribusiness Nigeria Limited",
+
+  headline:
+    "Strengthening Agricultural Value Chains Through Market-Led Solutions",
+
+  subheadline:
+    "Drawing on extensive experience in market systems development, enterprise development and agribusiness advisory to address practical constraints across agricultural value chains.",
+
+  image: "/images/hero-rice-valuechain.jpg",
+
+  imageAlt:
+    "Rice production and agricultural value-chain activities in Nigeria",
+
+  ctaLabel: "Explore Areas of Expertise",
+  ctaPath: "/expertise",
+
+  contextTag: "Agricultural Value Chains & Market Systems",
+},
   {
-    id: "greenport-cea",
-    eyebrow: "Executive Chairman · Greenport Nigeria Project",
-    headline:
-      "Advancing Controlled Environment Agriculture & Resilient Horticultural Systems",
-    subheadline:
-      "Championing modern greenhouse horticulture, technical transfer, and the Greenport Nigeria Impact Cluster Programme to bolster domestic food security and year-round supply chains.",
-    image: "/images/hero-greenport-cea.jpg",
-    imageAlt:
-      "Modern Controlled Environment Agriculture commercial greenhouse with vertically grown emerald tomato and pepper vines",
-    ctaLabel: "Initiate Strategic Enquiry",
-    ctaPath: "/contact",
-    contextTag: "Sustainable Agricultural Transformation",
-  },
+  id: "greenport-cea",
+  eyebrow: "Executive Chairman · Greenport Nigeria",
+
+  headline:
+    "Advancing Modern Horticulture Through Technology and Strategic Partnerships",
+
+  subheadline:
+    "Supporting the development of greenhouse business networks, technical knowledge transfer, and improved horticultural production through Greenport Nigeria's industry partnerships.",
+
+  image: "/images/hero-greenport-cea.jpg",
+
+  imageAlt:
+    "Commercial greenhouse horticulture and protected vegetable cultivation",
+
+  ctaLabel: "Explore Leadership & Projects",
+  ctaPath: "/leadership-projects",
+
+  contextTag: "Horticulture & Controlled Environment Agriculture",
+},
 ];
 
 export const CURRENT_APPOINTMENTS = [
@@ -83,7 +117,7 @@ export const CURRENT_APPOINTMENTS = [
     status: "Current Executive Appointment",
     icon: "bi-diagram-3",
     summary:
-      "Providing technical leadership for a collaborative national agricultural intelligence platform designed to aggregate, strengthen, and govern existing agricultural data assets—bridging data fragmentation for investors, policymakers, and ecosystem actors.",
+      "Providing technical leadership for the Nigeria Agribusiness Data & Investment Hub (NADIH), an initiative focused on strengthening Nigeria's agricultural data ecosystem through improved coordination, data governance, and access to decision-useful intelligence for policymakers, investors, and other food-system stakeholders.",
     responsibilities: [
       "Directing technical strategy, ecosystem diagnostics, and collaborative data governance models in partnership with Lagos Business School and Augmentum Advisory.",
       "Convening federal and state policymakers, financial institutions, development partners, and agribusiness operators to translate agricultural intelligence into investment and policy outcomes.",
@@ -104,7 +138,7 @@ export const CURRENT_APPOINTMENTS = [
     status: "Current Executive Appointment",
     icon: "bi-building-check",
     summary:
-      "Leading an agribusiness advisory and private-sector development consultancy serving domestic and international investors, donor programmes, multilateral agencies, and agribusiness enterprises across Nigeria and Africa.",
+      "Founded and leads JMSF Agribusiness Nigeria Limited, an agribusiness advisory and private-sector development firm working across agricultural value chains, market systems development, enterprise development, research, and programme implementation.",
     responsibilities: [
       "Delivering value chain diagnostics, market systems design, policy analysis, and commercial investment advisory across staple and horticultural commodities.",
       "Executing multi-agency engagements for institutions including the World Bank, IITA, UK FCDO (DFID), GIZ, ILO, Heifer International, TechnoServe, IFDC, GAIN, Pyxera Global, AFOS Foundation, and GBfoods.",
@@ -125,7 +159,7 @@ export const CURRENT_APPOINTMENTS = [
     status: "Current Executive Appointment",
     icon: "bi-flower1",
     summary:
-      "Providing executive board leadership for the Greenport Nigeria Project and the Greenport Nigeria Impact Cluster Programme—accelerating modernised horticulture and Controlled Environment Agriculture (CEA) to advance food security.",
+      "Providing executive leadership to Greenport Nigeria, an initiative focused on advancing modern horticulture, greenhouse business development, and collaboration among agricultural operators, technology providers, and sector institutions.",
     responsibilities: [
       "Chairing strategic partnerships across local operators and international horticultural technology providers to strengthen protected cultivation systems in Nigeria.",
       "Championing climate-resilient, resource-efficient production models designed to stabilise year-round vegetable supply and elevate fresh produce quality standards.",
@@ -171,7 +205,7 @@ export const PREVIOUS_APPOINTMENTS = [
     status: "Prior Leadership Appointment",
     icon: "bi-box-seam",
     summary:
-      "Spearheaded Nigeria's landmark post-harvest loss reduction and Good Handling Practices (GHP) intervention in the tomato supply chain, introducing Returnable Plastic Crates (RPCs) and pioneering B2B linkages into formal retail.",
+      "Led and facilitated market-systems interventions in Nigeria's tomato value chain, promoting Good Handling Practices, Returnable Plastic Crates, and improved commercial linkages between traditional wholesale traders and formal retail markets.",
     responsibilities: [
       "Designed and scaled Good Handling Practices (GHP) across major perishable markets including Mile 12 International Market in Lagos, confronting average 41% transit losses caused by woven raffia baskets.",
       "Negotiated Memoranda of Understanding with tomato trader associations for the commercial deployment of Returnable Plastic Crates and structured B2B supply contracts with formal high-value retail chains such as Shoprite.",
@@ -189,7 +223,7 @@ export const PREVIOUS_APPOINTMENTS = [
     organisation:
       "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ / GTZ)",
     anchor: "German International Cooperation — Nigeria",
-    period: "October 2007 – August 2012",
+    period: "October 2007 – July 2012",
     status: "Prior Leadership Appointment",
     icon: "bi-globe-europe-africa",
     summary:
@@ -544,6 +578,9 @@ export const FLAGSHIP_PROJECTS = [
       "Executive leadership forum convened under the Nigeria Agribusiness Data and Investment Hub at Lagos Business School",
     summary:
       "A landmark institutional initiative anchored at Lagos Business School designed to coordinate and aggregate Nigeria's fragmented agricultural data assets—strengthening data quality, interoperability, and collaborative governance to unlock investment and inform food-systems policy.",
+    mobileSummary:
+      "Coordinating Nigeria's agricultural data assets at Lagos Business School to strengthen data quality and unlock investment.",
+    detailPage: "/leadership-projects#proj-nadih",
     documentedOutputs: [
       "Convened the Agribusiness Data & Investment Forum at Lagos Business School bringing together government leadership (including the Lagos State Commissioner for Agriculture & Food Systems), LBS Dean Prof. Olayinka David-West, finance institutions, researchers, and development partners.",
       "Conducting national agricultural data ecosystem diagnostics to map existing data assets and resolve interoperability and accessibility gaps.",
@@ -570,6 +607,9 @@ export const FLAGSHIP_PROJECTS = [
       "Fresh Nigerian tomatoes carefully arranged in vented green Returnable Plastic Crates at an agricultural aggregation depot",
     summary:
       "A pioneering market-systems intervention addressing severe post-harvest losses in Nigeria's tomato supply chain—where woven raffia baskets historically caused an average 41% transit damage rate and 40–50% total farm-to-table losses.",
+    mobileSummary:
+      "Addressing 41% tomato transit losses by introducing Returnable Plastic Crates and Good Handling Practices across Nigerian markets.",
+    detailPage: "/leadership-projects#proj-tomato-ghp",
     documentedOutputs: [
       "Signed structured MoU at Mile 12 International Market for the deployment of 2,240 Returnable Plastic Crates (RPCs) across 10 participating tomato traders, establishing Good Handling Practices (GHP).",
       "Facilitated direct B2B market linkages between trained wholesale traders and High-Value Markets (HVM), including an initial supply agreement with Shoprite for 10 dealers delivering 50 crates each.",
@@ -595,6 +635,9 @@ export const FLAGSHIP_PROJECTS = [
       "Agricultural geospatial cluster map and policy briefs arranged on an executive research workspace",
     summary:
       "Comprehensive sub-sector intelligence mapping Nigeria's major rice production clusters across 18 key states—informing private-sector milling investment, modular processing strategies, and evidence-based national grain policy commentary.",
+    mobileSummary:
+      "Mapped rice production clusters across 18 Nigerian states to inform milling investment and evidence-based policy.",
+    detailPage: "/leadership-projects#proj-rice-mapping",
     documentedOutputs: [
       "Documented production corridors across Nigeria's primary rice-producing regions, providing structured cluster intelligence for value-chain actors and investors.",
       "Advanced commercial dialogue on decentralised small modular processing plants and domestic milling efficiency.",
@@ -619,6 +662,9 @@ export const FLAGSHIP_PROJECTS = [
       "Commercial Controlled Environment Agriculture greenhouse cultivating tomatoes and peppers on precision hydroponic trellises",
     summary:
       "An executive-led horticultural modernisation cluster promoting Controlled Environment Agriculture (CEA), commercial greenhouse systems, and sustainable fresh-produce value chains to combat seasonal scarcity and strengthen domestic food sovereignty.",
+    mobileSummary:
+      "Promoting Controlled Environment Agriculture and greenhouse systems to combat seasonal scarcity and strengthen food sovereignty.",
+    detailPage: "/leadership-projects#proj-greenport-cea",
     documentedOutputs: [
       "Launched the Greenport Nigeria Impact Cluster Programme uniting agribusiness operators, sustainability advocates, and horticultural technology expertise.",
       "Promoted year-round protected vegetable cultivation practices aimed at improving quality consistency and resource efficiency.",
@@ -689,6 +735,8 @@ export const PUBLICATIONS = [
       "Lagos Business School — Nigeria Agribusiness Data & Investment Hub (NADIH)",
     summary:
       "Institutional brief and ecosystem dialogue synthesis examining how coordinated, interoperable agricultural data infrastructure can de-risk private investment, sharpen policy formulation, and strengthen food-system resilience in Nigeria.",
+    mobileSummary:
+      "Examining how coordinated agricultural data infrastructure can de-risk investment and strengthen food-system resilience in Nigeria.",
     keyTakeaways: [
       "While agricultural datasets exist across ministries, research institutes, and private platforms, gaps in coverage, quality, accessibility, and interoperability severely restrict real-time investment decisions.",
       "NADIH is purposefully structured to coordinate and aggregate existing data assets rather than duplicate collection silos.",
@@ -707,6 +755,8 @@ export const PUBLICATIONS = [
     platform: "Technical Field Report / Executive Publication",
     summary:
       "Empirical sector report synthesising lessons and performance indicators from a ten-month capacity-building programme (July 2023 – May 2024) reaching approximately 4,000 smallholder poultry farmers in Edo State.",
+    mobileSummary:
+      "Report on capacity-building for 4,000 smallholder poultry farmers in Edo State with key performance indicators.",
     keyTakeaways: [
       "Documents practical productivity, input-access, and enterprise management gaps confronting smallholder poultry operators.",
       "Establishes verified baseline indicators to inform targeted financing, extension support, and commercial market linkages.",
@@ -724,6 +774,8 @@ export const PUBLICATIONS = [
     platform: "JMSF Agribusiness Field Perspective",
     summary:
       "Evidence-based field reflection drawn from JMSF Agribusiness training engagements reaching ~2,000 Nigerian smallholder farmers in weekly batches of 150, exposing foundational bottlenecks holding back rural productivity.",
+    mobileSummary:
+      "Field reflection from training 2,000 smallholder farmers, exposing foundational bottlenecks in rural productivity.",
     keyTakeaways: [
       "Field diagnostics across training cohorts revealed acute institutional deficits—including overwhelming absence of formal land titling and severe gaps in agricultural extension delivery.",
       "Scheduling training modules during early-to-midday windows respected farming calendars while maximising farmer participation.",
@@ -739,6 +791,8 @@ export const PUBLICATIONS = [
     platform: "Executive Perspective — Lagos Business School AgMP Alumni",
     summary:
       "Executive reflection on the intersection of rigorous management education at Lagos Business School's Agribusiness Management Programme (AgMP8) and founding an advisory firm dedicated to solving Nigeria's agribusiness paradox.",
+    mobileSummary:
+      "Reflection on founding JMSF Agribusiness after Lagos Business School's AgMP8 programme to solve Nigeria's agribusiness challenges.",
     keyTakeaways: [
       "Examines the structural gap between Nigeria's abundant arable and human resources and persistent domestic food-system underperformance.",
       "Outlines the strategic thesis behind founding JMSF Agribusiness Nigeria Limited to bridge international development rigor with private-sector advisory execution.",
@@ -755,6 +809,8 @@ export const PUBLICATIONS = [
     platform: "Sector Intelligence Report",
     summary:
       "Landmark national mapping publication detailing geographic rice production clusters across 18 major rice-producing states in Nigeria, providing foundational market intelligence for investors, millers, and policy planners.",
+    mobileSummary:
+      "National mapping of rice production clusters across 18 states for investors and policy planners.",
     keyTakeaways: [
       "Provides structured visibility into spatial distribution of paddy supply across Nigeria's primary rice belts.",
       "Supports siting decisions for modern rice milling, modular processing units, and input distribution networks.",
@@ -841,6 +897,8 @@ export const MEDIA_APPEARANCES = [
     type: "Broadcast Interview",
     summary:
       "Macroeconomic and sector policy broadcast analysing Nigeria's 2026 paddy rice production outlook, highlighting structural threats across northern rice-producing states alongside the market-distorting impact of brown and finished rice import waivers.",
+    mobileSummary:
+      "Analysis of Nigeria's 2026 rice production outlook amid flooding, input costs, and security challenges.",
     keyThemes: [
       "Security disruptions in northern paddy basins accounting for ~75% of domestic yield",
       "Policy alignment: how import waivers undercut local production incentives and milling investments",
@@ -858,6 +916,8 @@ export const MEDIA_APPEARANCES = [
     type: "Industry Summit",
     summary:
       "Featured speaking engagement as Technical Lead / Director at the Nigeria Agribusiness Data & Investment Hub (NADIH), examining how reliable agricultural data infrastructure strengthens extension delivery and farmer advisory systems across Africa.",
+    mobileSummary:
+      "Speaking on how agricultural data infrastructure strengthens extension delivery and farmer advisory systems.",
     keyThemes: [
       "Integrating agricultural intelligence into public and private extension networks",
       "Bridging evidence gaps between data institutions and smallholder advisory agents",
@@ -872,6 +932,8 @@ export const MEDIA_APPEARANCES = [
     type: "Institutional Forum",
     summary:
       "High-level executive forum convened under NADIH uniting LBS Dean Prof. Olayinka David-West, Lagos State Commissioner for Agriculture & Food Systems Abisola Olusanya, financial institutions, development partners, and agribusiness leaders.",
+    mobileSummary:
+      "Executive forum on building agricultural intelligence with LBS, Lagos State government, and industry leaders.",
     keyThemes: [
       "Coordinating national agricultural data assets without duplicating collection",
       "Strengthening data quality, governance, and interoperability for investors",
@@ -888,6 +950,8 @@ export const MEDIA_APPEARANCES = [
     type: "Broadcast Interview",
     summary:
       "Live broadcast analysis examining global grain market shocks following India's non-basmati rice export ban and the Black Sea Grain Deal exit, detailing actionable domestic land-expansion, flood-control, and security imperatives for Nigeria.",
+    mobileSummary:
+      "Analysis of global rice market shocks from India's export ban and implications for Nigeria's domestic production.",
     keyThemes: [
       "Global supply-shock exposure when ~40% of global rice exports tighten",
       "Strategic focus on Nigeria's primary rice belt (Kebbi, Sokoto, Kano, Jigawa, Kaduna, Niger)",
@@ -905,6 +969,8 @@ export const MEDIA_APPEARANCES = [
     type: "Broadcast Interview",
     summary:
       "Joint economic panel alongside CFG Advisory CEO Tilewa Adebajo evaluating Nigeria's partial closure of its western border with Benin Republic, examining domestic milling incentives, cross-border smuggling, and regional trade dynamics.",
+    mobileSummary:
+      "Panel discussion on Nigeria's border closure with Benin Republic and its impact on rice milling and trade.",
     keyThemes: [
       "Trade enforcement versus structural competitiveness in domestic rice milling",
       "Consumer demand dynamics and supply-chain formalisation",
@@ -920,6 +986,8 @@ export const MEDIA_APPEARANCES = [
     type: "Broadcast Interview",
     summary:
       "In-depth televised assessment of Nigeria's domestic rice value chain expansion, reviewing gains in paddy cultivation, regional milling distribution, and remaining bottlenecks in mechanisation and modular processing.",
+    mobileSummary:
+      "Assessment of Nigeria's rice value chain expansion, gains in cultivation, and bottlenecks in mechanisation.",
     keyThemes: [
       "Domestic rice production trajectory and regional milling capacity",
       "Role of mechanisation and modular processing units in lowering production costs",
