@@ -1,0 +1,6 @@
+/* Bootstrap 5.3.8 Core Styles & Bootstrap Icons 1.13.1 */
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+/* Custom Executive Editorial Theme (No Tailwind) */
+@import "./styles/theme.css";
