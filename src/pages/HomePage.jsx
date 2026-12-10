@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { SeoHead } from "../components/SeoHead";
 import { HeroCarousel } from "../components/HeroCarousel";
@@ -23,17 +23,7 @@ import styles from "./HomePage.module.css";
  */
 export function HomePage() {
   const [lightboxIndex, setLightboxIndex] = useState(null);
-  const [isMobile, setIsMobile] = useState(false);
-  const [expandedIntro, setExpandedIntro] = useState(false);
   const [expandedTimeline, setExpandedTimeline] = useState(false);
-  const [currentAppointmentIndex, setCurrentAppointmentIndex] = useState(0);
-
-  useEffect(() => {
-    const checkMobile = () => setIsMobile(window.innerWidth < 992);
-    checkMobile();
-    window.addEventListener('resize', checkMobile);
-    return () => window.removeEventListener('resize', checkMobile);
-  }, []);
 
   const openProjectInLightbox = (imageSrc) => {
     const matchIdx = LIGHTBOX_GALLERY.findIndex((img) => img.src === imageSrc);
@@ -54,40 +44,46 @@ export function HomePage() {
 
       {/* 2. Verified Institutional Credentials Strip */}
       <section
-        className={`${styles.factStrip} ${isMobile ? styles.factStripCompact : ''}`}
+        className={styles.factStrip}
         aria-label="Verified executive overview"
       >
         <div className="container">
           <div className="row g-0">
-            <div className={isMobile ? "col-6" : "col-sm-6 col-lg-3"}>
-              <div className={`${styles.factCell} ${isMobile ? styles.factCellCompact : ''}`}>
+            {/* col 1 */}
+            <div className="col-sm-6 col-lg-3">
+              <div className={styles.factCell}>
                 <p className={styles.factValue}>25+</p>
                 <p className={styles.factLabel}>
-                  {isMobile ? "Years Experience" : "Agricultural value chain, private-sector &amp; market systems leadership"}
+                  <span className="d-none d-md-inline">Agricultural value chain, private-sector &amp; market systems leadership</span>
+                  <span className="d-inline d-md-none">Years Experience</span>
                 </p>
               </div>
             </div>
-            <div className={isMobile ? "col-6" : "col-sm-6 col-lg-3"}>
-              <div className={`${styles.factCell} ${isMobile ? styles.factCellCompact : ''}`}>
+              {/* col 2 */}
+            <div className="col-sm-6 col-lg-3">
+              <div className={styles.factCell}>
                 <p className={styles.factValue}>3</p>
                 <p className={styles.factLabel}>
-                  {isMobile ? "Executive Roles" : "Technical Director (NADIH · LBS), CEO (JMSF), Chair (Greenport Ng)"}
+                  <span className="d-none d-md-inline">Technical Director (NADIH · LBS), CEO (JMSF), Chair (Greenport Ng)</span>
+                  <span className="d-inline d-md-none">Executive Roles</span>
                 </p>
               </div>
             </div>
-            <div className={isMobile ? "col-6" : "col-sm-6 col-lg-3"}>
-              <div className={`${styles.factCell} ${isMobile ? styles.factCellCompact : ''}`}>
+            <div className="col-sm-6 col-lg-3">
+              <div className={styles.factCell}>
                 <p className={styles.factValue}>18</p>
                 <p className={styles.factLabel}>
-                  {isMobile ? "States Mapped" : "National rice cluster mapping &amp; multi-chain sector intelligence"}
+                  <span className="d-none d-md-inline">National rice cluster mapping &amp; multi-chain sector intelligence</span>
+                  <span className="d-inline d-md-none">States Mapped</span>
                 </p>
               </div>
             </div>
-            <div className={isMobile ? "col-6" : "col-sm-6 col-lg-3"}>
-              <div className={`${styles.factCell} ${isMobile ? styles.factCellCompact : ''}`}>
+            <div className="col-sm-6 col-lg-3">
+              <div className={styles.factCell}>
                 <p className={styles.factValue}>2015</p>
                 <p className={styles.factLabel}>
-                  {isMobile ? "Dual Honours" : "CVL Agric Legend of the Year &amp; NAA Agriculture Sector Achiever"}
+                  <span className="d-none d-md-inline">CVL Agric Legend of the Year &amp; NAA Agriculture Sector Achiever</span>
+                  <span className="d-inline d-md-none">Dual Honours</span>
                 </p>
               </div>
             </div>
@@ -117,41 +113,15 @@ export function HomePage() {
                 <p className="editorial-lead">
                   {EXECUTIVE_PROFILE.professionalBioLead}
                 </p>
-                {isMobile && !expandedIntro ? (
-                  <p>
-                    Across executive advisory engagements, bilateral development
-                  programmes (including UK DFID/FCDO and...
-                  </p>
-                ) : (
-                  <p>
-                    Across executive advisory engagements, bilateral development
-                    programmes (including UK DFID/FCDO and German International
-                    Cooperation GIZ), and institutional governance roles, Richard
-                    has consistently focused on solving structural bottlenecks
-                    across Nigeria's food economy—from eliminating post-harvest
-                    waste in perishable corridors to coordinating national
-                    agricultural intelligence at Lagos Business School.
-                  </p>
-                )}
-                {isMobile && (
-                  <button
-                    className="btn btn-link p-0 fw-semibold"
-                    style={{ color: "var(--color-emerald-accessible)" }}
-                    onClick={() => setExpandedIntro(!expandedIntro)}
-                  >
-                    {expandedIntro ? (
-                      <>
-                        <span>Show Less</span>
-                        <i className="bi bi-chevron-up ms-1" aria-hidden="true" />
-                      </>
-                    ) : (
-                      <>
-                        <span>Read More</span>
-                        <i className="bi bi-chevron-down ms-1" aria-hidden="true" />
-                      </>
-                    )}
-                  </button>
-                )}
+                <p>
+                  Across executive advisory engagements, bilateral development
+                  programmes (including UK DFID/FCDO and German International
+                  Cooperation GIZ), and institutional governance roles, Richard
+                  has consistently focused on solving structural bottlenecks
+                  across Nigeria's food economy—from eliminating post-harvest
+                  waste in perishable corridors to coordinating national
+                  agricultural intelligence at Lagos Business School.
+                </p>
                 <div className="d-flex flex-wrap gap-3 mt-4">
                   <Link
                     to="/about"
@@ -176,6 +146,7 @@ export function HomePage() {
       {/* 4. Current Executive Leadership Appointments */}
       <section className="section-pad section-surface border-top border-bottom">
         <div className="container">
+          {/* Executive Mandates Section */}
           <Reveal>
             <div className="row align-items-end mb-5 g-3">
               <div className="col-lg-8">
@@ -201,20 +172,18 @@ export function HomePage() {
             </div>
           </Reveal>
 
-          {isMobile ? (
-            <div className="position-relative">
-              <div
-                className="overflow-hidden"
-                style={{ transition: "transform 0.3s ease" }}
-              >
-                <Reveal key={currentAppointmentIndex}>
+          {/* Appointment Cards */}
+          <div className="row g-4">
+            {CURRENT_APPOINTMENTS.map((item, idx) => (
+              <div key={item.id} className="col-lg-4">
+                <Reveal delay={idx * 0.08} className="h-100">
                   <article className="editorial-card d-flex flex-column">
                     <div className={styles.mandateAccent} aria-hidden="true" />
                     <div className={styles.mandateCardTop}>
                       <span className="icon-frame" aria-hidden="true">
-                        <i className={`bi ${CURRENT_APPOINTMENTS[currentAppointmentIndex].icon}`} />
+                        <i className={`bi ${item.icon}`} />
                       </span>
-                      <span className="editorial-badge">{CURRENT_APPOINTMENTS[currentAppointmentIndex].period}</span>
+                      <span className="editorial-badge">{item.period}</span>
                     </div>
 
                     <p
@@ -224,16 +193,16 @@ export function HomePage() {
                         letterSpacing: "0.08em",
                       }}
                     >
-                      {CURRENT_APPOINTMENTS[currentAppointmentIndex].role}
+                      {item.role}
                     </p>
-                    <h3 className="mb-2">{CURRENT_APPOINTMENTS[currentAppointmentIndex].organisation}</h3>
-                    {CURRENT_APPOINTMENTS[currentAppointmentIndex].anchor && (
+                    <h3 className="mb-2">{item.organisation}</h3>
+                    {item.anchor && (
                       <p
                         className="small mb-3"
                         style={{ color: "var(--ink-muted)", fontWeight: 500 }}
                       >
                         <i className="bi bi-building me-1" aria-hidden="true" />
-                        {CURRENT_APPOINTMENTS[currentAppointmentIndex].anchor}
+                        {item.anchor}
                       </p>
                     )}
 
@@ -241,11 +210,11 @@ export function HomePage() {
                       className="mb-4 flex-grow-1"
                       style={{ fontSize: "0.94rem" }}
                     >
-                      {CURRENT_APPOINTMENTS[currentAppointmentIndex].summary}
+                      {item.summary}
                     </p>
 
                     <div className="d-flex flex-wrap gap-2 pt-3 border-top">
-                      {CURRENT_APPOINTMENTS[currentAppointmentIndex].focusAreas.map((tag) => (
+                      {item.focusAreas.map((tag) => (
                         <span
                           key={tag}
                           className="small px-2 py-1 rounded"
@@ -263,91 +232,8 @@ export function HomePage() {
                   </article>
                 </Reveal>
               </div>
-
-              {/* Carousel Navigation */}
-              <div className="d-flex justify-content-center gap-2 mt-4">
-                {CURRENT_APPOINTMENTS.map((_, idx) => (
-                  <button
-                    key={idx}
-                    className="btn btn-sm rounded-circle"
-                    style={{
-                      width: "10px",
-                      height: "10px",
-                      padding: 0,
-                      backgroundColor: idx === currentAppointmentIndex
-                        ? "var(--color-emerald-accessible)"
-                        : "var(--border-subtle)",
-                      border: "none",
-                    }}
-                    onClick={() => setCurrentAppointmentIndex(idx)}
-                    aria-label={`View appointment ${idx + 1}`}
-                  />
-                ))}
-              </div>
-            </div>
-          ) : (
-            <div className="row g-4">
-              {CURRENT_APPOINTMENTS.map((item, idx) => (
-                <div key={item.id} className="col-lg-4">
-                  <Reveal delay={idx * 0.08} className="h-100">
-                    <article className="editorial-card d-flex flex-column">
-                      <div className={styles.mandateAccent} aria-hidden="true" />
-                      <div className={styles.mandateCardTop}>
-                        <span className="icon-frame" aria-hidden="true">
-                          <i className={`bi ${item.icon}`} />
-                        </span>
-                        <span className="editorial-badge">{item.period}</span>
-                      </div>
-
-                      <p
-                        className="small fw-semibold text-uppercase mb-1"
-                        style={{
-                          color: "var(--color-emerald-accessible)",
-                          letterSpacing: "0.08em",
-                        }}
-                      >
-                        {item.role}
-                      </p>
-                      <h3 className="mb-2">{item.organisation}</h3>
-                      {item.anchor && (
-                        <p
-                          className="small mb-3"
-                          style={{ color: "var(--ink-muted)", fontWeight: 500 }}
-                        >
-                          <i className="bi bi-building me-1" aria-hidden="true" />
-                          {item.anchor}
-                        </p>
-                      )}
-
-                      <p
-                        className="mb-4 flex-grow-1"
-                        style={{ fontSize: "0.94rem" }}
-                      >
-                        {item.summary}
-                      </p>
-
-                      <div className="d-flex flex-wrap gap-2 pt-3 border-top">
-                        {item.focusAreas.map((tag) => (
-                          <span
-                            key={tag}
-                            className="small px-2 py-1 rounded"
-                            style={{
-                              backgroundColor: "var(--bg-subtle)",
-                              color: "var(--ink-primary)",
-                              fontSize: "0.78rem",
-                              fontWeight: 500,
-                            }}
-                          >
-                            {tag}
-                          </span>
-                        ))}
-                      </div>
-                    </article>
-                  </Reveal>
-                </div>
-              ))}
-            </div>
-          )}
+            ))}
+          </div>
         </div>
       </section>
 
@@ -482,8 +368,36 @@ export function HomePage() {
           </Reveal>
 
           <div className="row g-4">
-            {(isMobile ? EXPERTISE_DOMAINS.slice(0, 4) : EXPERTISE_DOMAINS).map((domain, idx) => (
-              <div key={domain.id} className={isMobile ? "col-6" : "col-md-6 col-xl-3"}>
+            {EXPERTISE_DOMAINS.map((domain, idx) => (
+              <div key={domain.id} className="col-md-6 col-xl-3 d-md-block d-none">
+                <Reveal delay={(idx % 4) * 0.06} className="h-100">
+                  <article className="editorial-card d-flex flex-column">
+                    <div className="d-flex align-items-center justify-content-between mb-3">
+                      <span className="icon-frame" aria-hidden="true">
+                        <i className={`bi ${domain.icon}`} />
+                      </span>
+                      <span className="editorial-index">{domain.index}</span>
+                    </div>
+                    <h3 className="h5 mb-2">{domain.shortTitle}</h3>
+                    <p
+                      className="mb-3 flex-grow-1"
+                      style={{ fontSize: "0.9rem", lineHeight: 1.65 }}
+                    >
+                      {domain.summary}
+                    </p>
+                    <Link
+                      to={`/expertise#${domain.id}`}
+                      className="small fw-semibold d-inline-flex align-items-center gap-1"
+                    >
+                      <span>Domain brief</span>
+                      <i className="bi bi-arrow-right" aria-hidden="true" />
+                    </Link>
+                  </article>
+                </Reveal>
+              </div>
+            ))}
+            {EXPERTISE_DOMAINS.slice(0, 4).map((domain, idx) => (
+              <div key={`mobile-${domain.id}`} className="col-6 d-md-none">
                 <Reveal delay={(idx % 4) * 0.06} className="h-100">
                   <article className="editorial-card d-flex flex-column">
                     <div className="d-flex align-items-center justify-content-between mb-3">
@@ -587,32 +501,22 @@ export function HomePage() {
                       {project.institution}
                     </p>
                     <p style={{ fontSize: "0.94rem" }}>
-                      {isMobile && project.mobileSummary ? project.mobileSummary : project.summary}
+                      <span className="d-md-inline">{project.summary}</span>
+                      <span className="d-inline d-md-none">{project.mobileSummary || project.summary}</span>
                     </p>
 
-                    {isMobile && project.detailPage ? (
-                      <div className="mt-auto pt-3 border-top">
-                        <Link
-                          to={project.detailPage}
-                          className="small fw-semibold d-inline-flex align-items-center gap-1"
-                          style={{ color: "var(--color-emerald-accessible)" }}
-                        >
-                          <span>View Project Details</span>
-                          <i className="bi bi-arrow-right" aria-hidden="true" />
-                        </Link>
-                      </div>
-                    ) : (
-                      <div className="mt-auto pt-3 border-top">
-                        <p
-                          className="small fw-semibold text-uppercase mb-2"
-                          style={{
-                            color: "var(--ink-muted)",
-                            letterSpacing: "0.08em",
-                            fontSize: "0.72rem",
-                          }}
-                        >
-                          Documented Outputs
-                        </p>
+                    <div className="mt-auto pt-3 border-top">
+                      <p
+                        className="small fw-semibold text-uppercase mb-2 d-md-block d-none"
+                        style={{
+                          color: "var(--ink-muted)",
+                          letterSpacing: "0.08em",
+                          fontSize: "0.72rem",
+                        }}
+                      >
+                        Documented Outputs
+                      </p>
+                      <div className="d-md-block d-none">
                         {project.documentedOutputs.slice(0, 2).map((output) => (
                           <div key={output} className={styles.checkItem}>
                             <i className="bi bi-check2" aria-hidden="true" />
@@ -620,7 +524,17 @@ export function HomePage() {
                           </div>
                         ))}
                       </div>
-                    )}
+                      <div className="d-md-none">
+                        <Link
+                          to={project.detailPage || "/leadership-projects"}
+                          className="small fw-semibold d-inline-flex align-items-center gap-1"
+                          style={{ color: "var(--color-emerald-accessible)" }}
+                        >
+                          <span>View Project Details</span>
+                          <i className="bi bi-arrow-right" aria-hidden="true" />
+                        </Link>
+                      </div>
+                    </div>
                   </article>
                 </Reveal>
               </div>
@@ -666,18 +580,19 @@ export function HomePage() {
                         {pub.platform}
                       </p>
                       <p className="mb-0" style={{ fontSize: "0.9rem" }}>
-                        {isMobile && pub.mobileSummary ? pub.mobileSummary : pub.summary}
+                        <span className="d-md-inline">{pub.summary}</span>
+                        <span className="d-inline d-md-none">{pub.mobileSummary || pub.summary}</span>
                       </p>
-                      {isMobile && (
+                      <div className="d-md-none mt-2">
                         <Link
                           to="/publications"
-                          className="small fw-semibold d-inline-flex align-items-center gap-1 mt-2"
+                          className="small fw-semibold d-inline-flex align-items-center gap-1"
                           style={{ color: "var(--color-emerald-accessible)" }}
                         >
                           <span>Read more</span>
                           <i className="bi bi-arrow-right" aria-hidden="true" />
                         </Link>
-                      )}
+                      </div>
                     </article>
                   </Reveal>
                 ))}
@@ -723,9 +638,10 @@ export function HomePage() {
                       </div>
                       <h3 className="h5 mb-2">{item.title}</h3>
                       <p className="mb-2" style={{ fontSize: "0.9rem" }}>
-                        {isMobile && item.mobileSummary ? item.mobileSummary : item.summary}
+                        <span className="d-md-inline">{item.summary}</span>
+                        <span className="d-inline d-md-none">{item.mobileSummary || item.summary}</span>
                       </p>
-                      {isMobile && (
+                      <div className="d-md-none">
                         <Link
                           to="/media-recognition"
                           className="small fw-semibold d-inline-flex align-items-center gap-1"
@@ -734,21 +650,23 @@ export function HomePage() {
                           <span>Read more</span>
                           <i className="bi bi-arrow-right" aria-hidden="true" />
                         </Link>
-                      )}
-                      {!isMobile && item.externalUrl && (
-                        <a
-                          href={item.externalUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="small fw-semibold d-inline-flex align-items-center gap-1"
-                        >
-                          <span>View external source</span>
-                          <i
-                            className="bi bi-box-arrow-up-right"
-                            aria-hidden="true"
-                          />
-                        </a>
-                      )}
+                      </div>
+                      <div className="d-md-block d-none">
+                        {item.externalUrl && (
+                          <a
+                            href={item.externalUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="small fw-semibold d-inline-flex align-items-center gap-1"
+                          >
+                            <span>View external source</span>
+                            <i
+                              className="bi bi-box-arrow-up-right"
+                              aria-hidden="true"
+                            />
+                          </a>
+                        )}
+                      </div>
                     </article>
                   </Reveal>
                 ))}
@@ -789,39 +707,36 @@ export function HomePage() {
               </p>
             </div>
 
-            {isMobile ? (
-              <div
-                className="overflow-auto mt-4"
-                style={{
-                  display: "flex",
-                  gap: "8px",
-                  padding: "8px 0",
-                  scrollbarWidth: "none",
-                  msOverflowStyle: "none",
-                }}
-              >
-                {INSTITUTIONAL_COLLABORATIONS.map((org) => (
-                  <span
-                    key={org}
-                    className={styles.partnerChip}
-                    style={{
-                      flexShrink: 0,
-                      whiteSpace: "nowrap",
-                    }}
-                  >
-                    {org}
-                  </span>
-                ))}
-              </div>
-            ) : (
-              <div className="d-flex flex-wrap justify-content-center gap-2 gap-md-3 mt-4">
-                {INSTITUTIONAL_COLLABORATIONS.map((org) => (
-                  <span key={org} className={styles.partnerChip}>
-                    {org}
-                  </span>
-                ))}
-              </div>
-            )}
+            <div className="d-md-flex flex-wrap justify-content-center gap-2 gap-md-3 mt-4 d-none">
+              {INSTITUTIONAL_COLLABORATIONS.map((org) => (
+                <span key={org} className={styles.partnerChip}>
+                  {org}
+                </span>
+              ))}
+            </div>
+            <div
+              className="d-md-none overflow-auto mt-4"
+              style={{
+                display: "flex",
+                gap: "8px",
+                padding: "8px 0",
+                scrollbarWidth: "none",
+                msOverflowStyle: "none",
+              }}
+            >
+              {INSTITUTIONAL_COLLABORATIONS.map((org) => (
+                <span
+                  key={org}
+                  className={styles.partnerChip}
+                  style={{
+                    flexShrink: 0,
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  {org}
+                </span>
+              ))}
+            </div>
           </Reveal>
         </div>
       </section>
