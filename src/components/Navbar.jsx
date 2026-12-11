@@ -72,7 +72,7 @@ export function Navbar() {
                 {EXECUTIVE_PROFILE.fullName}
               </span>
               <span className={styles.brandRole}>
-                Agribusiness Executive · FIAMN
+                Agribusiness Executive · FIAMN · FHSN
               </span>
             </span>
           </Link>
