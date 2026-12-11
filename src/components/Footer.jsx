@@ -3,7 +3,7 @@ import { EXECUTIVE_PROFILE } from "../data/executiveData";
 import styles from "./Footer.module.css";
 
 /**
- * Footer — Multi-column corporate editorial footer featuring executive positioning,
+ * Footer – Multi-column corporate editorial footer featuring executive positioning,
  * site navigation, active institutional appointments, contact desk, social links,
  * and legal compliance pages.
  */
@@ -66,7 +66,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className={styles.socialBtn}
                 aria-label="NADIH at Lagos Business School"
-                title="NADIH — Lagos Business School"
+                title="NADIH – Lagos Business School"
               >
                 <i className="bi bi-bank" aria-hidden="true" />
               </a>

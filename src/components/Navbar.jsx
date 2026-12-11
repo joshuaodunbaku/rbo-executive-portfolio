@@ -14,7 +14,7 @@ const PRIMARY_NAV = [
 ];
 
 /**
- * Navbar — Fixed editorial header with scroll state elevation,
+ * Navbar – Fixed editorial header with scroll state elevation,
  * WCAG-accessible navigation landmarks, and responsive mobile drawer.
  */
 export function Navbar() {
@@ -62,7 +62,7 @@ export function Navbar() {
           <Link
             to="/"
             className={styles.brand}
-            aria-label="Richard Ogundele — Home"
+            aria-label="Richard Ogundele – Home"
           >
             <span className={styles.monogram} aria-hidden="true">
               RO

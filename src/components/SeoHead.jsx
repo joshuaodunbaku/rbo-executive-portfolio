@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { EXECUTIVE_PROFILE } from "../data/executiveData";
 
 /**
- * SeoHead — Manages per-page document titles, Open Graph tags, and Person JSON-LD structured data.
+ * SeoHead – Manages per-page document titles, Open Graph tags, and Person JSON-LD structured data.
  */
 export function SeoHead({
   title,

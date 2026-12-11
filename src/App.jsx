@@ -15,7 +15,7 @@ import { TermsPage } from "./pages/TermsPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 
 /**
- * App — Root application shell configuring SEO HelmetProvider, accessible
+ * App – Root application shell configuring SEO HelmetProvider, accessible
  * Framer Motion reduced-motion preferences, and 9-page React Router architecture.
  */
 export function App() {

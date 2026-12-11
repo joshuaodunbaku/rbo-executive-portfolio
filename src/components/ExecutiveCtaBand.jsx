@@ -3,7 +3,7 @@ import { EXECUTIVE_PROFILE } from "../data/executiveData";
 import { Reveal } from "./Reveal";
 
 /**
- * ExecutiveCtaBand — Purposeful deep-forest editorial call-to-action band for
+ * ExecutiveCtaBand – Purposeful deep-forest editorial call-to-action band for
  * institutional partnerships, policy advisory, and keynote speaking invitations.
  */
 export function ExecutiveCtaBand({

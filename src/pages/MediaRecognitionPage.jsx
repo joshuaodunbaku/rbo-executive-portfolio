@@ -42,7 +42,7 @@ const SPEAKING_TOPICS = [
 ];
 
 /**
- * MediaRecognitionPage — Verified honours & awards, televised policy interviews
+ * MediaRecognitionPage – Verified honours & awards, televised policy interviews
  * (CNBC Africa), speaking engagements, and institutional forum appearances.
  */
 export function MediaRecognitionPage() {

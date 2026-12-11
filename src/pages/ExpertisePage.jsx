@@ -36,7 +36,7 @@ const ENGAGEMENT_FORMATS = [
 ];
 
 /**
- * ExpertisePage — Detailed exposition of Richard Ogundele's eight core
+ * ExpertisePage – Detailed exposition of Richard Ogundele's eight core
  * agribusiness and private-sector development practice areas, anchored in field evidence.
  */
 export function ExpertisePage() {

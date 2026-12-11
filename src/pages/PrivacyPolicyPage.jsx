@@ -4,7 +4,7 @@ import { Reveal } from "../components/Reveal";
 import { EXECUTIVE_PROFILE } from "../data/executiveData";
 
 /**
- * PrivacyPolicyPage — Data protection and privacy notice aligned with the
+ * PrivacyPolicyPage – Data protection and privacy notice aligned with the
  * Nigeria Data Protection Act (NDPA) and international executive website standards.
  */
 export function PrivacyPolicyPage() {

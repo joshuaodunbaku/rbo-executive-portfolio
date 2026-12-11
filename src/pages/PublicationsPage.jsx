@@ -13,7 +13,7 @@ const CATEGORIES = [
 ];
 
 /**
- * PublicationsPage — Research reports, agricultural sector studies, technical
+ * PublicationsPage – Research reports, agricultural sector studies, technical
  * publications, and institutional contributions by Richard Ogundele.
  */
 export function PublicationsPage() {

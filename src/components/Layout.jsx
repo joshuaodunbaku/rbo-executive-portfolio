@@ -3,7 +3,7 @@ import { Footer } from "./Footer";
 import { BackToTopButton } from "./BackToTopButton";
 
 /**
- * Layout — Global application shell providing WCAG skip-to-content navigation,
+ * Layout – Global application shell providing WCAG skip-to-content navigation,
  * fixed top header, semantic <main> landmark, multi-column footer, and back-to-top button.
  */
 export function Layout({ children }) {

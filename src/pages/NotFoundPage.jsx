@@ -3,7 +3,7 @@ import { SeoHead } from "../components/SeoHead";
 import { Reveal } from "../components/Reveal";
 
 /**
- * NotFoundPage — Professional 404 page with executive branding,
+ * NotFoundPage – Professional 404 page with executive branding,
  * providing clear navigation back to primary sections.
  */
 export function NotFoundPage() {

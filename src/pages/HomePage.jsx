@@ -19,7 +19,7 @@ import {
 import styles from "./HomePage.module.css";
 
 /**
- * HomePage — Flagship executive landing page for Richard Ogundele, FIAMN.
+ * HomePage – Flagship executive landing page for Richard Ogundele, FIAMN.
  */
 export function HomePage() {
   const [lightboxIndex, setLightboxIndex] = useState(null);
@@ -119,7 +119,7 @@ export function HomePage() {
                   programmes (including UK DFID/FCDO and German International
                   Cooperation GIZ), and institutional governance roles, Richard
                   has consistently focused on solving structural bottlenecks
-                  across Nigeria's food economy—from eliminating post-harvest
+                  across Nigeria's food economy–from eliminating post-harvest
                   waste in perishable corridors to coordinating national
                   agricultural intelligence at Lagos Business School.
                 </p>
@@ -135,7 +135,7 @@ export function HomePage() {
                       programmes (including UK DFID/FCDO and German International
                       Cooperation GIZ), and institutional governance roles, Richard
                       has consistently focused on solving structural bottlenecks
-                      across Nigeria's food economy—from eliminating post-harvest
+                      across Nigeria's food economy–from eliminating post-harvest
                       waste in perishable corridors to coordinating national
                       agricultural intelligence at Lagos Business School.
                     </p>
@@ -289,7 +289,7 @@ export function HomePage() {
       {/* 5. Scroll-Based Storytelling: Executive Career & Impact Timeline */}
       <section className="section-pad">
         <div className="container">
-          <div className="row g-5">
+          <div className="row g-3">
             <div className="col-lg-4">
               <Reveal>
                 <div style={{ position: "sticky", top: "110px" }}>
@@ -617,7 +617,7 @@ export function HomePage() {
       {/* 8. Featured Publications & Broadcast Media Highlights */}
       <section className="section-pad border-top">
         <div className="container">
-          <div className="row g-5">
+          <div className="row g-3">
             {/* Left: Featured Publications */}
             <div className="col-lg-6">
               <Reveal>

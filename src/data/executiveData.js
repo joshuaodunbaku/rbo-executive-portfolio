@@ -1,5 +1,5 @@
 /**
- * Verified Executive Data Repository — Richard Ogundele, FIAMN
+ * Verified Executive Data Repository – Richard Ogundele, FIAMN
  *
  * All leadership roles, institutional affiliations, academic qualifications,
  * flagship projects, publications, awards, and broadcast appearances reflect
@@ -183,7 +183,7 @@ export const PREVIOUS_APPOINTMENTS = [
   {
     id: "coffey-gems4-gim",
     role: "Group Intervention Manager (GIM)",
-    organisation: "Coffey International Nigeria — UK DFID GEMS4 Programme",
+    organisation: "Coffey International Nigeria – UK DFID GEMS4 Programme",
     anchor: "Wholesale & Retail Market Sector Development Project",
     period: "August 2016 – December 2017",
     status: "Prior Leadership Appointment",
@@ -206,7 +206,7 @@ export const PREVIOUS_APPOINTMENTS = [
     role: "Interventions Manager",
     organisation:
       "DFID Wholesale & Retail Market Sector Development Project (GEMS4)",
-    anchor: "Nigeria — Perishable & Staple Produce Value Chains",
+    anchor: "Nigeria – Perishable & Staple Produce Value Chains",
     period: "August 2012 – August 2016",
     status: "Prior Leadership Appointment",
     icon: "bi-box-seam",
@@ -228,7 +228,7 @@ export const PREVIOUS_APPOINTMENTS = [
     role: "Value Chain Adviser & Agribusiness Programme Promotion Officer",
     organisation:
       "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ / GTZ)",
-    anchor: "German International Cooperation — Nigeria",
+    anchor: "German International Cooperation – Nigeria",
     period: "October 2007 – July 2012",
     status: "Prior Leadership Appointment",
     icon: "bi-globe-europe-africa",
@@ -251,7 +251,7 @@ export const CAREER_TIMELINE = [
   {
     id: "tl-nadih",
     period: "Present",
-    role: "Technical Director — Nigeria Agribusiness Data & Investment Hub (NADIH)",
+    role: "Technical Director – Nigeria Agribusiness Data & Investment Hub (NADIH)",
     organisation: "Lagos Business School, Pan-Atlantic University",
     location: "Lagos & Abuja, Nigeria",
     isCurrent: true,
@@ -312,7 +312,7 @@ export const CAREER_TIMELINE = [
       "DFID Wholesale & Retail Market Sector Development Project (GEMS4)",
     location: "Nigeria",
     summary:
-      "Engineered systemic reform in Nigeria's perishable produce logistics—tackling severe farm-to-market tomato post-harvest losses through Good Handling Practices and Returnable Plastic Crates.",
+      "Engineered systemic reform in Nigeria's perishable produce logistics–tackling severe farm-to-market tomato post-harvest losses through Good Handling Practices and Returnable Plastic Crates.",
     verifiedHighlights: [
       "Executed MoU at Mile 12 International Market introducing 2,240 Returnable Plastic Crates with tomato traders and brokering formal B2B off-take agreements with Shoprite.",
       "Awarded 2015 CVL Agric Legend of the Year (Lagos Business School) and 2015 NAA Agriculture Sector Achiever.",
@@ -322,7 +322,7 @@ export const CAREER_TIMELINE = [
     id: "tl-giz",
     period: "October 2007 – August 2012",
     role: "Value Chain Adviser & Agribusiness Programme Promotion Officer",
-    organisation: "GIZ / GTZ — German International Cooperation",
+    organisation: "GIZ / GTZ – German International Cooperation",
     location: "Nigeria",
     summary:
       "Built foundational value chain development, agro-enterprise promotion, and international development programme execution across Nigerian agricultural sub-sectors.",
@@ -337,7 +337,7 @@ export const EDUCATION_QUALIFICATIONS = [
   {
     id: "lbs-agmp",
     year: "2017 – 2018",
-    qualification: "Agribusiness Management Programme (AgMP — Course 8)",
+    qualification: "Agribusiness Management Programme (AgMP – Course 8)",
     institution: "Lagos Business School, Pan-Atlantic University",
     location: "Abuja / Lagos, Nigeria",
     specialization: "Agribusiness Management & Executive Leadership",
@@ -346,7 +346,7 @@ export const EDUCATION_QUALIFICATIONS = [
   {
     id: "rsust-mphil",
     year: "1995 – 1999",
-    qualification: "Master of Philosophy (M.Phil.) — Environmental Management",
+    qualification: "Master of Philosophy (M.Phil.) – Environmental Management",
     institution: "Rivers State University of Science and Technology",
     location: "Port Harcourt, Rivers State, Nigeria",
     specialization: "Waste Management & Sanitary Landfill Technology",
@@ -355,7 +355,7 @@ export const EDUCATION_QUALIFICATIONS = [
   {
     id: "ui-bsc",
     year: "1989 – 1994",
-    qualification: "Bachelor of Science (B.Sc.) — Botany / Plant Biology",
+    qualification: "Bachelor of Science (B.Sc.) – Botany / Plant Biology",
     institution: "University of Ibadan",
     location: "Ibadan, Oyo State, Nigeria",
     specialization: "Botany and Plant Biology",
@@ -415,7 +415,7 @@ export const PROFESSIONAL_AFFILIATIONS = [
   },
   {
     organisation:
-      "Lagos Business School — Agribusiness Management Programme (AgMP)",
+      "Lagos Business School – Agribusiness Management Programme (AgMP)",
     role: "Alumnus (Course 8) & Industry Resource / Executive Mentor",
     period: "2018 – Present",
     description:
@@ -490,7 +490,7 @@ export const EXPERTISE_DOMAINS = [
     shortTitle: "Programme Management",
     icon: "bi-kanban",
     summary:
-      "Executive leadership of complex multi-state, multi-donor agricultural development programmes—balancing technical rigour, fiduciary accountability, and measurable delivery.",
+      "Executive leadership of complex multi-state, multi-donor agricultural development programmes–balancing technical rigour, fiduciary accountability, and measurable delivery.",
     capabilities: [
       "Multi-portfolio technical direction and intervention team management",
       "Donor compliance, financial oversight, and results-measurement governance",
@@ -515,7 +515,7 @@ export const EXPERTISE_DOMAINS = [
       "Aggregation hub structuring to meet High-Value Market (HVM) quality and traceability standards",
     ],
     appliedEvidence:
-      "Spearheaded Nigeria's Returnable Plastic Crates (RPC) revolution in the tomato sector—confronting 41% average woven-basket transit losses—and earning dual national industry awards in 2015.",
+      "Spearheaded Nigeria's Returnable Plastic Crates (RPC) revolution in the tomato sector–confronting 41% average woven-basket transit losses–and earning dual national industry awards in 2015.",
   },
   {
     id: "data-infrastructure",
@@ -583,7 +583,7 @@ export const FLAGSHIP_PROJECTS = [
     imageAlt:
       "Executive leadership forum convened under the Nigeria Agribusiness Data and Investment Hub at Lagos Business School",
     summary:
-      "A landmark institutional initiative anchored at Lagos Business School designed to coordinate and aggregate Nigeria's fragmented agricultural data assets—strengthening data quality, interoperability, and collaborative governance to unlock investment and inform food-systems policy.",
+      "A landmark institutional initiative anchored at Lagos Business School designed to coordinate and aggregate Nigeria's fragmented agricultural data assets–strengthening data quality, interoperability, and collaborative governance to unlock investment and inform food-systems policy.",
     mobileSummary:
       "Coordinating Nigeria's agricultural data assets at Lagos Business School to strengthen data quality and unlock investment.",
     detailPage: "/leadership-projects#proj-nadih",
@@ -603,7 +603,7 @@ export const FLAGSHIP_PROJECTS = [
     title:
       "Nigerian Tomato Value Chain & Returnable Plastic Crates (RPC) Transformation",
     institution:
-      "UK DFID — GEMS4 Wholesale & Retail Market Sector Development Project",
+      "UK DFID – GEMS4 Wholesale & Retail Market Sector Development Project",
     period: "2012 – 2016",
     category: "Value Chains & Post-Harvest",
     location:
@@ -612,7 +612,7 @@ export const FLAGSHIP_PROJECTS = [
     imageAlt:
       "Fresh Nigerian tomatoes carefully arranged in vented green Returnable Plastic Crates at an agricultural aggregation depot",
     summary:
-      "A pioneering market-systems intervention addressing severe post-harvest losses in Nigeria's tomato supply chain—where woven raffia baskets historically caused an average 41% transit damage rate and 40–50% total farm-to-table losses.",
+      "A pioneering market-systems intervention addressing severe post-harvest losses in Nigeria's tomato supply chain–where woven raffia baskets historically caused an average 41% transit damage rate and 40–50% total farm-to-table losses.",
     mobileSummary:
       "Addressing 41% tomato transit losses by introducing Returnable Plastic Crates and Good Handling Practices across Nigerian markets.",
     detailPage: "/leadership-projects#proj-tomato-ghp",
@@ -640,7 +640,7 @@ export const FLAGSHIP_PROJECTS = [
     imageAlt:
       "Agricultural geospatial cluster map and policy briefs arranged on an executive research workspace",
     summary:
-      "Comprehensive sub-sector intelligence mapping Nigeria's major rice production clusters across 18 key states—informing private-sector milling investment, modular processing strategies, and evidence-based national grain policy commentary.",
+      "Comprehensive sub-sector intelligence mapping Nigeria's major rice production clusters across 18 key states–informing private-sector milling investment, modular processing strategies, and evidence-based national grain policy commentary.",
     mobileSummary:
       "Mapped rice production clusters across 18 Nigerian states to inform milling investment and evidence-based policy.",
     detailPage: "/leadership-projects#proj-rice-mapping",
@@ -685,7 +685,7 @@ export const FLAGSHIP_PROJECTS = [
   {
     id: "proj-edo-poultry",
     title:
-      "Smallholder Poultry Livelihoods & Capacity Building Programme — Edo State",
+      "Smallholder Poultry Livelihoods & Capacity Building Programme – Edo State",
     institution: "JMSF Agribusiness Nigeria Limited & Development Partners",
     period: "July 2023 – May 2024",
     category: "Smallholder Livelihoods",
@@ -698,7 +698,7 @@ export const FLAGSHIP_PROJECTS = [
     documentedOutputs: [
       "Engaged approximately 4,000 smallholder poultry farmers across structured capacity-building sessions between July 2023 and May 2024.",
       "Published empirical findings and developmental indicators (July 2024) highlighting operational priorities for sustainable scaling of smallholder poultry enterprises.",
-      "Complemented broader JMSF rural livelihood diagnostics covering ~2,000 smallholder farmers—identifying critical structural barriers including lack of formal land titling and extension access.",
+      "Complemented broader JMSF rural livelihood diagnostics covering ~2,000 smallholder farmers–identifying critical structural barriers including lack of formal land titling and extension access.",
     ],
     partners: [
       "JMSF Agribusiness Nigeria Limited",
@@ -738,7 +738,7 @@ export const PUBLICATIONS = [
     year: 2026,
     category: "Institutional Forums & Briefs",
     platform:
-      "Lagos Business School — Nigeria Agribusiness Data & Investment Hub (NADIH)",
+      "Lagos Business School – Nigeria Agribusiness Data & Investment Hub (NADIH)",
     summary:
       "Institutional brief and ecosystem dialogue synthesis examining how coordinated, interoperable agricultural data infrastructure can de-risk private investment, sharpen policy formulation, and strengthen food-system resilience in Nigeria.",
     mobileSummary:
@@ -783,7 +783,7 @@ export const PUBLICATIONS = [
     mobileSummary:
       "Field reflection from training 2,000 smallholder farmers, exposing foundational bottlenecks in rural productivity.",
     keyTakeaways: [
-      "Field diagnostics across training cohorts revealed acute institutional deficits—including overwhelming absence of formal land titling and severe gaps in agricultural extension delivery.",
+      "Field diagnostics across training cohorts revealed acute institutional deficits–including overwhelming absence of formal land titling and severe gaps in agricultural extension delivery.",
       "Scheduling training modules during early-to-midday windows respected farming calendars while maximising farmer participation.",
       "Calls for deliberate investment in rural infrastructure, extension systems, finance, and logistics to unlock smallholder food supply.",
     ],
@@ -794,7 +794,7 @@ export const PUBLICATIONS = [
     date: "April 2018",
     year: 2018,
     category: "Technical Articles",
-    platform: "Executive Perspective — Lagos Business School AgMP Alumni",
+    platform: "Executive Perspective – Lagos Business School AgMP Alumni",
     summary:
       "Executive reflection on the intersection of rigorous management education at Lagos Business School's Agribusiness Management Programme (AgMP8) and founding an advisory firm dedicated to solving Nigeria's agribusiness paradox.",
     mobileSummary:
@@ -878,7 +878,7 @@ export const HONOURS_AWARDS = [
     id: "award-cvl-2015",
     title: "Agric Legend of the Year 2015",
     issuer:
-      "Centre for Values and Leadership (CVL), led by Prof. Pat Utomi — Lagos Business School",
+      "Centre for Values and Leadership (CVL), led by Prof. Pat Utomi – Lagos Business School",
     date: "November 2015",
     citation:
       "Awarded in recognition of instituting transformative change across Nigeria's tomato value chain by championing Good Handling Practices (GHP) to curb post-harvest waste, elevate produce quality, and introduce Returnable Plastic Crates (RPCs) into national supply corridors.",
@@ -916,7 +916,7 @@ export const MEDIA_APPEARANCES = [
   {
     id: "media-aaes-2026",
     title:
-      "Africa Agricultural Extension Summit (AAES 2026) — Data & Intelligence in Advisory Systems",
+      "Africa Agricultural Extension Summit (AAES 2026) – Data & Intelligence in Advisory Systems",
     outlet: "Extension Africa · Abuja",
     date: "September 2026",
     type: "Industry Summit",
@@ -932,7 +932,7 @@ export const MEDIA_APPEARANCES = [
   {
     id: "media-lbs-nadih-2026",
     title:
-      "Agribusiness Data & Investment Forum — Building Agricultural Intelligence",
+      "Agribusiness Data & Investment Forum – Building Agricultural Intelligence",
     outlet: "Lagos Business School, Pan-Atlantic University",
     date: "2026",
     type: "Institutional Forum",
@@ -951,7 +951,7 @@ export const MEDIA_APPEARANCES = [
     id: "media-cnbc-2023",
     title:
       "How India's Rice Export Ban Impacts Global and Nigerian Rice Markets",
-    outlet: "CNBC Africa — Power Lunch West Africa",
+    outlet: "CNBC Africa – Power Lunch West Africa",
     date: "July 2023",
     type: "Broadcast Interview",
     summary:
@@ -1070,7 +1070,7 @@ export const LIGHTBOX_GALLERY = [
     id: "gal-portrait",
     src: "/images/richard-portrait.jpg",
     alt: "Executive portrait of Richard Ogundele, FIAMN",
-    title: "Richard Ogundele, FIAMN — Executive Portrait",
+    title: "Richard Ogundele, FIAMN – Executive Portrait",
     category: "Executive Profile",
     caption:
       "Over 25 years of executive leadership advancing agricultural value chains, market systems development, and public-private partnerships across Nigeria and Africa.",

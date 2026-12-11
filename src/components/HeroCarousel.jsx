@@ -7,7 +7,7 @@ import styles from "./HeroCarousel.module.css";
 const SLIDE_DURATION_MS = 7000;
 
 /**
- * HeroCarousel — Executive rotating hero carousel showcasing Richard Ogundele's
+ * HeroCarousel – Executive rotating hero carousel showcasing Richard Ogundele's
  * portrait, credentials, active leadership mandates, and rotating editorial slides.
  */
 export function HeroCarousel() {

@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import styles from "./BackToTopButton.module.css";
 
 /**
- * BackToTopButton — Smoothly reveals once scrolled past 360px
+ * BackToTopButton – Smoothly reveals once scrolled past 360px
  * and scrolls the viewport back to the top on click.
  */
 export function BackToTopButton() {

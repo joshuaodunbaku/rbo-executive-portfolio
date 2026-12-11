@@ -16,7 +16,7 @@ const ENQUIRY_TYPES = [
 ];
 
 /**
- * ContactPage — Executive enquiry desk powered by React Hook Form with
+ * ContactPage – Executive enquiry desk powered by React Hook Form with
  * full validation, accessible error announcements, and institutional desk details.
  */
 export function ContactPage() {
@@ -121,7 +121,7 @@ export function ContactPage() {
                             className="h4 mb-2"
                             style={{ color: "var(--color-forest)" }}
                           >
-                            Enquiry Received — Reference #
+                            Enquiry Received – Reference #
                             {submittedData.referenceId}
                           </h3>
                           <p

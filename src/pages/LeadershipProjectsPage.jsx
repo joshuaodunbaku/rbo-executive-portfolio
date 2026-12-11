@@ -21,7 +21,7 @@ const PROJECT_CATEGORIES = [
 ];
 
 /**
- * LeadershipProjectsPage — Showcases current executive appointments, previous
+ * LeadershipProjectsPage – Showcases current executive appointments, previous
  * institutional roles, filterable flagship projects with documented evidence,
  * visual field archive with full-screen lightbox, and partner collaborations.
  */

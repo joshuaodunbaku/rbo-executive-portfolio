@@ -4,7 +4,7 @@ import { Reveal } from "../components/Reveal";
 import { EXECUTIVE_PROFILE } from "../data/executiveData";
 
 /**
- * TermsPage — Terms and Conditions of use for the official executive website
+ * TermsPage – Terms and Conditions of use for the official executive website
  * of Richard Ogundele.
  */
 export function TermsPage() {
@@ -49,9 +49,9 @@ export function TermsPage() {
                     2. Informational Purpose &amp; Advisory Disclaimer
                   </h2>
                   <p>
-                    Content published on this website—including executive
+                    Content published on this website–including executive
                     summaries, sector commentary, agricultural policy
-                    reflections, and project documentation—is provided solely
+                    reflections, and project documentation–is provided solely
                     for professional, institutional, and informational purposes.
                     Nothing on this website constitutes binding investment,
                     financial, legal, or formal consulting advice without a

@@ -24,7 +24,7 @@ const LEADERSHIP_PHILOSOPHY = [
   {
     index: "03",
     title: "Inclusive Participation Across the Value Chain",
-    body: "Smallholder farmers—particularly women producers and rural processors—form the bedrock of domestic food supply. Structural bottlenecks such as land tenure, extension gaps, and post-harvest waste must be addressed deliberately.",
+    body: "Smallholder farmers–particularly women producers and rural processors–form the bedrock of domestic food supply. Structural bottlenecks such as land tenure, extension gaps, and post-harvest waste must be addressed deliberately.",
   },
   {
     index: "04",
@@ -34,7 +34,7 @@ const LEADERSHIP_PHILOSOPHY = [
 ];
 
 /**
- * AboutPage — Executive biography, career journey, education, international training,
+ * AboutPage – Executive biography, career journey, education, international training,
  * professional memberships, and leadership philosophy of Richard Ogundele, FIAMN.
  */
 export function AboutPage() {
@@ -197,7 +197,7 @@ export function AboutPage() {
                     Founder and Chief Executive Officer of JMSF Agribusiness
                     Nigeria Limited
                   </strong>
-                  —an agricultural advisory and private-sector development
+                  –an agricultural advisory and private-sector development
                   consultancy established in 2018 that has delivered research,
                   value-chain diagnostics, investor facilitation, and
                   smallholder capacity-building programmes for leading
@@ -215,7 +215,7 @@ export function AboutPage() {
 
                 <p>
                   Prior to founding JMSF Agribusiness, Richard spent a decade in
-                  senior international development leadership roles—first with
+                  senior international development leadership roles–first with
                   German Technical and International Cooperation (
                   <strong>GTZ / GIZ</strong>, 2007–2012) as Agribusiness
                   Programme Promotion Officer and Value Chain Adviser, and
@@ -231,7 +231,7 @@ export function AboutPage() {
                   During his tenure on DFID GEMS4, Richard spearheaded Nigeria's
                   watershed Good Handling Practices (GHP) and Returnable Plastic
                   Crates (RPC) intervention in the tomato supply
-                  chain—confronting documented average 41% transit damage in
+                  chain–confronting documented average 41% transit damage in
                   woven raffia baskets and forging formal B2B supply contracts
                   with High-Value Markets such as Shoprite. That work earned him
                   two national honours in November 2015: the{" "}

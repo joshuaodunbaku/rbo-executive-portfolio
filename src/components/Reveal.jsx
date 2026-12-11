@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from "framer-motion";
 
 /**
- * Reveal — Editorial scroll-triggered fade-in animation component.
+ * Reveal – Editorial scroll-triggered fade-in animation component.
  * Automatically respects user reduced-motion accessibility preferences.
  */
 export function Reveal({ children, delay = 0, y = 22, className }) {

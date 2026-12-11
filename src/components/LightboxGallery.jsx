@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import styles from "./LightboxGallery.module.css";
 
 /**
- * LightboxModal — Full-screen accessible image lightbox viewer supporting
+ * LightboxModal – Full-screen accessible image lightbox viewer supporting
  * Escape, ArrowLeft, ArrowRight keyboard controls, thumbnail navigation, and captions.
  */
 export function LightboxModal({ images, activeIndex, onClose, onSelectIndex }) {
