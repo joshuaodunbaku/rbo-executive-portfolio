@@ -65,13 +65,15 @@ export function HeroCarousel() {
       <div className={`container ${styles.containerInner}`}>
         <div className="row align-items-center g-4 g-lg-5">
           {/* Left Narrative & Rotating Editorial Slide Content */}
-          <div className="col-lg-7 col-xl-7 order-2 order-md-1">
+          <div className="col-md-7 col-xl-7 order-2 order-md-1">
+            <div className="d-none d-md-block">
             <div className={styles.identityPill}>
               <span className={styles.identityDot} aria-hidden="true" />
               <span>
                 {EXECUTIVE_PROFILE.displayName} &nbsp;&middot;&nbsp; Over 25
                 Years in Agribusiness &amp; PSD
               </span>
+            </div>
             </div>
 
             <div className={`${styles.slideContentStage}`} aria-live="polite">
@@ -150,7 +152,6 @@ export function HeroCarousel() {
                   );
                 })}
               </div>
-
               <div className={styles.arrowGroup}>
                 <button
                   type="button"
@@ -184,10 +185,11 @@ export function HeroCarousel() {
                 </button>
               </div>
             </div>
+            
           </div>
 
           {/* Right Anchored Executive Portrait & Credentials */}
-          <div className="col-lg-5 col-xl-4 offset-xl-1 order-1 order-md-2">
+          <div className="col-md-5 col-xl-4 offset-xl-1 order-1 order-md-2">
             <div className="d-block d-md-none">
               <div className={styles.identityPill}>
                 <span className={styles.identityDot} aria-hidden="true" />
