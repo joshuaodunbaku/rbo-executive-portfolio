@@ -24,6 +24,7 @@ import styles from "./HomePage.module.css";
 export function HomePage() {
   const [lightboxIndex, setLightboxIndex] = useState(null);
   const [expandedTimeline, setExpandedTimeline] = useState(false);
+  const [expandedIntro, setExpandedIntro] = useState(false);
 
   const openProjectInLightbox = (imageSrc) => {
     const matchIdx = LIGHTBOX_GALLERY.findIndex((img) => img.src === imageSrc);
@@ -48,9 +49,9 @@ export function HomePage() {
         aria-label="Verified executive overview"
       >
         <div className="container">
-          <div className="row g-0">
+          <div className="row g-0 justify-content-center text-center text-sm-start">
             {/* col 1 */}
-            <div className="col-sm-6 col-lg-3">
+            <div className="col-3 col-md-6 col-lg-3">
               <div className={styles.factCell}>
                 <p className={styles.factValue}>25+</p>
                 <p className={styles.factLabel}>
@@ -60,7 +61,7 @@ export function HomePage() {
               </div>
             </div>
               {/* col 2 */}
-            <div className="col-sm-6 col-lg-3">
+            <div className="col-3 col-md-6 col-lg-3">
               <div className={styles.factCell}>
                 <p className={styles.factValue}>3</p>
                 <p className={styles.factLabel}>
@@ -69,7 +70,7 @@ export function HomePage() {
                 </p>
               </div>
             </div>
-            <div className="col-sm-6 col-lg-3">
+            <div className="col-3 col-md-6 col-lg-3">
               <div className={styles.factCell}>
                 <p className={styles.factValue}>18</p>
                 <p className={styles.factLabel}>
@@ -78,7 +79,7 @@ export function HomePage() {
                 </p>
               </div>
             </div>
-            <div className="col-sm-6 col-lg-3">
+            <div className="col-3 col-md-6 col-lg-3">
               <div className={styles.factCell}>
                 <p className={styles.factValue}>2015</p>
                 <p className={styles.factLabel}>
@@ -113,7 +114,7 @@ export function HomePage() {
                 <p className="editorial-lead">
                   {EXECUTIVE_PROFILE.professionalBioLead}
                 </p>
-                <p>
+                <p className="d-md-block d-none">
                   Across executive advisory engagements, bilateral development
                   programmes (including UK DFID/FCDO and German International
                   Cooperation GIZ), and institutional governance roles, Richard
@@ -122,6 +123,41 @@ export function HomePage() {
                   waste in perishable corridors to coordinating national
                   agricultural intelligence at Lagos Business School.
                 </p>
+                <div className="d-md-none">
+                  {!expandedIntro ? (
+                    <p>
+                      Across executive advisory engagements, bilateral development
+                      programmes (including UK...
+                    </p>
+                  ) : (
+                    <p>
+                      Across executive advisory engagements, bilateral development
+                      programmes (including UK DFID/FCDO and German International
+                      Cooperation GIZ), and institutional governance roles, Richard
+                      has consistently focused on solving structural bottlenecks
+                      across Nigeria's food economy—from eliminating post-harvest
+                      waste in perishable corridors to coordinating national
+                      agricultural intelligence at Lagos Business School.
+                    </p>
+                  )}
+                  <button
+                    className="btn btn-link p-0 fw-semibold mt-2"
+                    style={{ color: "var(--color-emerald-accessible)" }}
+                    onClick={() => setExpandedIntro(!expandedIntro)}
+                  >
+                    {expandedIntro ? (
+                      <>
+                        <span>Show Less</span>
+                        <i className="bi bi-chevron-up ms-1" aria-hidden="true" />
+                      </>
+                    ) : (
+                      <>
+                        <span>Read More</span>
+                        <i className="bi bi-chevron-down ms-1" aria-hidden="true" />
+                      </>
+                    )}
+                  </button>
+                </div>
                 <div className="d-flex flex-wrap gap-3 mt-4">
                   <Link
                     to="/about"
@@ -179,6 +215,19 @@ export function HomePage() {
                 <Reveal delay={idx * 0.08} className="h-100">
                   <article className="editorial-card d-flex flex-column">
                     <div className={styles.mandateAccent} aria-hidden="true" />
+                    {item.image && (
+                      <div
+                        className="mb-3 rounded overflow-hidden"
+                        style={{ height: "180px", backgroundColor: "var(--bg-subtle)" }}
+                      >
+                        <img
+                          src={item.image}
+                          alt={item.imageAlt || item.organisation}
+                          className="w-100 h-100 object-fit-cover"
+                          style={{ objectPosition: "center 20%" }}
+                        />
+                      </div>
+                    )}
                     <div className={styles.mandateCardTop}>
                       <span className="icon-frame" aria-hidden="true">
                         <i className={`bi ${item.icon}`} />
@@ -367,9 +416,10 @@ export function HomePage() {
             </div>
           </Reveal>
 
+              <div className="d-none d-md-block">
           <div className="row g-4">
             {EXPERTISE_DOMAINS.map((domain, idx) => (
-              <div key={domain.id} className="col-md-6 col-xl-3 d-md-block d-none">
+              <div key={domain.id} className="col-md-6 col-xl-3">
                 <Reveal delay={(idx % 4) * 0.06} className="h-100">
                   <article className="editorial-card d-flex flex-column">
                     <div className="d-flex align-items-center justify-content-between mb-3">
@@ -396,10 +446,31 @@ export function HomePage() {
                 </Reveal>
               </div>
             ))}
-            {EXPERTISE_DOMAINS.slice(0, 4).map((domain, idx) => (
-              <div key={`mobile-${domain.id}`} className="col-6 d-md-none">
+          </div>
+
+              </div>
+
+          <div
+            className="d-md-none overflow-auto pb-2"
+            style={{
+              display: "flex",
+              gap: "1rem",
+              scrollSnapType: "x mandatory",
+              scrollbarWidth: "none",
+              msOverflowStyle: "none",
+            }}
+          >
+            {EXPERTISE_DOMAINS.map((domain, idx) => (
+              <div
+                key={`mobile-${domain.id}`}
+                style={{
+                  flex: "0 0 85%",
+                  maxWidth: "320px",
+                  scrollSnapAlign: "start",
+                }}
+              >
                 <Reveal delay={(idx % 4) * 0.06} className="h-100">
-                  <article className="editorial-card d-flex flex-column">
+                  <article className="editorial-card d-flex flex-column h-100">
                     <div className="d-flex align-items-center justify-content-between mb-3">
                       <span className="icon-frame" aria-hidden="true">
                         <i className={`bi ${domain.icon}`} />

@@ -116,6 +116,8 @@ export const CURRENT_APPOINTMENTS = [
     period: "Present",
     status: "Current Executive Appointment",
     icon: "bi-diagram-3",
+    image: "/images/hero-nadih-forum.jpg",
+    imageAlt: "Richard Ogundele at Nigeria Agribusiness Data & Investment Hub forum at Lagos Business School",
     summary:
       "Providing technical leadership for the Nigeria Agribusiness Data & Investment Hub (NADIH), an initiative focused on strengthening Nigeria's agricultural data ecosystem through improved coordination, data governance, and access to decision-useful intelligence for policymakers, investors, and other food-system stakeholders.",
     responsibilities: [
@@ -137,6 +139,8 @@ export const CURRENT_APPOINTMENTS = [
     period: "January 2018 – Present",
     status: "Current Executive Appointment",
     icon: "bi-building-check",
+    image: "/images/jmsf-appointment.jpg",
+    imageAlt: "JMSF Agribusiness",
     summary:
       "Founded and leads JMSF Agribusiness Nigeria Limited, an agribusiness advisory and private-sector development firm working across agricultural value chains, market systems development, enterprise development, research, and programme implementation.",
     responsibilities: [
@@ -158,6 +162,8 @@ export const CURRENT_APPOINTMENTS = [
     period: "May 2022 – Present",
     status: "Current Executive Appointment",
     icon: "bi-flower1",
+    image: "/images/hero-greenport-cea.jpg",
+    imageAlt: "Richard Ogundele at Greenport Nigeria greenhouse facility",
     summary:
       "Providing executive leadership to Greenport Nigeria, an initiative focused on advancing modern horticulture, greenhouse business development, and collaboration among agricultural operators, technology providers, and sector institutions.",
     responsibilities: [
