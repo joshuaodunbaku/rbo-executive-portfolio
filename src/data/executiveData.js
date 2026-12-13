@@ -342,6 +342,8 @@ export const EDUCATION_QUALIFICATIONS = [
     location: "Abuja / Lagos, Nigeria",
     specialization: "Agribusiness Management & Executive Leadership",
     category: "Executive & International Training",
+    logo: "/images/logo-lbs.png",
+    logoAlt: "Lagos Business School logo",
   },
   {
     id: "rsust-mphil",
@@ -351,6 +353,8 @@ export const EDUCATION_QUALIFICATIONS = [
     location: "Port Harcourt, Rivers State, Nigeria",
     specialization: "Waste Management & Sanitary Landfill Technology",
     category: "Academic Degree",
+    logo: "/images/logo-rsu.svg",
+    logoAlt: "Rivers State University logo",
   },
   {
     id: "ui-bsc",
@@ -360,6 +364,8 @@ export const EDUCATION_QUALIFICATIONS = [
     location: "Ibadan, Oyo State, Nigeria",
     specialization: "Botany and Plant Biology",
     category: "Academic Degree",
+    logo: "/images/logo-ui.gif",
+    logoAlt: "University of Ibadan logo",
   },
   {
     id: "giz-farm-econ",
@@ -368,6 +374,8 @@ export const EDUCATION_QUALIFICATIONS = [
     institution: "GIZ Headquarters Training Unit",
     location: "Eschborn, Germany",
     category: "Executive & International Training",
+    logo: "/images/logo-giz.svg",
+    logoAlt: "GIZ logo",
   },
   {
     id: "ilo-turin",
@@ -376,15 +384,19 @@ export const EDUCATION_QUALIFICATIONS = [
     institution: "International Training Centre of the ILO (ITC-ILO)",
     location: "Turin, Italy",
     category: "Executive & International Training",
+    logo: "/images/logo-itcilo.svg",
+    logoAlt: "ITC-ILO logo",
   },
   {
     id: "uni-kassel",
     year: "2010",
     qualification:
       "International Training Programme: Certification of Agricultural Commodities & Accreditation for Certifying Bodies",
-    institution: "DTSL, University of Kassel (Uni-Kassel)",
+    institution: "DITSL, University of Kassel",
     location: "Witzenhausen, Germany",
     category: "Executive & International Training",
+    logo: "/images/logo-kassel.svg",
+    logoAlt: "University of Kassel logo",
   },
   {
     id: "cjp-jaipur",
@@ -396,12 +408,24 @@ export const EDUCATION_QUALIFICATIONS = [
     category: "Executive & International Training",
   },
   {
+    id: "valuelinks-gtz",
+    year: "2008",
+    qualification:
+      "Value Chain Development & Management – ValueLinks Concepts",
+    institution:
+      "International Value Links Development Association with IDC & GTZ",
+    location: "Oestrich-Winkel / Frankfurt am Main, Germany",
+    category: "Executive & International Training",
+  },
+  {
     id: "gtc-london",
     year: "2006",
     qualification: "Building an Effective Training Administration",
     institution: "GTC London",
     location: "London, United Kingdom",
     category: "Executive & International Training",
+    logo: "/images/logo-gtc-london.png",
+    logoAlt: "GTC London logo",
   },
 ];
 
@@ -412,6 +436,8 @@ export const PROFESSIONAL_AFFILIATIONS = [
     period: "March 2019 – Present",
     description:
       "Professional body uniting trained agribusiness leaders and sector specialists advancing ethical, competitive agribusiness practice across Nigeria.",
+    logo: "/images/logo-iamn.png",
+    logoAlt: "IAMN logo",
   },
   {
     organisation:
@@ -420,6 +446,18 @@ export const PROFESSIONAL_AFFILIATIONS = [
     period: "2018 – Present",
     description:
       "Actively contributes industry insight and executive mentorship to emerging agribusiness founders and senior managers enrolled in Pan-Atlantic University's flagship AgMP.",
+    logo: "/images/logo-lbs.png",
+    logoAlt: "Lagos Business School logo",
+  },
+  {
+    organisation:
+      "Horticultural Society of Nigeria (HORTSON / FHSN)",
+    role: "Fellow (FHSN)",
+    period: "November 2025 – Present",
+    description:
+      "Registered professional society advancing horticultural science, safe produce practices, and post-harvest excellence across Nigeria; a member society of the International Society for Horticultural Science (ISHS).",
+    logo: "/images/logo-fhsn.png",
+    logoAlt: "Horticultural Society of Nigeria logo",
   },
   {
     organisation:
@@ -428,6 +466,7 @@ export const PROFESSIONAL_AFFILIATIONS = [
     period: "Ongoing Collaboration",
     description:
       "Engages alongside Nigerian fresh produce growers, exporters, and bilateral chambers to elevate post-harvest standards and agro-processing equipment adoption.",
+    note: "Official logo pending – association domain currently inactive.",
   },
 ];
 
@@ -711,7 +750,7 @@ export const FLAGSHIP_PROJECTS = [
 export const INSTITUTIONAL_COLLABORATIONS = [
   {
     name: "Lagos Business School, Pan-Atlantic University",
-    logo: "https://cdn.brandfetch.io/domain/lbs.edu.ng/fallback/lettermark/theme/light/h/400/w/400/logo?c=1bfwsmEH20zzEfSNTed",
+    logo: "/images/logo-lbs.png",
     logoAlt: "Lagos Business School logo",
   },
   {
@@ -727,13 +766,12 @@ export const INSTITUTIONAL_COLLABORATIONS = [
   },
   {
     name: "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)",
-    logo: "/images/logo-giz.png",
+    logo: "/images/logo-giz.svg",
     logoAlt: "GIZ logo",
-    note: "Download from GIZ Corporate Design Center: https://www.giz.de/cdc",
   },
   {
     name: "International Institute of Tropical Agriculture (IITA)",
-    logo: "https://brandidentityapi.com/logo/iita.org",
+    logo: "/images/logo-iita.png",
     logoAlt: "IITA logo",
   },
   {

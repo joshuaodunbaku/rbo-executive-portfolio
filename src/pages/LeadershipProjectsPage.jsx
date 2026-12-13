@@ -496,7 +496,7 @@ export function LeadershipProjectsPage() {
             </div>
             <div className="row g-2 g-md-3">
               {INSTITUTIONAL_COLLABORATIONS.map((org) => (
-                <div key={org} className="col-sm-6 col-lg-4">
+                <div key={org.name} className="col-sm-6 col-lg-4">
                   <div
                     className="px-3 py-2 rounded-2 d-flex align-items-center gap-2"
                     style={{
@@ -512,7 +512,7 @@ export function LeadershipProjectsPage() {
                       style={{ color: "var(--color-emerald-accessible)" }}
                       aria-hidden="true"
                     />
-                    <span>{org}</span>
+                    <span>{org.name}</span>
                   </div>
                 </div>
               ))}

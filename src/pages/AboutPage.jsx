@@ -352,27 +352,40 @@ export function AboutPage() {
                 </h3>
                 <div className="d-flex flex-column gap-3">
                   {academicDegrees.map((edu) => (
-                    <div key={edu.id} className="editorial-card-static p-4">
-                      <span className="editorial-badge mb-2">{edu.year}</span>
-                      <h4 className="h5 mb-1">{edu.qualification}</h4>
-                      <p
-                        className="small fw-semibold mb-1"
-                        style={{ color: "var(--color-forest)" }}
-                      >
-                        {edu.institution}
-                      </p>
-                      <p
-                        className="small mb-1"
-                        style={{ color: "var(--ink-muted)" }}
-                      >
-                        <i className="bi bi-geo-alt me-1" aria-hidden="true" />
-                        {edu.location}
-                      </p>
-                      {edu.specialization && (
-                        <p className="small mb-0 mt-2">
-                          <strong>Focus:</strong> {edu.specialization}
-                        </p>
-                      )}
+                    <div key={edu.id} className="editorial-card p-4">
+                      <div className="d-flex gap-3">
+                        {edu.logo && (
+                          <div className="logo-container-lg">
+                            <img
+                              src={edu.logo}
+                              alt={edu.logoAlt}
+                              loading="lazy"
+                            />
+                          </div>
+                        )}
+                        <div className="flex-grow-1">
+                          <span className="editorial-badge mb-2">{edu.year}</span>
+                          <h4 className="h5 mb-1">{edu.qualification}</h4>
+                          <p
+                            className="small fw-semibold mb-1"
+                            style={{ color: "var(--color-forest)" }}
+                          >
+                            {edu.institution}
+                          </p>
+                          <p
+                            className="small mb-1"
+                            style={{ color: "var(--ink-muted)" }}
+                          >
+                            <i className="bi bi-geo-alt me-1" aria-hidden="true" />
+                            {edu.location}
+                          </p>
+                          {edu.specialization && (
+                            <p className="small mb-0 mt-2">
+                              <strong>Focus:</strong> {edu.specialization}
+                            </p>
+                          )}
+                        </div>
+                      </div>
                     </div>
                   ))}
                 </div>
@@ -396,23 +409,36 @@ export function AboutPage() {
                 <div className="row g-3">
                   {executiveTraining.map((edu) => (
                     <div key={edu.id} className="col-md-6">
-                      <div className="editorial-card-static p-4 h-100">
-                        <span className="editorial-badge mb-2">{edu.year}</span>
-                        <h4 className="h6 fw-semibold mb-2">
-                          {edu.qualification}
-                        </h4>
-                        <p
-                          className="small fw-medium mb-1"
-                          style={{ color: "var(--color-forest)" }}
-                        >
-                          {edu.institution}
-                        </p>
-                        <p
-                          className="small mb-0"
-                          style={{ color: "var(--ink-muted)" }}
-                        >
-                          {edu.location}
-                        </p>
+                      <div className="editorial-card p-4 h-100">
+                        <div className="d-flex gap-3">
+                          {edu.logo && (
+                            <div className="logo-container-md">
+                              <img
+                                src={edu.logo}
+                                alt={edu.logoAlt}
+                                loading="lazy"
+                              />
+                            </div>
+                          )}
+                          <div className="flex-grow-1">
+                            <span className="editorial-badge mb-2">{edu.year}</span>
+                            <h4 className="h6 fw-semibold mb-2">
+                              {edu.qualification}
+                            </h4>
+                            <p
+                              className="small fw-medium mb-1"
+                              style={{ color: "var(--color-forest)" }}
+                            >
+                              {edu.institution}
+                            </p>
+                            <p
+                              className="small mb-0"
+                              style={{ color: "var(--ink-muted)" }}
+                            >
+                              {edu.location}
+                            </p>
+                          </div>
+                        </div>
                       </div>
                     </div>
                   ))}
@@ -437,19 +463,32 @@ export function AboutPage() {
                   {PROFESSIONAL_AFFILIATIONS.map((aff) => (
                     <div
                       key={aff.organisation}
-                      className="editorial-card-static p-4"
+                      className="editorial-card p-4"
                     >
-                      <div className="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
-                        <h3 className="h5 mb-0">{aff.organisation}</h3>
-                        <span className="editorial-badge">{aff.period}</span>
+                      <div className="d-flex gap-3">
+                        {aff.logo && (
+                          <div className="logo-container-md">
+                            <img
+                              src={aff.logo}
+                              alt={aff.logoAlt}
+                              loading="lazy"
+                            />
+                          </div>
+                        )}
+                        <div className="flex-grow-1">
+                          <div className="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+                            <h3 className="h5 mb-0">{aff.organisation}</h3>
+                            <span className="editorial-badge">{aff.period}</span>
+                          </div>
+                          <p
+                            className="small fw-semibold mb-2"
+                            style={{ color: "var(--color-forest)" }}
+                          >
+                            {aff.role}
+                          </p>
+                          <p className="small mb-0">{aff.description}</p>
+                        </div>
                       </div>
-                      <p
-                        className="small fw-semibold mb-2"
-                        style={{ color: "var(--color-forest)" }}
-                      >
-                        {aff.role}
-                      </p>
-                      <p className="small mb-0">{aff.description}</p>
                     </div>
                   ))}
                 </div>
