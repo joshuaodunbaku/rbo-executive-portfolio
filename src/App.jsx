@@ -10,6 +10,7 @@ import { LeadershipProjectsPage } from "./pages/LeadershipProjectsPage";
 import { PublicationsPage } from "./pages/PublicationsPage";
 import { MediaRecognitionPage } from "./pages/MediaRecognitionPage";
 import { ContactPage } from "./pages/ContactPage";
+import { GalleryPage } from "./pages/GalleryPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
 import { TermsPage } from "./pages/TermsPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
@@ -28,19 +29,20 @@ export function App() {
             <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/about" element={<AboutPage />} />
-              {/* <Route path="/expertise" element={<ExpertisePage />} /> */}
-              {/* <Route
+              <Route path="/expertise" element={<ExpertisePage />} />
+              <Route
                 path="/leadership-projects"
                 element={<LeadershipProjectsPage />}
-              /> */}
-              {/* <Route path="/publications" element={<PublicationsPage />} /> */}
-              {/* <Route
+              />
+              <Route path="/publications" element={<PublicationsPage />} />
+              <Route
                 path="/media-recognition"
                 element={<MediaRecognitionPage />}
-              /> */}
+              />
+              <Route path="/gallery" element={<GalleryPage />} />
               <Route path="/contact" element={<ContactPage />} />
-              {/* <Route path="/privacy-policy" element={<PrivacyPolicyPage />} /> */}
-              {/* <Route path="/terms-and-conditions" element={<TermsPage />} /> */}
+              <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+              <Route path="/terms-and-conditions" element={<TermsPage />} />
               {/* 404 fallback route */}
               <Route path="*" element={<NotFoundPage />} />
             </Routes>

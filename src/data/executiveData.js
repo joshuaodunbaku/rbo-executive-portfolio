@@ -709,24 +709,99 @@ export const FLAGSHIP_PROJECTS = [
 ];
 
 export const INSTITUTIONAL_COLLABORATIONS = [
-  "Lagos Business School, Pan-Atlantic University",
-  "World Bank",
-  "UK FCDO (formerly DFID)",
-  "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)",
-  "International Institute of Tropical Agriculture (IITA)",
-  "International Labour Organization (ILO)",
-  "Government of the Netherlands",
-  "Royal Danish Government",
-  "Heifer International",
-  "TechnoServe",
-  "International Fertilizer Development Center (IFDC)",
-  "Global Alliance for Improved Nutrition (GAIN)",
-  "Pyxera Global",
-  "AFOS Foundation",
-  "GBfoods",
-  "Augmentum Advisory",
-  "Coffey International",
-  "Institute of Agribusiness Management Nigeria (IAMN)",
+  {
+    name: "Lagos Business School, Pan-Atlantic University",
+    logo: "https://cdn.brandfetch.io/domain/lbs.edu.ng/fallback/lettermark/theme/light/h/400/w/400/logo?c=1bfwsmEH20zzEfSNTed",
+    logoAlt: "Lagos Business School logo",
+  },
+  {
+    name: "World Bank",
+    logo: "https://www.worldbank.org/content/dam/wbr/logo/logo-wb-header-en.svg",
+    logoAlt: "World Bank logo",
+  },
+  {
+    name: "UK FCDO (formerly DFID)",
+    logo: "/images/logo-fcdo.png",
+    logoAlt: "UK FCDO logo",
+    note: "Download from UK Government Brand Portal: https://www.brand.gov.uk/department/foreign-commonwealth-development-office/",
+  },
+  {
+    name: "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)",
+    logo: "/images/logo-giz.png",
+    logoAlt: "GIZ logo",
+    note: "Download from GIZ Corporate Design Center: https://www.giz.de/cdc",
+  },
+  {
+    name: "International Institute of Tropical Agriculture (IITA)",
+    logo: "https://brandidentityapi.com/logo/iita.org",
+    logoAlt: "IITA logo",
+  },
+  {
+    name: "International Labour Organization (ILO)",
+    logo: "/images/logo-ilo.png",
+    logoAlt: "ILO logo",
+    note: "Permission required from brand@ilo.org",
+  },
+  {
+    name: "Government of the Netherlands",
+    logo: "/images/logo-netherlands.png",
+    logoAlt: "Government of the Netherlands logo",
+  },
+  {
+    name: "Royal Danish Government",
+    logo: "/images/logo-denmark.png",
+    logoAlt: "Royal Danish Government logo",
+  },
+  {
+    name: "Heifer International",
+    logo: "/images/logo-heifer.png",
+    logoAlt: "Heifer International logo",
+  },
+  {
+    name: "TechnoServe",
+    logo: "/images/logo-technoserve.png",
+    logoAlt: "TechnoServe logo",
+  },
+  {
+    name: "International Fertilizer Development Center (IFDC)",
+    logo: "/images/logo-ifdc.png",
+    logoAlt: "IFDC logo",
+  },
+  {
+    name: "Global Alliance for Improved Nutrition (GAIN)",
+    logo: "/images/logo-gain.png",
+    logoAlt: "GAIN logo",
+  },
+  {
+    name: "Pyxera Global",
+    logo: "/images/logo-pyxera.png",
+    logoAlt: "Pyxera Global logo",
+  },
+  {
+    name: "AFOS Foundation",
+    logo: "/images/logo-afos.png",
+    logoAlt: "AFOS Foundation logo",
+  },
+  {
+    name: "GBfoods",
+    logo: "/images/logo-gbfoods.png",
+    logoAlt: "GBfoods logo",
+  },
+  {
+    name: "Augmentum Advisory",
+    logo: "/images/logo-augmentum.png",
+    logoAlt: "Augmentum Advisory logo",
+  },
+  {
+    name: "Coffey International",
+    logo: "/images/logo-coffey.png",
+    logoAlt: "Coffey International logo",
+  },
+  {
+    name: "Institute of Agribusiness Management Nigeria (IAMN)",
+    logo: "/images/logo-iamn.png",
+    logoAlt: "IAMN logo",
+  },
 ];
 
 export const PUBLICATIONS = [
@@ -750,6 +825,8 @@ export const PUBLICATIONS = [
     ],
     externalUrl:
       "https://www.lbs.edu.ng/building-agricultural-intelligence-for-better-investment-and-food-systems-outcomes/",
+    coverImage: "/images/publication-nadih-2026.jpg",
+    coverImageAlt: "Lagos Business School NADIH institutional brief cover",
   },
   {
     id: "pub-edo-poultry-2024",
@@ -769,6 +846,8 @@ export const PUBLICATIONS = [
       "Demonstrates the importance of combining technical husbandry training with structured enterprise coaching.",
     ],
     externalUrl: "https://www.linkedin.com/in/richard-ogundele-b6bb0023/",
+    coverImage: "/images/publication-edo-poultry-2024.jpg",
+    coverImageAlt: "Edo State poultry farmers capacity-building report cover",
   },
   {
     id: "pub-smallholders-2022",
@@ -787,6 +866,8 @@ export const PUBLICATIONS = [
       "Scheduling training modules during early-to-midday windows respected farming calendars while maximising farmer participation.",
       "Calls for deliberate investment in rural infrastructure, extension systems, finance, and logistics to unlock smallholder food supply.",
     ],
+    coverImage: "/images/publication-smallholders-2022.jpg",
+    coverImageAlt: "Smallholder farmers field diagnostics article cover",
   },
   {
     id: "pub-agmp8-2018",
@@ -804,6 +885,8 @@ export const PUBLICATIONS = [
       "Outlines the strategic thesis behind founding JMSF Agribusiness Nigeria Limited to bridge international development rigor with private-sector advisory execution.",
     ],
     externalUrl: "https://www.linkedin.com/in/richard-ogundele-b6bb0023/",
+    coverImage: "/images/publication-agmp8-2018.jpg",
+    coverImageAlt: "Lagos Business School AgMP8 executive reflection cover",
   },
   {
     id: "pub-rice-mapping-2017",
@@ -823,6 +906,8 @@ export const PUBLICATIONS = [
       "Highlights the indispensable role of granular sub-national data in achieving credible import substitution.",
     ],
     externalUrl: "https://www.linkedin.com/in/richard-ogundele-b6bb0023/",
+    coverImage: "/images/publication-rice-mapping-2017.jpg",
+    coverImageAlt: "National rice cluster mapping report cover",
   },
   {
     id: "pub-tomato-cleanup-2015",
@@ -841,6 +926,8 @@ export const PUBLICATIONS = [
     ],
     externalUrl:
       "https://www.linkedin.com/pulse/gems4-tomato-clean-up-richard-ogundele",
+    coverImage: "/images/publication-tomato-cleanup-2015.jpg",
+    coverImageAlt: "GEMS4 tomato cleanup post-harvest report cover",
   },
   {
     id: "pub-b2b-perishable-2015",
@@ -855,6 +942,8 @@ export const PUBLICATIONS = [
       "Articulates practical quality-specification alignment, grading protocols, and reliability guarantees required by modern retail chains.",
       "Shows how facilitated B2B deal rooms lower transaction friction and incentivise wholesale traders to invest in improved packaging.",
     ],
+    coverImage: "/images/publication-b2b-perishable-2015.jpg",
+    coverImageAlt: "B2B perishable produce sector technical note cover",
   },
   {
     id: "pub-climate-maize-tomato-2015",
@@ -870,6 +959,8 @@ export const PUBLICATIONS = [
       "Links climate volatility directly to supply-chain vulnerability in rain-fed production corridors.",
       "Advocates proactive investments in climate-resilient agronomy, storage, and structured market infrastructure.",
     ],
+    coverImage: "/images/publication-climate-maize-tomato-2015.jpg",
+    coverImageAlt: "Climate change maize and tomato import analysis cover",
   },
 ];
 
@@ -912,6 +1003,9 @@ export const MEDIA_APPEARANCES = [
     ],
     externalUrl:
       "https://www.cnbcafrica.com/media/7756209605721/ogundele-flooding-higher-inputs-costs-insecurity-drive-paddy-production-decline/",
+    thumbnail: "/images/media-cnbc-2025.jpg",
+    thumbnailAlt: "CNBC Africa broadcast interview thumbnail",
+    outletLogo: "https://www.cnbcafrica.com/static/assets/images/cnbc-africa-logo.svg",
   },
   {
     id: "media-aaes-2026",
@@ -928,6 +1022,8 @@ export const MEDIA_APPEARANCES = [
       "Integrating agricultural intelligence into public and private extension networks",
       "Bridging evidence gaps between data institutions and smallholder advisory agents",
     ],
+    thumbnail: "/images/media-aaes-2026.jpg",
+    thumbnailAlt: "Africa Agricultural Extension Summit speaking engagement thumbnail",
   },
   {
     id: "media-lbs-nadih-2026",
@@ -946,6 +1042,9 @@ export const MEDIA_APPEARANCES = [
     ],
     externalUrl:
       "https://www.lbs.edu.ng/building-agricultural-intelligence-for-better-investment-and-food-systems-outcomes/",
+    thumbnail: "/images/media-lbs-nadih-2026.jpg",
+    thumbnailAlt: "Lagos Business School NADIH forum thumbnail",
+    outletLogo: "https://cdn.brandfetch.io/domain/lbs.edu.ng/fallback/lettermark/theme/light/h/400/w/400/logo?c=1bfwsmEH20zzEfSNTed",
   },
   {
     id: "media-cnbc-2023",
@@ -965,6 +1064,9 @@ export const MEDIA_APPEARANCES = [
     ],
     externalUrl:
       "https://www.cnbcafrica.com/media/6331748790112/how-indias-rice-ban-impacts-global-rice-market",
+    thumbnail: "/images/media-cnbc-2023.jpg",
+    thumbnailAlt: "CNBC Africa rice export ban analysis thumbnail",
+    outletLogo: "https://www.cnbcafrica.com/static/assets/images/cnbc-africa-logo.svg",
   },
   {
     id: "media-cnbc-sept-2019",
@@ -983,6 +1085,9 @@ export const MEDIA_APPEARANCES = [
     ],
     externalUrl:
       "https://www.cnbcafrica.com/2019/nigeria-aims-to-checks-rice-smuggling-and-economic-implications-of-border-closures/",
+    thumbnail: "/images/media-cnbc-sept-2019.jpg",
+    thumbnailAlt: "CNBC Africa border closure panel discussion thumbnail",
+    outletLogo: "https://www.cnbcafrica.com/static/assets/images/cnbc-africa-logo.svg",
   },
   {
     id: "media-cnbc-feb-2019",
@@ -999,6 +1104,9 @@ export const MEDIA_APPEARANCES = [
       "Role of mechanisation and modular processing units in lowering production costs",
     ],
     externalUrl: "https://www.youtube.com/watch?v=M_gGB0DeY2g",
+    thumbnail: "/images/media-cnbc-feb-2019.jpg",
+    thumbnailAlt: "CNBC Africa rice self-sufficiency interview thumbnail",
+    outletLogo: "https://www.cnbcafrica.com/static/assets/images/cnbc-africa-logo.svg",
   },
 ];
 
@@ -1011,6 +1119,9 @@ export const LIGHTBOX_GALLERY = [
     category: "NADIH · Lagos Business School",
     caption:
       "Cross-sector leadership convening government policymakers, academia, development agencies, and investors around collaborative agricultural intelligence infrastructure.",
+    tags: ["forum", "data", "leadership", "institutional"],
+    date: "2026",
+    relatedProject: "proj-nadih",
   },
   {
     id: "gal-tomato-rpc",
@@ -1020,6 +1131,9 @@ export const LIGHTBOX_GALLERY = [
     category: "Post-Harvest Logistics · GEMS4",
     caption:
       "Introducing vented Returnable Plastic Crates and Good Handling Practices (GHP) to eliminate severe transit damage and connect Nigerian traders to formal retail off-takers.",
+    tags: ["project", "post-harvest", "logistics", "tomato"],
+    date: "2016",
+    relatedProject: "proj-tomato-ghp",
   },
   {
     id: "gal-greenport",
@@ -1029,6 +1143,9 @@ export const LIGHTBOX_GALLERY = [
     category: "Greenport Nigeria Project",
     caption:
       "Protected greenhouse cultivation systems advancing year-round horticultural productivity, precision irrigation, and resilient urban-rural food supply chains.",
+    tags: ["project", "horticulture", "greenhouse", "cea"],
+    date: "2022",
+    relatedProject: "proj-greenport",
   },
   {
     id: "gal-rice-belt",
@@ -1038,6 +1155,9 @@ export const LIGHTBOX_GALLERY = [
     category: "Rice Cluster Mapping & Policy",
     caption:
       "Mapping production corridors across 18 major rice-producing states to align smallholder aggregation, modular milling, and investment planning.",
+    tags: ["project", "rice", "value-chain", "mapping"],
+    date: "2017",
+    relatedProject: "proj-rice-mapping",
   },
   {
     id: "gal-smallholder",
@@ -1047,6 +1167,9 @@ export const LIGHTBOX_GALLERY = [
     category: "JMSF Agribusiness · Field Delivery",
     caption:
       "Structured farmer training and livelihood diagnostics reaching thousands of smallholder poultry and crop producers across Edo State and rural Nigeria.",
+    tags: ["project", "smallholder", "training", "capacity-building"],
+    date: "2024",
+    relatedProject: "proj-edo-poultry",
   },
   {
     id: "gal-data-desk",
@@ -1056,6 +1179,9 @@ export const LIGHTBOX_GALLERY = [
     category: "Research & Advisory",
     caption:
       "Translating granular geospatial cluster data and field diagnostics into actionable policy briefs and bankable agribusiness investment frameworks.",
+    tags: ["research", "data", "policy", "advisory"],
+    date: "2017",
+    relatedProject: "proj-rice-mapping",
   },
   {
     id: "gal-broadcast",
@@ -1065,6 +1191,9 @@ export const LIGHTBOX_GALLERY = [
     category: "Media & Thought Leadership",
     caption:
       "Contributing evidence-based sector perspectives on CNBC Africa covering grain markets, climate resilience, trade policy, and agricultural self-sufficiency.",
+    tags: ["media", "broadcast", "cnbc", "speaking"],
+    date: "2023",
+    relatedMedia: "media-cnbc-2023",
   },
   {
     id: "gal-portrait",
@@ -1074,5 +1203,74 @@ export const LIGHTBOX_GALLERY = [
     category: "Executive Profile",
     caption:
       "Over 25 years of executive leadership advancing agricultural value chains, market systems development, and public-private partnerships across Nigeria and Africa.",
+    tags: ["portrait", "executive", "profile"],
+    date: "2024",
   },
+];
+
+// Separate gallery collections for specific categories
+// Add images here when available - these will filter to specific gallery sections
+
+export const PROJECT_GALLERY = [
+  // Project field evidence, site visits, implementation photos
+  // Example structure:
+  // {
+  //   id: "pg-xxx",
+  //   src: "/images/project-xxx.jpg",
+  //   alt: "...",
+  //   title: "...",
+  //   category: "...",
+  //   caption: "...",
+  //   tags: ["project", "..."],
+  //   date: "YYYY",
+  //   relatedProject: "proj-xxx",
+  // },
+];
+
+export const MEDIA_GALLERY = [
+  // Broadcast screenshots, speaking engagement photos, forum appearances
+  // Example structure:
+  // {
+  //   id: "mg-xxx",
+  //   src: "/images/media-xxx.jpg",
+  //   alt: "...",
+  //   title: "...",
+  //   category: "...",
+  //   caption: "...",
+  //   tags: ["media", "speaking", "..."],
+  //   date: "YYYY",
+  //   relatedMedia: "media-xxx",
+  // },
+];
+
+export const AWARDS_GALLERY = [
+  // Award ceremony photos, trophy images, recognition events
+  // Example structure:
+  // {
+  //   id: "ag-xxx",
+  //   src: "/images/award-xxx.jpg",
+  //   alt: "...",
+  //   title: "...",
+  //   category: "...",
+  //   caption: "...",
+  //   tags: ["award", "ceremony", "..."],
+  //   date: "YYYY",
+  //   relatedAward: "award-xxx",
+  // },
+];
+
+export const CERTIFICATES_GALLERY = [
+  // Professional certificates, degree certificates, training certificates
+  // Example structure:
+  // {
+  //   id: "cg-xxx",
+  //   src: "/images/certificate-xxx.jpg",
+  //   alt: "...",
+  //   title: "...",
+  //   category: "...",
+  //   caption: "...",
+  //   tags: ["certificate", "education", "..."],
+  //   date: "YYYY",
+  //   relatedQualification: "xxx",
+  // },
 ];
