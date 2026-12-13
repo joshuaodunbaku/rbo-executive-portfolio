@@ -29,16 +29,16 @@ export function App() {
             <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/about" element={<AboutPage />} />
-              <Route path="/expertise" element={<ExpertisePage />} />
-              <Route
+              {/* <Route path="/expertise" element={<ExpertisePage />} /> */}
+              {/* <Route
                 path="/leadership-projects"
                 element={<LeadershipProjectsPage />}
-              />
-              <Route path="/publications" element={<PublicationsPage />} />
-              <Route
+              /> */}
+              {/* <Route path="/publications" element={<PublicationsPage />} /> */}
+              {/* <Route
                 path="/media-recognition"
                 element={<MediaRecognitionPage />}
-              />
+              /> */}
               <Route path="/gallery" element={<GalleryPage />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
