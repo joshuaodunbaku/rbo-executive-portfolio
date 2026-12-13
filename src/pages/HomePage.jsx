@@ -517,13 +517,22 @@ export function HomePage() {
                 </p>
               </div>
               <div className="col-lg-4 text-lg-end">
-                <Link
-                  to="/leadership-projects"
-                  className="btn-executive btn-executive-outline"
-                >
-                  <span>All Projects &amp; Archive</span>
-                  <i className="bi bi-arrow-right" aria-hidden="true" />
-                </Link>
+                <div className="d-flex flex-column flex-sm-row gap-2 justify-content-lg-end">
+                  <Link
+                    to="/leadership-projects"
+                    className="btn-executive btn-executive-outline"
+                  >
+                    <span>All Projects &amp; Archive</span>
+                    <i className="bi bi-arrow-right" aria-hidden="true" />
+                  </Link>
+                  <Link
+                    to="/gallery"
+                    className="btn-executive btn-executive-outline"
+                  >
+                    <span>Explore Full Project Gallery</span>
+                    <i className="bi bi-images" aria-hidden="true" />
+                  </Link>
+                </div>
               </div>
             </div>
           </Reveal>
@@ -630,39 +639,66 @@ export function HomePage() {
               <div className="d-flex flex-column gap-3">
                 {PUBLICATIONS.slice(0, 3).map((pub, idx) => (
                   <Reveal key={pub.id} delay={idx * 0.06}>
-                    <article className="editorial-card-static p-4">
-                      <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
-                        <span className="editorial-badge">{pub.category}</span>
-                        <span
-                          className="small"
-                          style={{ color: "var(--ink-muted)" }}
-                        >
-                          {pub.date}
-                        </span>
-                      </div>
-                      <h3 className="h5 mb-2">{pub.title}</h3>
-                      <p
-                        className="small mb-2"
-                        style={{
-                          color: "var(--color-forest)",
-                          fontWeight: 500,
-                        }}
-                      >
-                        {pub.platform}
-                      </p>
-                      <p className="mb-0" style={{ fontSize: "0.9rem" }}>
-                        <span className="d-md-inline">{pub.summary}</span>
-                        <span className="d-inline d-md-none">{pub.mobileSummary || pub.summary}</span>
-                      </p>
-                      <div className="d-md-none mt-2">
-                        <Link
-                          to="/publications"
-                          className="small fw-semibold d-inline-flex align-items-center gap-1"
-                          style={{ color: "var(--color-emerald-accessible)" }}
-                        >
-                          <span>Read more</span>
-                          <i className="bi bi-arrow-right" aria-hidden="true" />
-                        </Link>
+                    <article className="editorial-card">
+                      <div className="row g-0">
+                        {pub.coverImage && (
+                          <div className="col-4">
+                            <div
+                              style={{
+                                aspectRatio: "3/4",
+                                backgroundColor: "var(--bg-subtle)",
+                              }}
+                            >
+                              <img
+                                src={pub.coverImage}
+                                alt={pub.coverImageAlt || pub.title}
+                                className="w-100 h-100 object-fit-cover"
+                                loading="lazy"
+                              />
+                            </div>
+                          </div>
+                        )}
+                        <div className={pub.coverImage ? "col-8" : "col-12"}>
+                          <div className="p-3 h-100 d-flex flex-column">
+                            <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                              <span className="editorial-badge">{pub.category}</span>
+                              <span
+                                className="small"
+                                style={{ color: "var(--ink-muted)" }}
+                              >
+                                {pub.date}
+                              </span>
+                            </div>
+                            <h3 className="h5 mb-2">{pub.title}</h3>
+                            <p
+                              className="small mb-2"
+                              style={{
+                                color: "var(--color-forest)",
+                                fontWeight: 500,
+                              }}
+                            >
+                              {pub.platform}
+                            </p>
+                            <p className="mb-0 small" style={{ fontSize: "0.85rem" }}>
+                              <span className="d-md-inline">{pub.summary}</span>
+                              <span className="d-inline d-md-none">{pub.mobileSummary || pub.summary}</span>
+                            </p>
+                            <div className="mt-auto pt-2">
+                              {pub.externalUrl && (
+                                <a
+                                  href={pub.externalUrl}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="small fw-semibold d-inline-flex align-items-center gap-1"
+                                  style={{ color: "var(--color-emerald-accessible)" }}
+                                >
+                                  <span>View source</span>
+                                  <i className="bi bi-box-arrow-up-right small" aria-hidden="true" />
+                                </a>
+                              )}
+                            </div>
+                          </div>
+                        </div>
                       </div>
                     </article>
                   </Reveal>
@@ -694,49 +730,70 @@ export function HomePage() {
               <div className="d-flex flex-column gap-3">
                 {MEDIA_APPEARANCES.slice(0, 3).map((item, idx) => (
                   <Reveal key={item.id} delay={idx * 0.06}>
-                    <article className="editorial-card-static p-4">
-                      <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
-                        <span className="editorial-badge">
-                          <i className="bi bi-broadcast" aria-hidden="true" />
-                          {item.outlet}
-                        </span>
-                        <span
-                          className="small"
-                          style={{ color: "var(--ink-muted)" }}
-                        >
-                          {item.date}
-                        </span>
-                      </div>
-                      <h3 className="h5 mb-2">{item.title}</h3>
-                      <p className="mb-2" style={{ fontSize: "0.9rem" }}>
-                        <span className="d-md-inline">{item.summary}</span>
-                        <span className="d-inline d-md-none">{item.mobileSummary || item.summary}</span>
-                      </p>
-                      <div className="d-md-none">
-                        <Link
-                          to="/media-recognition"
-                          className="small fw-semibold d-inline-flex align-items-center gap-1"
-                          style={{ color: "var(--color-emerald-accessible)" }}
-                        >
-                          <span>Read more</span>
-                          <i className="bi bi-arrow-right" aria-hidden="true" />
-                        </Link>
-                      </div>
-                      <div className="d-md-block d-none">
-                        {item.externalUrl && (
-                          <a
-                            href={item.externalUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="small fw-semibold d-inline-flex align-items-center gap-1"
-                          >
-                            <span>View external source</span>
-                            <i
-                              className="bi bi-box-arrow-up-right"
-                              aria-hidden="true"
-                            />
-                          </a>
+                    <article className="editorial-card">
+                      <div className="row g-0">
+                        {item.thumbnail && (
+                          <div className="col-4">
+                            <div
+                              style={{
+                                aspectRatio: "16/9",
+                                backgroundColor: "var(--bg-subtle)",
+                              }}
+                            >
+                              <img
+                                src={item.thumbnail}
+                                alt={item.thumbnailAlt || item.title}
+                                className="w-100 h-100 object-fit-cover"
+                                loading="lazy"
+                              />
+                            </div>
+                          </div>
                         )}
+                        <div className={item.thumbnail ? "col-8" : "col-12"}>
+                          <div className="p-3 h-100 d-flex flex-column">
+                            <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                              <div className="d-flex align-items-center gap-2">
+                                {item.outletLogo && (
+                                  <img
+                                    src={item.outletLogo}
+                                    alt={`${item.outlet} logo`}
+                                    style={{ height: "20px", width: "auto" }}
+                                    loading="lazy"
+                                  />
+                                )}
+                                <span className="editorial-badge">
+                                  <i className="bi bi-broadcast" aria-hidden="true" />
+                                  {item.outlet}
+                                </span>
+                              </div>
+                              <span
+                                className="small"
+                                style={{ color: "var(--ink-muted)" }}
+                              >
+                                {item.date}
+                              </span>
+                            </div>
+                            <h3 className="h5 mb-2">{item.title}</h3>
+                            <p className="mb-2 small" style={{ fontSize: "0.85rem" }}>
+                              <span className="d-md-inline">{item.summary}</span>
+                              <span className="d-inline d-md-none">{item.mobileSummary || item.summary}</span>
+                            </p>
+                            <div className="mt-auto pt-2">
+                              {item.externalUrl && (
+                                <a
+                                  href={item.externalUrl}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="small fw-semibold d-inline-flex align-items-center gap-1"
+                                  style={{ color: "var(--color-emerald-accessible)" }}
+                                >
+                                  <span>Watch/Read</span>
+                                  <i className="bi bi-box-arrow-up-right small" aria-hidden="true" />
+                                </a>
+                              )}
+                            </div>
+                          </div>
+                        </div>
                       </div>
                     </article>
                   </Reveal>
@@ -778,34 +835,91 @@ export function HomePage() {
               </p>
             </div>
 
-            <div className="d-md-flex flex-wrap justify-content-center gap-2 gap-md-3 mt-4 d-none">
+            <div className="d-md-flex flex-wrap justify-content-center gap-3 gap-md-4 mt-4 d-none">
               {INSTITUTIONAL_COLLABORATIONS.map((org) => (
-                <span key={org} className={styles.partnerChip}>
-                  {org}
-                </span>
+                <div
+                  key={org.name}
+                  className="d-flex align-items-center justify-content-center"
+                  style={{
+                    width: "140px",
+                    height: "70px",
+                    backgroundColor: "var(--bg-surface)",
+                    borderRadius: "var(--radius-sm)",
+                    padding: "12px",
+                  }}
+                >
+                  {org.logo ? (
+                    <img
+                      src={org.logo}
+                      alt={org.logoAlt}
+                      style={{
+                        maxWidth: "100%",
+                        maxHeight: "100%",
+                        objectFit: "contain",
+                      }}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <span
+                      className="small text-center"
+                      style={{
+                        fontSize: "0.75rem",
+                        color: "var(--ink-muted)",
+                        lineHeight: 1.3,
+                      }}
+                    >
+                      {org.name}
+                    </span>
+                  )}
+                </div>
               ))}
             </div>
             <div
               className="d-md-none overflow-auto mt-4"
               style={{
                 display: "flex",
-                gap: "8px",
+                gap: "12px",
                 padding: "8px 0",
                 scrollbarWidth: "none",
                 msOverflowStyle: "none",
               }}
             >
               {INSTITUTIONAL_COLLABORATIONS.map((org) => (
-                <span
-                  key={org}
-                  className={styles.partnerChip}
+                <div
+                  key={org.name}
+                  className="d-flex align-items-center justify-content-center flex-shrink-0"
                   style={{
-                    flexShrink: 0,
-                    whiteSpace: "nowrap",
+                    width: "120px",
+                    height: "60px",
+                    backgroundColor: "var(--bg-surface)",
+                    borderRadius: "var(--radius-sm)",
+                    padding: "10px",
                   }}
                 >
-                  {org}
-                </span>
+                  {org.logo ? (
+                    <img
+                      src={org.logo}
+                      alt={org.logoAlt}
+                      style={{
+                        maxWidth: "100%",
+                        maxHeight: "100%",
+                        objectFit: "contain",
+                      }}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <span
+                      className="small text-center"
+                      style={{
+                        fontSize: "0.7rem",
+                        color: "var(--ink-muted)",
+                        lineHeight: 1.2,
+                      }}
+                    >
+                      {org.name}
+                    </span>
+                  )}
+                </div>
               ))}
             </div>
           </Reveal>
