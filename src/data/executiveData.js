@@ -1101,20 +1101,22 @@ export const PUBLICATIONS = [
 export const HONOURS_AWARDS = [
   {
     id: "award-cvl-2015",
-    title: "Agric Legend of the Year 2015",
+    title: "Agric Legend of the Year",
     issuer:
-      "Centre for Values and Leadership (CVL), led by Prof. Pat Utomi – Lagos Business School",
+      "Centre for Values and Leadership (CVL), Lagos Business School",
     date: "November 2015",
+    sourceUrl: "https://www.linkedin.com/in/richard-ogundele-b6bb0023/",
     citation:
-      "Awarded in recognition of instituting transformative change across Nigeria's tomato value chain by championing Good Handling Practices (GHP) to curb post-harvest waste, elevate produce quality, and introduce Returnable Plastic Crates (RPCs) into national supply corridors.",
+      "Recognised for work introducing Good Handling Practices and returnable plastic crates in Nigeria's tomato sector.",
   },
   {
     id: "award-naa-2015",
     title: "Agriculture Sector Achiever 2015",
     issuer: "Nigeria Agriculture Awards (NAA 2015)",
     date: "November 2015",
+    sourceUrl: "https://www.linkedin.com/in/richard-ogundele-b6bb0023/",
     citation:
-      "Conferred in recognition of measurable sector-wide impact in Nigeria's tomato industry delivered through the DFID GEMS4 Good Handling Practices (GHP) initiative managed by Richard Ogundele.",
+      "Recognised for contributions to tomato-sector development through GEMS4's Good Handling Practices initiative.",
   },
 ];
 
@@ -1123,19 +1125,15 @@ export const MEDIA_APPEARANCES = [
     id: "media-cnbc-2025",
     featured: true,
     title:
-      "Flooding, Higher Input Costs & Insecurity Drive Paddy Production Decline",
+      "Ogundele: Flooding, Higher Input Costs & Insecurity Drive Paddy Production Decline",
     outlet: "CNBC Africa",
     date: "August 2025",
     type: "Broadcast Interview",
     summary:
-      "Macroeconomic and sector policy broadcast analysing Nigeria's 2026 paddy rice production outlook, highlighting structural threats across northern rice-producing states alongside the market-distorting impact of brown and finished rice import waivers.",
+      "Richard discusses how flooding, higher input costs and insecurity could affect Nigeria's paddy rice output.",
     mobileSummary:
-      "Analysis of Nigeria's 2026 rice production outlook amid flooding, input costs, and security challenges.",
-    keyThemes: [
-      "Security disruptions in northern paddy basins accounting for ~75% of domestic yield",
-      "Policy alignment: how import waivers undercut local production incentives and milling investments",
-      "Water management, drainage infrastructure, and flood mitigation in major river basins",
-    ],
+      "A discussion of flooding, input costs and insecurity affecting Nigeria's paddy rice output.",
+    verificationStatus: "verified",
     externalUrl:
       "https://www.cnbcafrica.com/media/7756209605721/ogundele-flooding-higher-inputs-costs-insecurity-drive-paddy-production-decline/",
     thumbnail: "/images/media-cnbc-2025.jpg",
@@ -1147,18 +1145,15 @@ export const MEDIA_APPEARANCES = [
   {
     id: "media-aaes-2026",
     title:
-      "Africa Agricultural Extension Summit (AAES 2026) – Data & Intelligence in Advisory Systems",
+      "Africa Agribusiness Extension Summit 2026",
     outlet: "Extension Africa · Abuja",
+    verificationStatus: "needs_confirmation",
     date: "September 2026",
     type: "Industry Summit",
     summary:
-      "Featured speaking engagement as Technical Lead / Director at the Nigeria Agribusiness Data & Investment Hub (NADIH), examining how reliable agricultural data infrastructure strengthens extension delivery and farmer advisory systems across Africa.",
+      "Richard is listed in site materials as a speaker at the 2026 Africa Agribusiness Extension Summit. The organiser's event page currently does not show a speaker listing, so this item is held for confirmation.",
     mobileSummary:
       "Speaking on how agricultural data infrastructure strengthens extension delivery and farmer advisory systems.",
-    keyThemes: [
-      "Integrating agricultural intelligence into public and private extension networks",
-      "Bridging evidence gaps between data institutions and smallholder advisory agents",
-    ],
     externalUrl:
       "https://extensionafrica.zohobackstage.com/AfricaAgribusinessExtensionSummit2026",
     thumbnail: "/images/media-aaes-2026.jpg",
@@ -1171,16 +1166,13 @@ export const MEDIA_APPEARANCES = [
     title:
       "Agribusiness Data & Investment Forum – Building Agricultural Intelligence",
     outlet: "Lagos Business School, Pan-Atlantic University",
-    date: "2026",
+    date: "July 2026",
+    verificationStatus: "needs_confirmation",
     type: "Institutional Forum",
     summary:
-      "High-level executive forum convened under NADIH uniting LBS Dean Prof. Olayinka David-West, Lagos State Commissioner for Agriculture & Food Systems Abisola Olusanya, financial institutions, development partners, and agribusiness leaders.",
+      "Lagos Business School's report describes a forum on agricultural data and investment. The report does not identify Richard as a participant, so this item is held for confirmation.",
     mobileSummary:
       "Executive forum on building agricultural intelligence with LBS, Lagos State government, and industry leaders.",
-    keyThemes: [
-      "Coordinating national agricultural data assets without duplicating collection",
-      "Strengthening data quality, governance, and interoperability for investors",
-    ],
     externalUrl:
       "https://www.lbs.edu.ng/building-agricultural-intelligence-for-better-investment-and-food-systems-outcomes/",
     thumbnail: "/images/media-lbs-nadih-2026.jpg",
@@ -1191,19 +1183,15 @@ export const MEDIA_APPEARANCES = [
   {
     id: "media-cnbc-2023",
     title:
-      "How India's Rice Export Ban Impacts Global and Nigerian Rice Markets",
+      "How India's Rice Ban Impacts the Global Rice Market",
     outlet: "CNBC Africa – Power Lunch West Africa",
     date: "July 2023",
     type: "Broadcast Interview",
     summary:
-      "Live broadcast analysis examining global grain market shocks following India's non-basmati rice export ban and the Black Sea Grain Deal exit, detailing actionable domestic land-expansion, flood-control, and security imperatives for Nigeria.",
+      "Richard discusses India's rice export ban and what it could mean for global and Nigerian rice markets.",
     mobileSummary:
-      "Analysis of global rice market shocks from India's export ban and implications for Nigeria's domestic production.",
-    keyThemes: [
-      "Global supply-shock exposure when ~40% of global rice exports tighten",
-      "Strategic focus on Nigeria's primary rice belt (Kebbi, Sokoto, Kano, Jigawa, Kaduna, Niger)",
-      "Cultivating additional irrigated acreage and modernising flood prevention",
-    ],
+      "A discussion of India's rice export ban and its possible effects on rice markets.",
+    verificationStatus: "verified",
     externalUrl:
       "https://www.cnbcafrica.com/media/6331748790112/how-indias-rice-ban-impacts-global-rice-market",
     thumbnail: "/images/media-cnbc-2023.jpg",
@@ -1215,18 +1203,15 @@ export const MEDIA_APPEARANCES = [
   {
     id: "media-cnbc-sept-2019",
     title:
-      "Checking Rice Smuggling & Economic Implications of Western Border Closures",
+      "Nigeria Aims to Check Rice Smuggling: Border Closure and Economic Implications",
     outlet: "CNBC Africa",
     date: "September 2019",
     type: "Broadcast Interview",
     summary:
-      "Joint economic panel alongside CFG Advisory CEO Tilewa Adebajo evaluating Nigeria's partial closure of its western border with Benin Republic, examining domestic milling incentives, cross-border smuggling, and regional trade dynamics.",
+      "Richard Ogundele and Tilewa Adebajo discuss Nigeria's border closure with Benin and the effort to curb rice smuggling.",
     mobileSummary:
-      "Panel discussion on Nigeria's border closure with Benin Republic and its impact on rice milling and trade.",
-    keyThemes: [
-      "Trade enforcement versus structural competitiveness in domestic rice milling",
-      "Consumer demand dynamics and supply-chain formalisation",
-    ],
+      "A discussion of Nigeria's border closure and rice smuggling.",
+    verificationStatus: "verified",
     externalUrl:
       "https://www.cnbcafrica.com/2019/nigeria-aims-to-checks-rice-smuggling-and-economic-implications-of-border-closures/",
     thumbnail: "/images/media-cnbc-sept-2019.jpg",
@@ -1242,13 +1227,9 @@ export const MEDIA_APPEARANCES = [
     date: "February 2019",
     type: "Broadcast Interview",
     summary:
-      "In-depth televised assessment of Nigeria's domestic rice value chain expansion, reviewing gains in paddy cultivation, regional milling distribution, and remaining bottlenecks in mechanisation and modular processing.",
+      "Richard discusses Nigeria's efforts to increase domestic rice production.",
     mobileSummary:
-      "Assessment of Nigeria's rice value chain expansion, gains in cultivation, and bottlenecks in mechanisation.",
-    keyThemes: [
-      "Domestic rice production trajectory and regional milling capacity",
-      "Role of mechanisation and modular processing units in lowering production costs",
-    ],
+      "A discussion of Nigeria's rice production.",
     externalUrl:
       "https://www.cnbcafrica.com/media/M_gGB0DeY2g/nigerias-journey-to-self-sufficiency-in-rice-production",
     embedUrl: "https://www.youtube.com/embed/M_gGB0DeY2g",
@@ -1269,13 +1250,9 @@ export const MEDIA_APPEARANCES = [
     date: "October 2018",
     type: "Broadcast Interview",
     summary:
-      "Televised interview in which Richard Ogundele, then Founder & CEO of JMSF Agribusiness Nigeria, discussed flooding risks to Nigeria's rice output and the government's ambition to halt rice imports by 2020.",
+      "Richard discusses how flooding threatened Nigeria's rice production and the country's plan to end rice imports by 2020.",
     mobileSummary:
-      "CNBC Africa interview on flooding threats to Nigeria's rice production and import policy.",
-    keyThemes: [
-      "Climate and flood risk to domestic paddy production",
-      "Import substitution policy and its market effects",
-    ],
+      "A discussion of flooding and Nigeria's rice import plans.",
     externalUrl: "https://youtu.be/PEv2cwCCAKY",
     embedUrl: "https://www.youtube.com/embed/PEv2cwCCAKY",
     resourceType: "video",
@@ -1295,17 +1272,14 @@ export const MEDIA_APPEARANCES = [
     date: "August 2019",
     type: "Broadcast Interview",
     summary:
-      "NTA Network interview with Richard Ogundele as an agribusiness expert, broadcast in the network's evening news cycle.",
+      "In this NTA interview, Richard explains backward integration and why manufacturers need reliable local supplies of raw materials.",
     mobileSummary:
-      "NTA Network evening news interview with agribusiness expert Richard Ogundele.",
-    keyThemes: [
-      "Agribusiness sector analysis and policy commentary",
-    ],
+      "Richard discusses backward integration and local sourcing.",
     externalUrl: "https://youtu.be/iCFGhqzjKU4",
     embedUrl: "https://www.youtube.com/embed/iCFGhqzjKU4",
     resourceType: "video",
     primaryPage: "media",
-    verificationStatus: "probable",
+    verificationStatus: "verified",
     thumbnail: "https://i.ytimg.com/vi/iCFGhqzjKU4/hqdefault.jpg",
     thumbnailAlt: "NTA Network interview with Richard Ogundele",
   },
@@ -1317,13 +1291,9 @@ export const MEDIA_APPEARANCES = [
     date: "January 2018",
     type: "Video Feature",
     summary:
-      "Self-published video retrospective on Richard Ogundele's 5.5 years as GEMS4 Group Intervention Manager – Agribusiness, covering rice and fresh-perishable (tomato) value-chain work on supply-chain operations, produce quality, post-harvest losses and market access.",
+      "In this video, Richard looks back at his GEMS4 work in rice and tomato value chains.",
     mobileSummary:
-      "Richard Ogundele's own retrospective on his GEMS4 agribusiness intervention work in rice and tomato value chains.",
-    keyThemes: [
-      "GEMS4 Group Intervention Manager role in rice and tomato value chains",
-      "Post-harvest loss reduction and market access",
-    ],
+      "Richard's video about his work on the GEMS4 programme.",
     externalUrl: "https://youtu.be/vTLJgOQx7Rs",
     embedUrl: "https://www.youtube.com/embed/vTLJgOQx7Rs",
     resourceType: "video",
@@ -1334,15 +1304,14 @@ export const MEDIA_APPEARANCES = [
   },
   {
     id: "media-tvc-2019",
-    title: "Agriculture in Nigeria",
+    title: "Agriculture in Nigeria — TVC News",
     outlet: "TVC News Nigeria",
     date: "2019",
     type: "Broadcast Interview",
     summary:
-      "TVC News Nigeria segment titled 'Agriculture in Nigeria'. Richard's participation and role are pending verification against the broadcast.",
+      "",
     mobileSummary:
-      "TVC News segment on Nigerian agriculture; Richard's participation pending verification.",
-    keyThemes: [],
+      "",
     externalUrl: "https://youtu.be/AZpVLyirm08",
     embedUrl: "https://www.youtube.com/embed/AZpVLyirm08",
     resourceType: "video",
@@ -1353,15 +1322,14 @@ export const MEDIA_APPEARANCES = [
   },
   {
     id: "media-yt-unverified",
-    title: "YouTube resource — pending verification",
+    title: "Unidentified YouTube video",
     outlet: "YouTube",
     date: null,
     type: "Video Feature",
     summary:
-      "YouTube link supplied for the media archive. Title, publisher, date and Richard's involvement could not be verified programmatically and are pending confirmation.",
+      "",
     mobileSummary:
-      "YouTube resource retained pending verification of title and participation.",
-    keyThemes: [],
+      "",
     externalUrl: "https://youtu.be/02voQSafe1w",
     resourceType: "video",
     primaryPage: "media",
@@ -1375,12 +1343,9 @@ export const MEDIA_APPEARANCES = [
     date: "July 2023",
     type: "Media Feature",
     summary:
-      "Feature recognition in Business Elites Africa magazine's 'Africa's 30 Most Influential Executives of 2023' edition, profiling Richard Ogundele's agribusiness work in Nigeria.",
+      "Business Elites Africa included Richard in its 2023 feature on 30 executives from across Africa.",
     mobileSummary:
-      "Named among Business Elites Africa's 30 Most Influential Executives of 2023.",
-    keyThemes: [
-      "Executive recognition for agribusiness leadership in Nigeria",
-    ],
+      "Featured in Business Elites Africa's 2023 executives issue.",
     externalUrl:
       "https://businesselitesafrica.com/africas-30-most-influential-executives-of-2023/",
     resourceType: "article",
@@ -1400,23 +1365,24 @@ export const MEDIA_APPEARANCES = [
     date: "November 2019",
     type: "Media Feature",
     summary:
-      "BusinessDay report on the Institute of Agribusiness Management Nigeria (IAMN) conference, in which Richard Ogundele — chairman of the local organising committee — argued for global market access for Nigerian food commodities and sustainable profitability for entrepreneurs.",
+      "BusinessDay reported on an IAMN conference focused on market access for Nigerian agricultural products. Richard's role at the event needs confirmation.",
     mobileSummary:
-      "BusinessDay coverage of the IAMN conference chaired by Richard Ogundele on market access for Nigerian agriculture.",
-    keyThemes: [
-      "IAMN conference on agricultural market access",
-      "Local organising committee leadership",
-    ],
+      "BusinessDay report on an IAMN conference about market access.",
+    verificationStatus: "needs_confirmation",
     externalUrl:
       "https://businessday.ng/agriculture/article/market-access-takes-centre-stage-at-agribusiness-institutes-conference/",
     resourceType: "article",
     primaryPage: "media",
-    verificationStatus: "verified",
     thumbnail: "https://cdn.businessday.ng/2019/11/IAMN-PIC.jpg",
     thumbnailAlt:
       "IAMN conference press briefing — Richard Ogundele with committee members",
   },
 ];
+
+// Keep records that still need owner confirmation out of public-facing media lists.
+export const PUBLIC_MEDIA_APPEARANCES = MEDIA_APPEARANCES.filter(
+  (item) => item.verificationStatus !== "needs_confirmation",
+);
 
 export const LIGHTBOX_GALLERY = [
   {
@@ -1471,7 +1437,6 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-rice-belt",
-    src: "/images/hero-rice-valuechain.jpg",
     alt: "Lush irrigated Nigerian paddy rice fields meeting modern grain aggregation infrastructure",
     title: "Staple Grain Value Chains & Aggregation",
     category: "Rice Cluster Mapping & Policy",
@@ -1486,7 +1451,6 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-smallholder",
-    src: "/images/project-smallholder-training.jpg",
     alt: "Field capacity-building session with smallholder farmers in Nigeria",
     title: "Smallholder Capacity Building & Field Diagnostics",
     category: "JMSF Agribusiness · Field Delivery",
@@ -1501,7 +1465,6 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-data-desk",
-    src: "/images/project-data-intelligence.jpg",
     alt: "Geospatial agricultural cluster heatmap and executive policy briefs on light oak desk",
     title: "Evidence-Based Agricultural Policy & Intelligence",
     category: "Research & Advisory",
@@ -1516,7 +1479,6 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-broadcast",
-    src: "/images/media-broadcast-studio.jpg",
     alt: "Financial news television studio setting during an agribusiness policy interview",
     title: "National & Continental Economic Broadcast Commentary",
     category: "Media & Thought Leadership",
@@ -1570,7 +1532,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Livestock Value Chain Field Visit",
     category: "Field Engagement",
     caption:
-      "Richard Ogundele pictured in a livestock holding area. The programme, location and date are not established by the photograph.",
+      "Richard Ogundele is pictured among cattle. [The programme, location and date are still to be confirmed.]",
     tags: ["fieldwork", "livestock", "gems4"],
     section: "livestock",
     verificationStatus: "probable",
@@ -1582,7 +1544,7 @@ export const LIGHTBOX_GALLERY = [
     title: "GEMS4 Event Portrait",
     category: "Professional Portrait",
     caption:
-      "Portrait taken at a GEMS4-branded event; the specific occasion and date are not established.",
+      "Richard is pictured at a GEMS4-branded event. [The occasion and date are still to be confirmed.]",
     tags: ["portrait", "gems4", "recognition"],
     section: "media",
     verificationStatus: "probable",
@@ -1594,7 +1556,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Agricultural Field Assessment",
     category: "Fieldwork",
     caption:
-      "Field assessment scene on cultivated land. Project attribution and date are unconfirmed.",
+      "A person stands in a cultivated field. [The project and date are still to be confirmed.]",
     tags: ["fieldwork", "assessment"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1606,7 +1568,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Fresh Produce Crate Stakeholder Engagement",
     category: "Field Engagement",
     caption:
-      "Stakeholder engagement beside stacked crates of fresh produce, consistent with aggregation or handling activity. Project and date unverified.",
+      "A group stands beside stacked crates of fresh produce. [The project and date are still to be confirmed.]",
     tags: ["fieldwork", "produce", "crates"],
     section: "fieldwork",
     verificationStatus: "probable",
@@ -1618,7 +1580,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Geotagged Field Visit — Edo, Nigeria",
     category: "Fieldwork",
     caption:
-      "Field visit photograph whose camera overlay records Edo, Nigeria, 12 March 2024.",
+      "A field visit photo with a camera stamp showing Edo, Nigeria, and 12 March 2024. [The project context is still to be confirmed.]",
     tags: ["fieldwork", "edo", "geotagged"],
     date: "12 March 2024",
     location: "Edo, Nigeria",
@@ -1632,7 +1594,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Post-Harvest Sorting",
     category: "Post-Harvest Handling",
     caption:
-      "Tomatoes arranged on sorting trays, illustrating post-harvest handling practice. Facility and project unconfirmed.",
+      "Tomatoes are spread across sorting trays. [The facility and project are still to be confirmed.]",
     tags: ["postharvest", "tomato", "sorting"],
     section: "postharvest",
     verificationStatus: "needs_confirmation",
@@ -1656,7 +1618,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Produce Crate Transport",
     category: "Market Logistics",
     caption:
-      "Transport vehicle loaded with stacked produce crates. Route, date and programme unconfirmed.",
+      "A truck carries stacked produce crates. [The route, date and programme are still to be confirmed.]",
     tags: ["logistics", "crates", "transport"],
     section: "postharvest",
     verificationStatus: "needs_confirmation",
@@ -1668,7 +1630,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Executive Field Portrait — Livestock Setting",
     category: "Executive Portrait",
     caption:
-      "Field portrait of Richard Ogundele in a livestock-area setting; date and location unconfirmed.",
+      "Richard is pictured beside a livestock pen. [The location and date are still to be confirmed.]",
     tags: ["portrait", "livestock", "fieldwork"],
     section: "livestock",
     verificationStatus: "probable",
@@ -1680,7 +1642,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Institutional Visit",
     category: "Institutional Engagement",
     caption:
-      "Indoor institutional or office visit. Organisation and event are not identifiable from the photograph.",
+      "Richard is seen indoors with another visitor. [The organisation and occasion are still to be confirmed.]",
     tags: ["institutional", "visit"],
     section: "nadih",
     verificationStatus: "needs_confirmation",
@@ -1692,7 +1654,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Wholesale Market Produce Aggregation",
     category: "Market Systems",
     caption:
-      "Wholesale market scene with tomatoes arranged in crates and baskets. Market and date unconfirmed.",
+      "Tomatoes are arranged in crates and baskets at a wholesale market. [The market and date are still to be confirmed.]",
     tags: ["tomato", "market", "aggregation"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1704,7 +1666,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field-Level Tomato Crate Aggregation",
     category: "Market Systems",
     caption:
-      "Crates of tomatoes staged in a field alongside aggregation activity. Project and location unconfirmed.",
+      "Crates of tomatoes are set out in a field. [The project and location are still to be confirmed.]",
     tags: ["tomato", "crates", "aggregation"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1716,7 +1678,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Returnable Plastic Crates in the Tomato Supply Chain",
     category: "Post-Harvest Handling",
     caption:
-      "Stacked plastic produce crates consistent with returnable-crate handling for tomatoes. Crate specification and project unconfirmed.",
+      "A stack of plastic produce crates. [The crate type and project are still to be confirmed.]",
     tags: ["postharvest", "rpc", "tomato", "crates"],
     section: "postharvest",
     verificationStatus: "probable",
@@ -1728,7 +1690,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Crate Transport on the Road",
     category: "Market Logistics",
     caption:
-      "Produce crates transported by road. Route, date and programme unconfirmed.",
+      "A truck transports stacked produce crates. [The route, date and programme are still to be confirmed.]",
     tags: ["logistics", "crates", "transport"],
     section: "postharvest",
     verificationStatus: "needs_confirmation",
@@ -1767,7 +1729,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Greenport Nigeria Site Visit",
     category: "Greenport Nigeria",
     caption:
-      "Stakeholder visit to a project or institutional building, associated with the Greenport Nigeria programme.",
+      "A group visits a building. [The organisation and occasion are still to be confirmed.]",
     tags: ["greenport", "site-visit", "horticulture"],
     section: "greenport",
     relatedProject: "proj-greenport-cea",
@@ -1780,7 +1742,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Agricultural Training Workshop",
     category: "Capacity Development",
     caption:
-      "Classroom-based training or workshop session. Programme and organiser unconfirmed.",
+      "Participants sit in a classroom session. [The programme and organiser are still to be confirmed.]",
     tags: ["training", "workshop", "capacity-building"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1792,7 +1754,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field Cultivation Activity",
     category: "Fieldwork",
     caption:
-      "Field cultivation activity. Crop, location and project unconfirmed.",
+      "People work in a cultivated field. [The crop, location and project are still to be confirmed.]",
     tags: ["fieldwork", "cultivation"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1804,7 +1766,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field Irrigation Demonstration",
     category: "Fieldwork",
     caption:
-      "Irrigation activity in a cultivated field. Crop and programme unconfirmed.",
+      "A worker waters a cultivated field. [The crop and programme are still to be confirmed.]",
     tags: ["fieldwork", "irrigation"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1816,7 +1778,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Crates Loaded in Transport Vehicle",
     category: "Post-Harvest Handling",
     caption:
-      "Plastic produce crates loaded inside a transport vehicle, consistent with crate-based produce logistics. Project unconfirmed.",
+      "Produce crates are loaded inside a truck. [The project is still to be confirmed.]",
     tags: ["postharvest", "rpc", "logistics"],
     section: "postharvest",
     verificationStatus: "probable",
@@ -1828,7 +1790,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Crate Loading for Transport",
     category: "Post-Harvest Handling",
     caption:
-      "Crate loading activity inside a transport vehicle. Context and programme unconfirmed.",
+      "Crates are being loaded inside a truck. [The context and programme are still to be confirmed.]",
     tags: ["postharvest", "rpc", "loading"],
     section: "postharvest",
     verificationStatus: "probable",
@@ -1840,7 +1802,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Fresh Produce Retail Display",
     category: "Market Access",
     caption:
-      "Supermarket retail display of packaged fresh produce, relevant to formal market-access channels. Specific programme unconfirmed.",
+      "Fresh produce is displayed on supermarket shelves. [Any project connection is still to be confirmed.]",
     tags: ["retail", "market-access", "produce"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1852,7 +1814,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Wholesale Market Crate Handling",
     category: "Market Systems",
     caption:
-      "Crate handling activity in a busy wholesale market. Market and date unconfirmed.",
+      "People handle crates at a busy wholesale market. [The market and date are still to be confirmed.]",
     tags: ["market", "crates", "wholesale"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1863,7 +1825,7 @@ export const LIGHTBOX_GALLERY = [
     alt: "Traders handling baskets and crates of fresh produce",
     title: "Wholesale Produce Trading",
     caption:
-      "Wholesale market trading in fresh produce. Market and programme unconfirmed.",
+      "Traders sell fresh produce at a wholesale market. [The market and programme are still to be confirmed.]",
     tags: ["market", "wholesale", "produce"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1875,7 +1837,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Media Profile Screenshot",
     category: "Media",
     caption:
-      "Mobile screenshot of a media or social interface. Platform and context require confirmation before publication.",
+      "A mobile screenshot of a media or social profile. [The platform and context are still to be confirmed.]",
     tags: ["media", "screenshot"],
     section: "media",
     verificationStatus: "needs_confirmation",
@@ -1887,7 +1849,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field Stakeholder Group Visit",
     category: "Field Engagement",
     caption:
-      "Stakeholder group in an agricultural field. Project, participants and location unconfirmed.",
+      "A group stands together in an agricultural field. [The project, participants and location are still to be confirmed.]",
     tags: ["fieldwork", "stakeholders"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1899,7 +1861,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field Community Engagement",
     category: "Field Engagement",
     caption:
-      "Community group engagement in an agricultural or rural setting. Project and participants unconfirmed.",
+      "A group gathers in a rural setting. [The project and participants are still to be confirmed.]",
     tags: ["fieldwork", "community"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1911,7 +1873,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Ripening Stages Reference",
     category: "Technical Resource",
     caption:
-      "Technical chart illustrating six tomato ripening stages. Source and authorship require confirmation.",
+      "A chart illustrates six stages of tomato ripening. [The source and author are still to be confirmed.]",
     tags: ["tomato", "technical", "chart"],
     section: "publications",
     verificationStatus: "needs_confirmation",
@@ -1923,7 +1885,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Colour Code — Six Ripening Stages",
     category: "Technical Resource",
     caption:
-      "Illustrated reference chart of tomato ripening colour stages, associated with colour-code grading work. Authorship unconfirmed.",
+      "An illustrated chart shows tomato ripening stages by colour. [The chart's author is still to be confirmed.]",
     tags: ["tomato", "colour-code", "technical"],
     section: "publications",
     verificationStatus: "needs_confirmation",
@@ -1935,7 +1897,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Livestock Field Engagement Portrait",
     category: "Field Engagement",
     caption:
-      "Richard Ogundele pictured among cattle during a livestock field engagement. Programme and date unconfirmed.",
+      "Richard is pictured among cattle. [The programme and date are still to be confirmed.]",
     tags: ["livestock", "portrait", "fieldwork"],
     section: "livestock",
     verificationStatus: "probable",
@@ -1947,7 +1909,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Business Elites Africa — 30 Most Influential Executives",
     category: "Recognition",
     caption:
-      "Recognition graphic featuring Richard Ogundele in Business Elites Africa's 'Africa's 30 Most Influential Executives' feature. Publication date to be confirmed.",
+      "Business Elites Africa included Richard in its 2023 feature on 30 executives from across Africa.",
     tags: ["recognition", "executive", "feature"],
     section: "media",
     verificationStatus: "needs_confirmation",
@@ -1959,7 +1921,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Crate Field Engagement",
     category: "Field Engagement",
     caption:
-      "Richard Ogundele beside a crate of tomatoes during field engagement. Project and date unconfirmed.",
+      "Richard stands beside a crate of tomatoes. [The project and date are still to be confirmed.]",
     tags: ["tomato", "fieldwork", "crates"],
     section: "tomato",
     verificationStatus: "probable",
@@ -1971,7 +1933,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Ripening Colour-Code Poster",
     category: "Technical Resource",
     caption:
-      "Reference poster on tomato ripening stages, associated with colour-code grading material. Source and ownership to be confirmed.",
+      "A poster shows tomato ripening stages. [The source and ownership are still to be confirmed.]",
     tags: ["tomato", "colour-code", "poster"],
     section: "publications",
     verificationStatus: "needs_confirmation",
@@ -1983,7 +1945,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Livestock Field Visit",
     category: "Field Engagement",
     caption:
-      "Richard Ogundele among cattle during a livestock field visit. Programme, location and date unconfirmed.",
+      "Richard is pictured among cattle. [The programme, location and date are still to be confirmed.]",
     tags: ["livestock", "fieldwork"],
     section: "livestock",
     verificationStatus: "probable",
@@ -2007,7 +1969,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Television Interview Appearance",
     category: "Broadcast Media",
     caption:
-      "Screenshot of a televised interview appearance with programme graphics. Station, programme and date to be confirmed.",
+      "A television screenshot shows an interview with programme graphics. [The station, programme and date are still to be confirmed.]",
     tags: ["broadcast", "television", "interview"],
     section: "media",
     verificationStatus: "probable",
@@ -2019,7 +1981,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Wholesale Market Crate Staging",
     category: "Market Systems",
     caption:
-      "Tomatoes staged in crates at a wholesale market handling area. Market, date and project unconfirmed.",
+      "Tomatoes are arranged in crates at a wholesale market. [The market, date and project are still to be confirmed.]",
     tags: ["tomato", "market", "crates"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -2031,7 +1993,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Conference Speaking Engagement",
     category: "Speaking",
     caption:
-      "Richard Ogundele speaking at a formal conference or business forum. Event title, organiser and date unconfirmed.",
+      "Richard speaks at a conference or business forum. [The event, organiser and date are still to be confirmed.]",
     tags: ["speaking", "conference", "forum"],
     section: "media",
     verificationStatus: "needs_confirmation",
@@ -2043,7 +2005,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field Irrigation Activity",
     category: "Fieldwork",
     caption:
-      "Field irrigation activity. Crop, location and project unconfirmed.",
+      "A worker irrigates a field. [The crop, location and project are still to be confirmed.]",
     tags: ["fieldwork", "irrigation"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -2055,7 +2017,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Crate Stakeholder Group",
     category: "Field Engagement",
     caption:
-      "Richard Ogundele with stakeholders beside a crate of tomatoes in the field. Project and date unconfirmed.",
+      "Richard and other people stand beside a crate of tomatoes in a field. [The project and date are still to be confirmed.]",
     tags: ["tomato", "fieldwork", "stakeholders"],
     section: "tomato",
     verificationStatus: "probable",
@@ -2067,7 +2029,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Geotagged Field Visit — Achi, Edo",
     category: "Fieldwork",
     caption:
-      "GPS-stamped field visit photograph whose overlay records Achi, Edo State. Date and project context unconfirmed.",
+      "A GPS-stamped photo shows a field visit in Achi, Edo State. [The date and project context are still to be confirmed.]",
     tags: ["fieldwork", "edo", "geotagged"],
     location: "Achi, Edo State, Nigeria",
     section: "fieldwork",
@@ -2080,7 +2042,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Sorting Trays",
     category: "Post-Harvest Handling",
     caption:
-      "Tomatoes arranged in shallow sorting trays. Facility and process unconfirmed.",
+      "Tomatoes are arranged in shallow trays. [The facility and process are still to be confirmed.]",
     tags: ["postharvest", "tomato", "sorting"],
     section: "postharvest",
     verificationStatus: "needs_confirmation",
@@ -2092,7 +2054,7 @@ export const LIGHTBOX_GALLERY = [
     title: "GEMS4 Recognition Poster",
     category: "Recognition",
     caption:
-      "Framed recognition poster associated with GEMS4 branding. Award title, issuer and date require confirmation before publication.",
+      "A framed poster with GEMS4 branding. [The award title, issuer and date are still to be confirmed.]",
     tags: ["gems4", "recognition", "poster"],
     section: "awards",
     verificationStatus: "needs_confirmation",
@@ -2173,7 +2135,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Agriculture in Nigeria — TVC News",
     category: "TVC News · Broadcast",
     caption:
-      "TVC News Nigeria segment on Nigerian agriculture; Richard's participation is pending verification.",
+      "A TVC News segment on Nigerian agriculture. [Richard's participation is still to be confirmed.]",
     tags: ["video", "broadcast", "tvc"],
     date: "2019",
     section: "media",

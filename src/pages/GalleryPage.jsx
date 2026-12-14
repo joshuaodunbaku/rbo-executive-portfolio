@@ -4,6 +4,7 @@ import { SeoHead } from "../components/SeoHead";
 import { Reveal } from "../components/Reveal";
 import { ExecutiveCtaBand } from "../components/ExecutiveCtaBand";
 import { LightboxModal } from "../components/LightboxGallery";
+import { CaptionWithNotes } from "../components/CaptionWithNotes";
 import {
   FLAGSHIP_PROJECTS,
   LIGHTBOX_GALLERY,
@@ -129,13 +130,12 @@ export function GalleryPage() {
             <Reveal>
               <div className="mb-5" style={{ maxWidth: "720px" }}>
                 <span className="editorial-eyebrow">
-                  Selected Visual Evidence
+                  Gallery Highlights
                 </span>
-                <h2 className="mb-2">Executive Leadership in Practice</h2>
+                <h2 className="mb-2">Work and Public Appearances</h2>
                 <p className="mb-0">
-                  A curated selection of the strongest verified imagery from
-                  flagship programmes, institutional forums and field
-                  engagements.
+                  A selection of photographs and project materials from Richard
+                  Ogundele's professional work.
                 </p>
               </div>
             </Reveal>
@@ -173,7 +173,7 @@ export function GalleryPage() {
                         </span>
                         <h3 className="h4 mb-2 mt-1">{leadImage.title}</h3>
                         <p className="mb-0 small" style={{ color: "var(--ink-muted)" }}>
-                          {leadImage.caption}
+                          <CaptionWithNotes>{leadImage.caption}</CaptionWithNotes>
                         </p>
                       </div>
                     </button>
@@ -336,21 +336,34 @@ export function GalleryPage() {
                         tabIndex={0}
                         aria-label={`View ${image.title} in lightbox`}
                       >
-                        <img
-                          src={image.src}
-                          alt={image.alt}
-                          className="w-100 h-100 object-fit-cover"
-                          loading="lazy"
-                        />
-                        <div className="position-absolute top-0 end-0 m-2">
-                          <span
-                            className="badge bg-dark bg-opacity-75 text-white"
-                            style={{ fontSize: "0.7rem" }}
+                        {image.src ? (
+                          <>
+                            <img
+                              src={image.src}
+                              alt={image.alt}
+                              className="w-100 h-100 object-fit-cover"
+                              loading="lazy"
+                            />
+                            <div className="position-absolute top-0 end-0 m-2">
+                              <span
+                                className="badge bg-dark bg-opacity-75 text-white"
+                                style={{ fontSize: "0.7rem" }}
+                              >
+                                <i className="bi bi-arrows-fullscreen me-1" aria-hidden="true" />
+                                Expand
+                              </span>
+                            </div>
+                          </>
+                        ) : (
+                          <div
+                            className="w-100 h-100 d-flex align-items-center justify-content-center p-3 text-center"
+                            style={{ color: "var(--ink-muted)", lineHeight: 1.45 }}
+                            role="img"
+                            aria-label={image.alt}
                           >
-                            <i className="bi bi-arrows-fullscreen me-1" aria-hidden="true" />
-                            Expand
-                          </span>
-                        </div>
+                            <span>{image.alt}</span>
+                          </div>
+                        )}
                       </div>
                       <div className="p-3">
                         <span className="small text-muted mb-1 d-block">
@@ -410,7 +423,7 @@ export function GalleryPage() {
                               lineHeight: 1.45,
                             }}
                           >
-                            {image.caption}
+                            <CaptionWithNotes>{image.caption}</CaptionWithNotes>
                           </p>
                         )}
                         <div className="d-flex flex-wrap align-items-center gap-3">

@@ -171,6 +171,13 @@
   border-color: var(--color-emerald);
 }
 
+.noImageThumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.16);
+}
+
 .thumbBtn img {
   width: 100%;
   height: 100%;

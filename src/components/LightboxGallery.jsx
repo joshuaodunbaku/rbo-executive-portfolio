@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 
 import styles from "./LightboxGallery.module.css";
+import { CaptionWithNotes } from "./CaptionWithNotes";
 
 /**
  * LightboxModal – Full-screen accessible image lightbox viewer supporting
@@ -94,11 +95,29 @@ export function LightboxModal({ images, activeIndex, onClose, onSelectIndex }) {
                 exit={{ opacity: 0, scale: 0.96 }}
                 transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
               >
-                <img
-                  src={currentImage.src}
-                  alt={currentImage.alt}
-                  className={styles.image}
-                />
+                {currentImage.src ? (
+                  <img
+                    src={currentImage.src}
+                    alt={currentImage.alt}
+                    className={styles.image}
+                  />
+                ) : (
+                  <div
+                    className={styles.image}
+                    role="img"
+                    aria-label={currentImage.alt}
+                    style={{
+                      display: "grid",
+                      placeItems: "center",
+                      padding: "2rem",
+                      color: "#fff",
+                      textAlign: "center",
+                      fontSize: "1rem",
+                    }}
+                  >
+                    {currentImage.alt}
+                  </div>
+                )}
               </motion.div>
             </AnimatePresence>
 
@@ -120,7 +139,9 @@ export function LightboxModal({ images, activeIndex, onClose, onSelectIndex }) {
               {currentImage.category}
             </span>
             <h3 className={styles.captionTitle}>{currentImage.title}</h3>
-            <p className={styles.captionText}>{currentImage.caption}</p>
+            <p className={styles.captionText}>
+              <CaptionWithNotes>{currentImage.caption}</CaptionWithNotes>
+            </p>
 
             {(currentImage.sourceUrl ||
               currentImage.relatedProject ||
@@ -182,7 +203,11 @@ export function LightboxModal({ images, activeIndex, onClose, onSelectIndex }) {
                     aria-label={`View ${item.title}`}
                     aria-current={idx === activeIndex ? "true" : undefined}
                   >
-                    <img src={item.src} alt="" aria-hidden="true" />
+                    {item.src ? (
+                      <img src={item.src} alt="" aria-hidden="true" />
+                    ) : (
+                      <span className={styles.noImageThumb} aria-hidden="true" />
+                    )}
                   </button>
                 ))}
               </div>
