@@ -4,6 +4,7 @@ import { SeoHead } from "../components/SeoHead";
 import { Reveal } from "../components/Reveal";
 import { ExecutiveCtaBand } from "../components/ExecutiveCtaBand";
 import { LightboxModal } from "../components/LightboxGallery";
+import { CaptionWithNotes } from "../components/CaptionWithNotes";
 import {
   FLAGSHIP_PROJECTS,
   LIGHTBOX_GALLERY,
@@ -12,6 +13,13 @@ import {
   AWARDS_GALLERY,
   CERTIFICATES_GALLERY,
 } from "../data/executiveData";
+
+const HIDDEN_GALLERY_IMAGE_IDS = new Set([
+  "gal-smallholder",
+  "gal-broadcast",
+  "gal-data-desk",
+  "gal-rice-belt",
+]);
 
 const GALLERY_SECTIONS = [
   { id: "all", label: "All Images" },
@@ -44,7 +52,9 @@ export function GalleryPage() {
     ? FLAGSHIP_PROJECTS.find((p) => p.id === projectFilter)
     : null;
 
-  const featuredImages = LIGHTBOX_GALLERY.filter((img) => img.featured);
+  const featuredImages = LIGHTBOX_GALLERY.filter(
+    (img) => img.featured && !HIDDEN_GALLERY_IMAGE_IDS.has(img.id),
+  );
   const [leadImage, secondImage, ...restFeatured] = featuredImages;
 
   const openFeaturedLightbox = (image) => {
@@ -55,7 +65,9 @@ export function GalleryPage() {
   // Combine all gallery collections
   const allImages = useMemo(() => {
     let combined = [
-      ...LIGHTBOX_GALLERY.map((img) => ({ ...img, collection: "main" })),
+      ...LIGHTBOX_GALLERY.filter(
+        (img) => !HIDDEN_GALLERY_IMAGE_IDS.has(img.id),
+      ).map((img) => ({ ...img, collection: "main" })),
       ...PROJECT_GALLERY.map((img) => ({ ...img, collection: "projects" })),
       ...MEDIA_GALLERY.map((img) => ({ ...img, collection: "media" })),
       ...AWARDS_GALLERY.map((img) => ({ ...img, collection: "awards" })),
@@ -129,13 +141,12 @@ export function GalleryPage() {
             <Reveal>
               <div className="mb-5" style={{ maxWidth: "720px" }}>
                 <span className="editorial-eyebrow">
-                  Selected Visual Evidence
+                  Gallery Highlights
                 </span>
-                <h2 className="mb-2">Executive Leadership in Practice</h2>
+                <h2 className="mb-2">Work and Public Appearances</h2>
                 <p className="mb-0">
-                  A curated selection of the strongest verified imagery from
-                  flagship programmes, institutional forums and field
-                  engagements.
+                  A selection of photographs and project materials from Richard
+                  Ogundele's professional work.
                 </p>
               </div>
             </Reveal>
@@ -173,7 +184,7 @@ export function GalleryPage() {
                         </span>
                         <h3 className="h4 mb-2 mt-1">{leadImage.title}</h3>
                         <p className="mb-0 small" style={{ color: "var(--ink-muted)" }}>
-                          {leadImage.caption}
+                          <CaptionWithNotes>{leadImage.caption}</CaptionWithNotes>
                         </p>
                       </div>
                     </button>
@@ -410,7 +421,7 @@ export function GalleryPage() {
                               lineHeight: 1.45,
                             }}
                           >
-                            {image.caption}
+                            <CaptionWithNotes>{image.caption}</CaptionWithNotes>
                           </p>
                         )}
                         <div className="d-flex flex-wrap align-items-center gap-3">

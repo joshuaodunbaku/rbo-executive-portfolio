@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 
 import styles from "./LightboxGallery.module.css";
+import { CaptionWithNotes } from "./CaptionWithNotes";
 
 /**
  * LightboxModal – Full-screen accessible image lightbox viewer supporting
@@ -120,7 +121,9 @@ export function LightboxModal({ images, activeIndex, onClose, onSelectIndex }) {
               {currentImage.category}
             </span>
             <h3 className={styles.captionTitle}>{currentImage.title}</h3>
-            <p className={styles.captionText}>{currentImage.caption}</p>
+            <p className={styles.captionText}>
+              <CaptionWithNotes>{currentImage.caption}</CaptionWithNotes>
+            </p>
 
             {(currentImage.sourceUrl ||
               currentImage.relatedProject ||

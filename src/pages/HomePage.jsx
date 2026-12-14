@@ -386,120 +386,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 6. Core Areas of Expertise Overview */}
-      <section className="section-pad section-subtle border-top border-bottom">
-        <div className="container">
-          <Reveal>
-            <div className="row align-items-end mb-5 g-3">
-              <div className="col-lg-8">
-                <span className="editorial-eyebrow">
-                  Core Advisory &amp; Technical Domains
-                </span>
-                <h2 className="mb-2">
-                  Eight Pillars of Agribusiness Expertise
-                </h2>
-                <p className="mb-0">
-                  Multidisciplinary depth uniting agronomy, environmental
-                  management, market systems design, data governance, and
-                  commercial agribusiness execution.
-                </p>
-              </div>
-              <div className="col-lg-4 text-lg-end">
-                <Link
-                  to="/expertise"
-                  className="btn-executive btn-executive-primary"
-                >
-                  <span>Explore All 8 Domains</span>
-                  <i className="bi bi-arrow-right" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
-          </Reveal>
-
-              <div className="d-none d-md-block">
-          <div className="row g-4">
-            {EXPERTISE_DOMAINS.map((domain, idx) => (
-              <div key={domain.id} className="col-md-6 col-xl-3">
-                <Reveal delay={(idx % 4) * 0.06} className="h-100">
-                  <article className="editorial-card d-flex flex-column">
-                    <div className="d-flex align-items-center justify-content-between mb-3">
-                      <span className="icon-frame" aria-hidden="true">
-                        <i className={`bi ${domain.icon}`} />
-                      </span>
-                      <span className="editorial-index">{domain.index}</span>
-                    </div>
-                    <h3 className="h5 mb-2">{domain.shortTitle}</h3>
-                    <p
-                      className="mb-3 flex-grow-1"
-                      style={{ fontSize: "0.9rem", lineHeight: 1.65 }}
-                    >
-                      {domain.summary}
-                    </p>
-                    <Link
-                      to={`/expertise#${domain.id}`}
-                      className="small fw-semibold d-inline-flex align-items-center gap-1"
-                    >
-                      <span>Domain brief</span>
-                      <i className="bi bi-arrow-right" aria-hidden="true" />
-                    </Link>
-                  </article>
-                </Reveal>
-              </div>
-            ))}
-          </div>
-
-              </div>
-
-          <div
-            className="d-md-none overflow-auto pb-2"
-            style={{
-              display: "flex",
-              gap: "1rem",
-              scrollSnapType: "x mandatory",
-              scrollbarWidth: "none",
-              msOverflowStyle: "none",
-            }}
-          >
-            {EXPERTISE_DOMAINS.map((domain, idx) => (
-              <div
-                key={`mobile-${domain.id}`}
-                style={{
-                  flex: "0 0 85%",
-                  maxWidth: "320px",
-                  scrollSnapAlign: "start",
-                }}
-              >
-                <Reveal delay={(idx % 4) * 0.06} className="h-100">
-                  <article className="editorial-card d-flex flex-column h-100">
-                    <div className="d-flex align-items-center justify-content-between mb-3">
-                      <span className="icon-frame" aria-hidden="true">
-                        <i className={`bi ${domain.icon}`} />
-                      </span>
-                      <span className="editorial-index">{domain.index}</span>
-                    </div>
-                    <h3 className="h5 mb-2">{domain.shortTitle}</h3>
-                    <p
-                      className="mb-3 flex-grow-1"
-                      style={{ fontSize: "0.9rem", lineHeight: 1.65 }}
-                    >
-                      {domain.summary}
-                    </p>
-                    <Link
-                      to={`/expertise#${domain.id}`}
-                      className="small fw-semibold d-inline-flex align-items-center gap-1"
-                    >
-                      <span>Domain brief</span>
-                      <i className="bi bi-arrow-right" aria-hidden="true" />
-                    </Link>
-                  </article>
-                </Reveal>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 7. Selected Flagship Projects & Verified Evidence (Interactive Lightbox Enabled) */}
+      {/* 6. Selected Flagship Projects & Verified Evidence (Interactive Lightbox Enabled) */}
       <section className="section-pad section-surface">
         <div className="container">
           <Reveal>
@@ -615,6 +502,120 @@ export function HomePage() {
                         </Link>
                       </div>
                     </div>
+                  </article>
+                </Reveal>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+
+      {/* 7. Core Areas of Expertise Overview */}
+      <section className="section-pad section-subtle border-top border-bottom">
+        <div className="container">
+          <Reveal>
+            <div className="row align-items-end mb-5 g-3">
+              <div className="col-lg-8">
+                <span className="editorial-eyebrow">
+                  Core Advisory &amp; Technical Domains
+                </span>
+                <h2 className="mb-2">
+                  Eight Pillars of Agribusiness Expertise
+                </h2>
+                <p className="mb-0">
+                  Multidisciplinary depth uniting agronomy, environmental
+                  management, market systems design, data governance, and
+                  commercial agribusiness execution.
+                </p>
+              </div>
+              <div className="col-lg-4 text-lg-end">
+                <Link
+                  to="/expertise"
+                  className="btn-executive btn-executive-primary"
+                >
+                  <span>Explore All 8 Domains</span>
+                  <i className="bi bi-arrow-right" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+          </Reveal>
+
+              <div className="d-none d-md-block">
+          <div className="row g-4">
+            {EXPERTISE_DOMAINS.map((domain, idx) => (
+              <div key={domain.id} className="col-md-6 col-xl-3">
+                <Reveal delay={(idx % 4) * 0.06} className="h-100">
+                  <article className="editorial-card d-flex flex-column">
+                    <div className="d-flex align-items-center justify-content-between mb-3">
+                      <span className="icon-frame" aria-hidden="true">
+                        <i className={`bi ${domain.icon}`} />
+                      </span>
+                      <span className="editorial-index">{domain.index}</span>
+                    </div>
+                    <h3 className="h5 mb-2">{domain.shortTitle}</h3>
+                    <p
+                      className="mb-3 flex-grow-1"
+                      style={{ fontSize: "0.9rem", lineHeight: 1.65 }}
+                    >
+                      {domain.summary}
+                    </p>
+                    <Link
+                      to={`/expertise#${domain.id}`}
+                      className="small fw-semibold d-inline-flex align-items-center gap-1"
+                    >
+                      <span>Domain brief</span>
+                      <i className="bi bi-arrow-right" aria-hidden="true" />
+                    </Link>
+                  </article>
+                </Reveal>
+              </div>
+            ))}
+          </div>
+
+              </div>
+
+          <div
+            className="d-md-none overflow-auto pb-2"
+            style={{
+              display: "flex",
+              gap: "1rem",
+              scrollSnapType: "x mandatory",
+              scrollbarWidth: "none",
+              msOverflowStyle: "none",
+            }}
+          >
+            {EXPERTISE_DOMAINS.map((domain, idx) => (
+              <div
+                key={`mobile-${domain.id}`}
+                style={{
+                  flex: "0 0 85%",
+                  maxWidth: "320px",
+                  scrollSnapAlign: "start",
+                }}
+              >
+                <Reveal delay={(idx % 4) * 0.06} className="h-100">
+                  <article className="editorial-card d-flex flex-column h-100">
+                    <div className="d-flex align-items-center justify-content-between mb-3">
+                      <span className="icon-frame" aria-hidden="true">
+                        <i className={`bi ${domain.icon}`} />
+                      </span>
+                      <span className="editorial-index">{domain.index}</span>
+                    </div>
+                    <h3 className="h5 mb-2">{domain.shortTitle}</h3>
+                    <p
+                      className="mb-3 flex-grow-1"
+                      style={{ fontSize: "0.9rem", lineHeight: 1.65 }}
+                    >
+                      {domain.summary}
+                    </p>
+                    <Link
+                      to={`/expertise#${domain.id}`}
+                      className="small fw-semibold d-inline-flex align-items-center gap-1"
+                    >
+                      <span>Domain brief</span>
+                      <i className="bi bi-arrow-right" aria-hidden="true" />
+                    </Link>
                   </article>
                 </Reveal>
               </div>

@@ -1536,7 +1536,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Livestock Value Chain Field Visit",
     category: "Field Engagement",
     caption:
-      "Richard Ogundele pictured in a livestock holding area. The programme, location and date are not established by the photograph.",
+      "Richard Ogundele is pictured among cattle. [The programme, location and date are still to be confirmed.]",
     tags: ["fieldwork", "livestock", "gems4"],
     section: "livestock",
     verificationStatus: "probable",
@@ -1548,7 +1548,7 @@ export const LIGHTBOX_GALLERY = [
     title: "GEMS4 Event Portrait",
     category: "Professional Portrait",
     caption:
-      "Portrait taken at a GEMS4-branded event; the specific occasion and date are not established.",
+      "Richard is pictured at a GEMS4-branded event. [The occasion and date are still to be confirmed.]",
     tags: ["portrait", "gems4", "recognition"],
     section: "media",
     verificationStatus: "probable",
@@ -1560,7 +1560,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Agricultural Field Assessment",
     category: "Fieldwork",
     caption:
-      "Field assessment scene on cultivated land. Project attribution and date are unconfirmed.",
+      "A person stands in a cultivated field. [The project and date are still to be confirmed.]",
     tags: ["fieldwork", "assessment"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1572,7 +1572,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Fresh Produce Crate Stakeholder Engagement",
     category: "Field Engagement",
     caption:
-      "Stakeholder engagement beside stacked crates of fresh produce, consistent with aggregation or handling activity. Project and date unverified.",
+      "A group stands beside stacked crates of fresh produce. [The project and date are still to be confirmed.]",
     tags: ["fieldwork", "produce", "crates"],
     section: "fieldwork",
     verificationStatus: "probable",
@@ -1584,7 +1584,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Geotagged Field Visit — Edo, Nigeria",
     category: "Fieldwork",
     caption:
-      "Field visit photograph whose camera overlay records Edo, Nigeria, 12 March 2024.",
+      "A field visit photo with a camera stamp showing Edo, Nigeria, and 12 March 2024. [The project context is still to be confirmed.]",
     tags: ["fieldwork", "edo", "geotagged"],
     date: "12 March 2024",
     location: "Edo, Nigeria",
@@ -1598,7 +1598,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Post-Harvest Sorting",
     category: "Post-Harvest Handling",
     caption:
-      "Tomatoes arranged on sorting trays, illustrating post-harvest handling practice. Facility and project unconfirmed.",
+      "Tomatoes are spread across sorting trays. [The facility and project are still to be confirmed.]",
     tags: ["postharvest", "tomato", "sorting"],
     section: "postharvest",
     verificationStatus: "needs_confirmation",
@@ -1622,7 +1622,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Produce Crate Transport",
     category: "Market Logistics",
     caption:
-      "Transport vehicle loaded with stacked produce crates. Route, date and programme unconfirmed.",
+      "A truck carries stacked produce crates. [The route, date and programme are still to be confirmed.]",
     tags: ["logistics", "crates", "transport"],
     section: "postharvest",
     verificationStatus: "needs_confirmation",
@@ -1634,7 +1634,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Executive Field Portrait — Livestock Setting",
     category: "Executive Portrait",
     caption:
-      "Field portrait of Richard Ogundele in a livestock-area setting; date and location unconfirmed.",
+      "Richard is pictured beside a livestock pen. [The location and date are still to be confirmed.]",
     tags: ["portrait", "livestock", "fieldwork"],
     section: "livestock",
     verificationStatus: "probable",
@@ -1646,7 +1646,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Institutional Visit",
     category: "Institutional Engagement",
     caption:
-      "Indoor institutional or office visit. Organisation and event are not identifiable from the photograph.",
+      "Richard is seen indoors with another visitor. [The organisation and occasion are still to be confirmed.]",
     tags: ["institutional", "visit"],
     section: "nadih",
     verificationStatus: "needs_confirmation",
@@ -1658,7 +1658,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Wholesale Market Produce Aggregation",
     category: "Market Systems",
     caption:
-      "Wholesale market scene with tomatoes arranged in crates and baskets. Market and date unconfirmed.",
+      "Tomatoes are arranged in crates and baskets at a wholesale market. [The market and date are still to be confirmed.]",
     tags: ["tomato", "market", "aggregation"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1670,7 +1670,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field-Level Tomato Crate Aggregation",
     category: "Market Systems",
     caption:
-      "Crates of tomatoes staged in a field alongside aggregation activity. Project and location unconfirmed.",
+      "Crates of tomatoes are set out in a field. [The project and location are still to be confirmed.]",
     tags: ["tomato", "crates", "aggregation"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1682,7 +1682,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Returnable Plastic Crates in the Tomato Supply Chain",
     category: "Post-Harvest Handling",
     caption:
-      "Stacked plastic produce crates consistent with returnable-crate handling for tomatoes. Crate specification and project unconfirmed.",
+      "A stack of plastic produce crates. [The crate type and project are still to be confirmed.]",
     tags: ["postharvest", "rpc", "tomato", "crates"],
     section: "postharvest",
     verificationStatus: "probable",
@@ -1694,7 +1694,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Crate Transport on the Road",
     category: "Market Logistics",
     caption:
-      "Produce crates transported by road. Route, date and programme unconfirmed.",
+      "A truck transports stacked produce crates. [The route, date and programme are still to be confirmed.]",
     tags: ["logistics", "crates", "transport"],
     section: "postharvest",
     verificationStatus: "needs_confirmation",
@@ -1733,7 +1733,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Greenport Nigeria Site Visit",
     category: "Greenport Nigeria",
     caption:
-      "Stakeholder visit to a project or institutional building, associated with the Greenport Nigeria programme.",
+      "A group visits a building. [The organisation and occasion are still to be confirmed.]",
     tags: ["greenport", "site-visit", "horticulture"],
     section: "greenport",
     relatedProject: "proj-greenport-cea",
@@ -1746,7 +1746,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Agricultural Training Workshop",
     category: "Capacity Development",
     caption:
-      "Classroom-based training or workshop session. Programme and organiser unconfirmed.",
+      "Participants sit in a classroom session. [The programme and organiser are still to be confirmed.]",
     tags: ["training", "workshop", "capacity-building"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1758,7 +1758,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field Cultivation Activity",
     category: "Fieldwork",
     caption:
-      "Field cultivation activity. Crop, location and project unconfirmed.",
+      "People work in a cultivated field. [The crop, location and project are still to be confirmed.]",
     tags: ["fieldwork", "cultivation"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1770,7 +1770,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field Irrigation Demonstration",
     category: "Fieldwork",
     caption:
-      "Irrigation activity in a cultivated field. Crop and programme unconfirmed.",
+      "A worker waters a cultivated field. [The crop and programme are still to be confirmed.]",
     tags: ["fieldwork", "irrigation"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1782,7 +1782,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Crates Loaded in Transport Vehicle",
     category: "Post-Harvest Handling",
     caption:
-      "Plastic produce crates loaded inside a transport vehicle, consistent with crate-based produce logistics. Project unconfirmed.",
+      "Produce crates are loaded inside a truck. [The project is still to be confirmed.]",
     tags: ["postharvest", "rpc", "logistics"],
     section: "postharvest",
     verificationStatus: "probable",
@@ -1794,7 +1794,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Crate Loading for Transport",
     category: "Post-Harvest Handling",
     caption:
-      "Crate loading activity inside a transport vehicle. Context and programme unconfirmed.",
+      "Crates are being loaded inside a truck. [The context and programme are still to be confirmed.]",
     tags: ["postharvest", "rpc", "loading"],
     section: "postharvest",
     verificationStatus: "probable",
@@ -1806,7 +1806,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Fresh Produce Retail Display",
     category: "Market Access",
     caption:
-      "Supermarket retail display of packaged fresh produce, relevant to formal market-access channels. Specific programme unconfirmed.",
+      "Fresh produce is displayed on supermarket shelves. [Any project connection is still to be confirmed.]",
     tags: ["retail", "market-access", "produce"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1818,7 +1818,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Wholesale Market Crate Handling",
     category: "Market Systems",
     caption:
-      "Crate handling activity in a busy wholesale market. Market and date unconfirmed.",
+      "People handle crates at a busy wholesale market. [The market and date are still to be confirmed.]",
     tags: ["market", "crates", "wholesale"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1829,7 +1829,7 @@ export const LIGHTBOX_GALLERY = [
     alt: "Traders handling baskets and crates of fresh produce",
     title: "Wholesale Produce Trading",
     caption:
-      "Wholesale market trading in fresh produce. Market and programme unconfirmed.",
+      "Traders sell fresh produce at a wholesale market. [The market and programme are still to be confirmed.]",
     tags: ["market", "wholesale", "produce"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1841,7 +1841,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Media Profile Screenshot",
     category: "Media",
     caption:
-      "Mobile screenshot of a media or social interface. Platform and context require confirmation before publication.",
+      "A mobile screenshot of a media or social profile. [The platform and context are still to be confirmed.]",
     tags: ["media", "screenshot"],
     section: "media",
     verificationStatus: "needs_confirmation",
@@ -1853,7 +1853,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field Stakeholder Group Visit",
     category: "Field Engagement",
     caption:
-      "Stakeholder group in an agricultural field. Project, participants and location unconfirmed.",
+      "A group stands together in an agricultural field. [The project, participants and location are still to be confirmed.]",
     tags: ["fieldwork", "stakeholders"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1865,7 +1865,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field Community Engagement",
     category: "Field Engagement",
     caption:
-      "Community group engagement in an agricultural or rural setting. Project and participants unconfirmed.",
+      "A group gathers in a rural setting. [The project and participants are still to be confirmed.]",
     tags: ["fieldwork", "community"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -1877,7 +1877,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Ripening Stages Reference",
     category: "Technical Resource",
     caption:
-      "Technical chart illustrating six tomato ripening stages. Source and authorship require confirmation.",
+      "A chart illustrates six stages of tomato ripening. [The source and author are still to be confirmed.]",
     tags: ["tomato", "technical", "chart"],
     section: "publications",
     verificationStatus: "needs_confirmation",
@@ -1889,7 +1889,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Colour Code — Six Ripening Stages",
     category: "Technical Resource",
     caption:
-      "Illustrated reference chart of tomato ripening colour stages, associated with colour-code grading work. Authorship unconfirmed.",
+      "An illustrated chart shows tomato ripening stages by colour. [The chart's author is still to be confirmed.]",
     tags: ["tomato", "colour-code", "technical"],
     section: "publications",
     verificationStatus: "needs_confirmation",
@@ -1901,7 +1901,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Livestock Field Engagement Portrait",
     category: "Field Engagement",
     caption:
-      "Richard Ogundele pictured among cattle during a livestock field engagement. Programme and date unconfirmed.",
+      "Richard is pictured among cattle. [The programme and date are still to be confirmed.]",
     tags: ["livestock", "portrait", "fieldwork"],
     section: "livestock",
     verificationStatus: "probable",
@@ -1913,7 +1913,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Business Elites Africa — 30 Most Influential Executives",
     category: "Recognition",
     caption:
-      "Recognition graphic featuring Richard Ogundele in Business Elites Africa's 'Africa's 30 Most Influential Executives' feature. Publication date to be confirmed.",
+      "Business Elites Africa included Richard in its 2023 feature on 30 executives from across Africa.",
     tags: ["recognition", "executive", "feature"],
     section: "media",
     verificationStatus: "needs_confirmation",
@@ -1925,7 +1925,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Crate Field Engagement",
     category: "Field Engagement",
     caption:
-      "Richard Ogundele beside a crate of tomatoes during field engagement. Project and date unconfirmed.",
+      "Richard stands beside a crate of tomatoes. [The project and date are still to be confirmed.]",
     tags: ["tomato", "fieldwork", "crates"],
     section: "tomato",
     verificationStatus: "probable",
@@ -1937,7 +1937,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Ripening Colour-Code Poster",
     category: "Technical Resource",
     caption:
-      "Reference poster on tomato ripening stages, associated with colour-code grading material. Source and ownership to be confirmed.",
+      "A poster shows tomato ripening stages. [The source and ownership are still to be confirmed.]",
     tags: ["tomato", "colour-code", "poster"],
     section: "publications",
     verificationStatus: "needs_confirmation",
@@ -1949,7 +1949,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Livestock Field Visit",
     category: "Field Engagement",
     caption:
-      "Richard Ogundele among cattle during a livestock field visit. Programme, location and date unconfirmed.",
+      "Richard is pictured among cattle. [The programme, location and date are still to be confirmed.]",
     tags: ["livestock", "fieldwork"],
     section: "livestock",
     verificationStatus: "probable",
@@ -1973,7 +1973,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Television Interview Appearance",
     category: "Broadcast Media",
     caption:
-      "Screenshot of a televised interview appearance with programme graphics. Station, programme and date to be confirmed.",
+      "A television screenshot shows an interview with programme graphics. [The station, programme and date are still to be confirmed.]",
     tags: ["broadcast", "television", "interview"],
     section: "media",
     verificationStatus: "probable",
@@ -1985,7 +1985,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Wholesale Market Crate Staging",
     category: "Market Systems",
     caption:
-      "Tomatoes staged in crates at a wholesale market handling area. Market, date and project unconfirmed.",
+      "Tomatoes are arranged in crates at a wholesale market. [The market, date and project are still to be confirmed.]",
     tags: ["tomato", "market", "crates"],
     section: "tomato",
     verificationStatus: "needs_confirmation",
@@ -1997,7 +1997,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Conference Speaking Engagement",
     category: "Speaking",
     caption:
-      "Richard Ogundele speaking at a formal conference or business forum. Event title, organiser and date unconfirmed.",
+      "Richard speaks at a conference or business forum. [The event, organiser and date are still to be confirmed.]",
     tags: ["speaking", "conference", "forum"],
     section: "media",
     verificationStatus: "needs_confirmation",
@@ -2009,7 +2009,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Field Irrigation Activity",
     category: "Fieldwork",
     caption:
-      "Field irrigation activity. Crop, location and project unconfirmed.",
+      "A worker irrigates a field. [The crop, location and project are still to be confirmed.]",
     tags: ["fieldwork", "irrigation"],
     section: "fieldwork",
     verificationStatus: "needs_confirmation",
@@ -2021,7 +2021,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Crate Stakeholder Group",
     category: "Field Engagement",
     caption:
-      "Richard Ogundele with stakeholders beside a crate of tomatoes in the field. Project and date unconfirmed.",
+      "Richard and other people stand beside a crate of tomatoes in a field. [The project and date are still to be confirmed.]",
     tags: ["tomato", "fieldwork", "stakeholders"],
     section: "tomato",
     verificationStatus: "probable",
@@ -2033,7 +2033,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Geotagged Field Visit — Achi, Edo",
     category: "Fieldwork",
     caption:
-      "GPS-stamped field visit photograph whose overlay records Achi, Edo State. Date and project context unconfirmed.",
+      "A GPS-stamped photo shows a field visit in Achi, Edo State. [The date and project context are still to be confirmed.]",
     tags: ["fieldwork", "edo", "geotagged"],
     location: "Achi, Edo State, Nigeria",
     section: "fieldwork",
@@ -2046,7 +2046,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Tomato Sorting Trays",
     category: "Post-Harvest Handling",
     caption:
-      "Tomatoes arranged in shallow sorting trays. Facility and process unconfirmed.",
+      "Tomatoes are arranged in shallow trays. [The facility and process are still to be confirmed.]",
     tags: ["postharvest", "tomato", "sorting"],
     section: "postharvest",
     verificationStatus: "needs_confirmation",
@@ -2058,7 +2058,7 @@ export const LIGHTBOX_GALLERY = [
     title: "GEMS4 Recognition Poster",
     category: "Recognition",
     caption:
-      "Framed recognition poster associated with GEMS4 branding. Award title, issuer and date require confirmation before publication.",
+      "A framed poster with GEMS4 branding. [The award title, issuer and date are still to be confirmed.]",
     tags: ["gems4", "recognition", "poster"],
     section: "awards",
     verificationStatus: "needs_confirmation",
@@ -2139,7 +2139,7 @@ export const LIGHTBOX_GALLERY = [
     title: "Agriculture in Nigeria — TVC News",
     category: "TVC News · Broadcast",
     caption:
-      "TVC News Nigeria segment on Nigerian agriculture; Richard's participation is pending verification.",
+      "A TVC News segment on Nigerian agriculture. [Richard's participation is still to be confirmed.]",
     tags: ["video", "broadcast", "tvc"],
     date: "2019",
     section: "media",
