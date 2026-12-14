@@ -896,6 +896,28 @@ export const INSTITUTIONAL_COLLABORATIONS = [
 
 export const PUBLICATIONS = [
   {
+    id: "pub-agdata-landscape-2026",
+    title:
+      "Nigeria's Agricultural Data Landscape: The Case for a New Intelligence Infrastructure",
+    date: "June 2026",
+    year: 2026,
+    category: "Research & Sector Reports",
+    platform:
+      "Lagos Business School – Nigeria Agribusiness Data & Investment Hub (NADIH)",
+    summary:
+      "Diagnostic report produced with input from over 55 organisations, setting out why sustained capital and policy effort alone have not closed Nigeria's agricultural productivity gap, and how decision-grade data infrastructure can connect farm-level evidence to credit, investment and policy workflows.",
+    mobileSummary:
+      "NADIH diagnostic report on Nigeria's agricultural data gaps and the case for a new intelligence infrastructure.",
+    keyTakeaways: [
+      "Crop yields average less than half the global benchmark, 40–60% of harvest is lost before reaching consumers, and over 33 million Nigerians face acute food insecurity.",
+      "Nigeria's data assets exist but are fragmented across ministries, research institutes and private platforms, limiting their use in investment decisions.",
+      "Comparable markets (India, Brazil, South Africa) built data systems around a small number of key decisions rather than waiting for comprehensive infrastructure.",
+    ],
+    externalUrl: "https://ebrochures.lbs.edu.ng/AgData",
+    coverImage: "/images/publication-agdata-landscape-2026.jpg",
+    coverImageAlt: "Nigeria's Agricultural Data Landscape report cover",
+  },
+  {
     id: "pub-nadih-2026",
     title:
       "Building Agricultural Intelligence for Better Investment and Food Systems Outcomes",
@@ -938,6 +960,28 @@ export const PUBLICATIONS = [
     externalUrl: "https://www.linkedin.com/in/richard-ogundele-b6bb0023/",
     coverImage: "/images/publication-edo-poultry-2024.jpg",
     coverImageAlt: "Edo State poultry farmers capacity-building report cover",
+  },
+  {
+    id: "pub-sweet-potato-2025",
+    title:
+      "Sweet Potato: The Wonder Crop Overlooked by Nigerians to Address Food Security and Nutrition Deficiency",
+    date: "January 2025",
+    year: 2025,
+    category: "Technical Articles",
+    platform: "LinkedIn Pulse – Richard Ogundele",
+    summary:
+      "Field-level explainer on orange-fleshed and conventional sweet potato varieties, economics of production, fertiliser and pest-management protocols, and the crop's underexploited potential for cheaper nutrition and export earnings in Nigeria.",
+    mobileSummary:
+      "Practical guide to sweet potato production economics, varieties and field protocols as an overlooked food-security crop.",
+    keyTakeaways: [
+      "Sweet potato is drought-tolerant, nutritionally dense and offers at least two growing cycles per year across most of Nigeria.",
+      "Includes a costing model indicating a projected minimum 50% return on investment at prevailing farm-gate prices.",
+      "Argues the crop deserves revised national extension-of-services attention alongside cassava and other established staples.",
+    ],
+    externalUrl:
+      "https://www.linkedin.com/pulse/sweet-potato-wonder-crop-overlooked-nigerians-address-ogundele-uxwkf",
+    coverImage: "/images/publication-sweet-potato-2025.jpg",
+    coverImageAlt: "Sweet potato wonder crop article cover",
   },
   {
     id: "pub-smallholders-2022",
