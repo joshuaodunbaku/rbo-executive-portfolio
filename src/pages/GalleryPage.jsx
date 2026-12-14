@@ -365,12 +365,15 @@ export function GalleryPage() {
                                 backgroundColor: "transparent",
                                 color: "#c0392b",
                                 border: "none",
-                                fontSize: "0.8rem",
+                                fontSize: "0.72rem",
+                                fontWeight: 700,
+                                letterSpacing: "0.05em",
                                 padding: 0,
                               }}
                               aria-hidden="true"
                             >
-                              <i className="bi bi-exclamation-diamond" />
+                              <i className="bi bi-hourglass-split me-1" />
+                              NV
                             </span>
                           )}
                           {image.date && (
