@@ -15,12 +15,16 @@ import {
 
 const GALLERY_SECTIONS = [
   { id: "all", label: "All Images" },
-  { id: "projects", label: "Projects & Field Activities" },
-  { id: "forums", label: "Forums & Speaking" },
-  { id: "institutional", label: "Institutional Engagements" },
-  { id: "media", label: "Media & Broadcast" },
+  { id: "projects", label: "Verified Projects" },
+  { id: "tomato", label: "Fresh Produce & Tomato" },
+  { id: "postharvest", label: "Post-Harvest & Crates" },
+  { id: "fieldwork", label: "Fieldwork & Engagement" },
+  { id: "livestock", label: "Livestock & Value Chains" },
+  { id: "greenport", label: "Greenport Nigeria" },
+  { id: "nadih", label: "NADIH & Forums" },
+  { id: "media", label: "Speaking, Broadcast & Recognition" },
   { id: "awards", label: "Awards & Milestones" },
-  { id: "publications", label: "Publications" },
+  { id: "publications", label: "Publications & Resources" },
 ];
 
 /**
@@ -219,6 +223,21 @@ export function GalleryPage() {
                         </span>
                         <h3 className="h6 mb-2">{image.title}</h3>
                         <div className="d-flex flex-wrap align-items-center gap-x-3 gap-y-1 mb-2">
+                          {image.verificationStatus === "needs_confirmation" && (
+                            <span
+                              className="badge"
+                              style={{
+                                backgroundColor: "transparent",
+                                color: "#c0392b",
+                                border: "none",
+                                fontSize: "0.8rem",
+                                padding: 0,
+                              }}
+                              aria-hidden="true"
+                            >
+                              <i className="bi bi-exclamation-diamond" />
+                            </span>
+                          )}
                           {image.date && (
                             <span className="small text-muted">
                               <i className="bi bi-calendar3 me-1" aria-hidden="true" />
