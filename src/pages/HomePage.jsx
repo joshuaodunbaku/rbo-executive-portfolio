@@ -12,7 +12,6 @@ import {
   EXPERTISE_DOMAINS,
   FLAGSHIP_PROJECTS,
   INSTITUTIONAL_COLLABORATIONS,
-  LIGHTBOX_GALLERY,
   PUBLIC_MEDIA_APPEARANCES,
   PUBLICATIONS,
 } from "../data/executiveData";
@@ -25,9 +24,17 @@ export function HomePage() {
   const [lightboxIndex, setLightboxIndex] = useState(null);
   const [expandedTimeline, setExpandedTimeline] = useState(false);
   const [expandedIntro, setExpandedIntro] = useState(false);
+  const projectLightboxImages = FLAGSHIP_PROJECTS.slice(0, 4).map((project) => ({
+    id: project.id,
+    src: project.image,
+    alt: project.imageAlt,
+    title: project.title,
+    category: project.category,
+    caption: project.summary,
+  }));
 
   const openProjectInLightbox = (imageSrc) => {
-    const matchIdx = LIGHTBOX_GALLERY.findIndex((img) => img.src === imageSrc);
+    const matchIdx = projectLightboxImages.findIndex((img) => img.src === imageSrc);
     setLightboxIndex(matchIdx >= 0 ? matchIdx : 0);
   };
 
@@ -932,7 +939,7 @@ export function HomePage() {
 
       {/* Full-Screen Accessible Lightbox Modal */}
       <LightboxModal
-        images={LIGHTBOX_GALLERY}
+        images={projectLightboxImages}
         activeIndex={lightboxIndex}
         onClose={() => setLightboxIndex(null)}
         onSelectIndex={setLightboxIndex}

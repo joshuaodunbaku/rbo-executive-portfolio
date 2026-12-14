@@ -14,13 +14,6 @@ import {
   CERTIFICATES_GALLERY,
 } from "../data/executiveData";
 
-const HIDDEN_GALLERY_IMAGE_IDS = new Set([
-  "gal-smallholder",
-  "gal-broadcast",
-  "gal-data-desk",
-  "gal-rice-belt",
-]);
-
 const GALLERY_SECTIONS = [
   { id: "all", label: "All Images" },
   { id: "projects", label: "Verified Projects" },
@@ -52,9 +45,7 @@ export function GalleryPage() {
     ? FLAGSHIP_PROJECTS.find((p) => p.id === projectFilter)
     : null;
 
-  const featuredImages = LIGHTBOX_GALLERY.filter(
-    (img) => img.featured && !HIDDEN_GALLERY_IMAGE_IDS.has(img.id),
-  );
+  const featuredImages = LIGHTBOX_GALLERY.filter((img) => img.featured);
   const [leadImage, secondImage, ...restFeatured] = featuredImages;
 
   const openFeaturedLightbox = (image) => {
@@ -65,9 +56,7 @@ export function GalleryPage() {
   // Combine all gallery collections
   const allImages = useMemo(() => {
     let combined = [
-      ...LIGHTBOX_GALLERY.filter(
-        (img) => !HIDDEN_GALLERY_IMAGE_IDS.has(img.id),
-      ).map((img) => ({ ...img, collection: "main" })),
+      ...LIGHTBOX_GALLERY.map((img) => ({ ...img, collection: "main" })),
       ...PROJECT_GALLERY.map((img) => ({ ...img, collection: "projects" })),
       ...MEDIA_GALLERY.map((img) => ({ ...img, collection: "media" })),
       ...AWARDS_GALLERY.map((img) => ({ ...img, collection: "awards" })),
@@ -347,21 +336,34 @@ export function GalleryPage() {
                         tabIndex={0}
                         aria-label={`View ${image.title} in lightbox`}
                       >
-                        <img
-                          src={image.src}
-                          alt={image.alt}
-                          className="w-100 h-100 object-fit-cover"
-                          loading="lazy"
-                        />
-                        <div className="position-absolute top-0 end-0 m-2">
-                          <span
-                            className="badge bg-dark bg-opacity-75 text-white"
-                            style={{ fontSize: "0.7rem" }}
+                        {image.src ? (
+                          <>
+                            <img
+                              src={image.src}
+                              alt={image.alt}
+                              className="w-100 h-100 object-fit-cover"
+                              loading="lazy"
+                            />
+                            <div className="position-absolute top-0 end-0 m-2">
+                              <span
+                                className="badge bg-dark bg-opacity-75 text-white"
+                                style={{ fontSize: "0.7rem" }}
+                              >
+                                <i className="bi bi-arrows-fullscreen me-1" aria-hidden="true" />
+                                Expand
+                              </span>
+                            </div>
+                          </>
+                        ) : (
+                          <div
+                            className="w-100 h-100 d-flex align-items-center justify-content-center p-3 text-center"
+                            style={{ color: "var(--ink-muted)", lineHeight: 1.45 }}
+                            role="img"
+                            aria-label={image.alt}
                           >
-                            <i className="bi bi-arrows-fullscreen me-1" aria-hidden="true" />
-                            Expand
-                          </span>
-                        </div>
+                            <span>{image.alt}</span>
+                          </div>
+                        )}
                       </div>
                       <div className="p-3">
                         <span className="small text-muted mb-1 d-block">

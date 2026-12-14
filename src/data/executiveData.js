@@ -1437,7 +1437,6 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-rice-belt",
-    src: "/images/hero-rice-valuechain.jpg",
     alt: "Lush irrigated Nigerian paddy rice fields meeting modern grain aggregation infrastructure",
     title: "Staple Grain Value Chains & Aggregation",
     category: "Rice Cluster Mapping & Policy",
@@ -1452,7 +1451,6 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-smallholder",
-    src: "/images/project-smallholder-training.jpg",
     alt: "Field capacity-building session with smallholder farmers in Nigeria",
     title: "Smallholder Capacity Building & Field Diagnostics",
     category: "JMSF Agribusiness · Field Delivery",
@@ -1467,7 +1465,6 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-data-desk",
-    src: "/images/project-data-intelligence.jpg",
     alt: "Geospatial agricultural cluster heatmap and executive policy briefs on light oak desk",
     title: "Evidence-Based Agricultural Policy & Intelligence",
     category: "Research & Advisory",
@@ -1482,7 +1479,6 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-broadcast",
-    src: "/images/media-broadcast-studio.jpg",
     alt: "Financial news television studio setting during an agribusiness policy interview",
     title: "National & Continental Economic Broadcast Commentary",
     category: "Media & Thought Leadership",
