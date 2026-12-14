@@ -225,24 +225,44 @@ export const PREVIOUS_APPOINTMENTS = [
   },
   {
     id: "giz-vca",
-    role: "Value Chain Adviser & Agribusiness Programme Promotion Officer",
+    role: "Value Chain Adviser",
     organisation:
-      "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ / GTZ)",
+      "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)",
     anchor: "German International Cooperation – Nigeria",
-    period: "October 2007 – July 2012",
+    period: "January 2007 – August 2012",
     status: "Prior Leadership Appointment",
     icon: "bi-globe-europe-africa",
     summary:
-      "Served within German Technical and International Cooperation (GTZ / GIZ) advancing agricultural value chain competitiveness, enterprise promotion, smallholder business integration, and multi-stakeholder public-private dialogue in Nigeria.",
+      "Provided value chain assessment, development and programme implementation design, monitoring and evaluation across Nigerian agricultural sub-sectors within German international cooperation.",
     responsibilities: [
-      "Advised public and private agribusiness actors on value chain upgrading, farm economics, and commodity certification standards.",
-      "Facilitated enterprise promotion workshops, agro-enterprise coaching, and business linkage platforms across priority agricultural corridors.",
-      "Completed specialist international technical programmes in Farm Economics (Eschborn, Germany), Enterprise Development (ITC-ILO Turin, Italy), and Agricultural Commodity Certification (Uni-Kassel, Germany).",
+      "Facilitated the national potato sector study and advised public and private agribusiness actors on value chain upgrading, farm economics, and commodity certification standards.",
+      "Completed specialist international technical programmes in Farm Economics (Eschborn, Germany), Enterprise Development (ITC-ILO Turin, Italy), and Agricultural Commodity Certification (DITSL, University of Kassel, Germany).",
     ],
     focusAreas: [
-      "Value Chain Upgrading",
-      "Enterprise Promotion",
+      "Value Chain Assessment",
+      "Programme Design & M&E",
       "International Cooperation",
+    ],
+  },
+  {
+    id: "gtz-appo",
+    role: "Agribusiness Programme Promotion Officer",
+    organisation: "GTZ – German Development Corporation",
+    anchor: "German Technical and International Cooperation – Nigeria",
+    period: "October 2007 – July 2012",
+    status: "Prior Leadership Appointment",
+    icon: "bi-briefcase",
+    summary:
+      "Promoted agricultural enterprise development and market linkages across priority Nigerian value chains, managing field out-grower schemes and stakeholder coordination for German development cooperation.",
+    responsibilities: [
+      "Analysed core value chain operations per sector and managed client relationships between government, GIZ and market actors.",
+      "Coordinated and managed field out-grower schemes in sesame and developed market linkages between sesame farmers and exporters after processing.",
+      "Coordinated the Nigerian Agriculture Enterprise Curriculum (NAEC, now Farmer Business School) and prepared studies informing value chain development action plans.",
+    ],
+    focusAreas: [
+      "Agro-Enterprise Promotion",
+      "Out-Grower Scheme Management",
+      "Stakeholder Coordination",
     ],
   },
 ];

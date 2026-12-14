@@ -90,96 +90,87 @@ export function LeadershipProjectsPage() {
             </div>
           </Reveal>
 
-          <div className="d-flex flex-column gap-4">
-            {CURRENT_APPOINTMENTS.map((role, idx) => (
-              <Reveal key={role.id} delay={idx * 0.06}>
-                <article
-                  className="editorial-card-static"
-                  style={{ borderTop: "3px solid var(--color-forest)" }}
-                >
-                  <div className="row g-4">
-                    <div className="col-lg-5">
-                      <div className="d-flex align-items-center gap-3 mb-3">
-                        <span className="icon-frame" aria-hidden="true">
-                          <i className={`bi ${role.icon}`} />
-                        </span>
-                        <span className="editorial-badge">{role.period}</span>
+          <div className="d-flex flex-column gap-3">
+            {CURRENT_APPOINTMENTS.map((role, idx) => {
+              const detailHash = {
+                nadih: "proj-nadih",
+                jmsf: "proj-edo-poultry",
+                greenport: "proj-greenport-cea",
+              }[role.id];
+              return (
+                <Reveal key={role.id} delay={idx * 0.06}>
+                  <article className="editorial-card-static">
+                    <div className="row g-3 align-items-center">
+                      <div className="col-lg-4">
+                        <div className="d-flex align-items-center gap-3">
+                          <span className="icon-frame" aria-hidden="true">
+                            <i className={`bi ${role.icon}`} />
+                          </span>
+                          <div>
+                            <p
+                              className="small fw-semibold text-uppercase mb-1"
+                              style={{
+                                color: "var(--color-emerald-accessible)",
+                                letterSpacing: "0.07em",
+                              }}
+                            >
+                              {role.role}
+                            </p>
+                            <h3 className="h5 mb-0">{role.organisation}</h3>
+                          </div>
+                        </div>
                       </div>
-                      <p
-                        className="small fw-semibold text-uppercase mb-1"
-                        style={{
-                          color: "var(--color-emerald-accessible)",
-                          letterSpacing: "0.08em",
-                        }}
-                      >
-                        {role.role}
-                      </p>
-                      <h3 className="h3 mb-2">{role.organisation}</h3>
-                      {role.anchor && (
+                      <div className="col-lg-5">
                         <p
-                          className="small fw-medium mb-3"
+                          className="small mb-2"
                           style={{ color: "var(--ink-muted)" }}
                         >
                           <i
-                            className="bi bi-building me-1"
+                            className="bi bi-geo-alt me-1"
                             aria-hidden="true"
                           />
-                          {role.anchor}
+                          {role.location || role.anchor}
                         </p>
-                      )}
-                      <div className="d-flex flex-wrap gap-2">
-                        {role.focusAreas.map((tag) => (
-                          <span
-                            key={tag}
-                            className="small px-2 py-1 rounded"
-                            style={{
-                              backgroundColor: "var(--bg-subtle)",
-                              color: "var(--ink-primary)",
-                              fontSize: "0.78rem",
-                              fontWeight: 500,
-                            }}
-                          >
-                            {tag}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-
-                    <div className="col-lg-7">
-                      <p className="mb-3">{role.summary}</p>
-                      <h4
-                        className="small fw-semibold text-uppercase mb-2"
-                        style={{
-                          color: "var(--color-forest)",
-                          letterSpacing: "0.08em",
-                        }}
-                      >
-                        Key Leadership Responsibilities
-                      </h4>
-                      <ul className="list-unstyled mb-0 d-flex flex-column gap-2">
-                        {role.responsibilities.map((resp) => (
-                          <li
-                            key={resp}
-                            className="d-flex align-items-start gap-2"
-                            style={{ fontSize: "0.93rem" }}
-                          >
-                            <i
-                              className="bi bi-check2-circle mt-1"
+                        <div className="d-flex flex-wrap gap-2">
+                          {role.focusAreas.map((tag) => (
+                            <span
+                              key={tag}
+                              className="small px-2 py-1 rounded"
                               style={{
-                                color: "var(--color-emerald-accessible)",
-                                flexShrink: 0,
+                                backgroundColor: "var(--bg-subtle)",
+                                color: "var(--ink-primary)",
+                                fontSize: "0.76rem",
+                                fontWeight: 500,
                               }}
+                            >
+                              {tag}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                      <div className="col-lg-3 text-lg-end">
+                        <span className="editorial-badge d-inline-block mb-2">
+                          {role.period}
+                        </span>
+                        <div>
+                          <a
+                            href={`#${detailHash}`}
+                            className="small fw-semibold"
+                            style={{ color: "var(--color-emerald-accessible)" }}
+                          >
+                            View project evidence
+                            <i
+                              className="bi bi-arrow-down ms-1"
                               aria-hidden="true"
                             />
-                            <span>{resp}</span>
-                          </li>
-                        ))}
-                      </ul>
+                          </a>
+                        </div>
+                      </div>
                     </div>
-                  </div>
-                </article>
-              </Reveal>
-            ))}
+                  </article>
+                </Reveal>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -205,7 +196,7 @@ export function LeadershipProjectsPage() {
 
           <div className="row g-4">
             {PREVIOUS_APPOINTMENTS.map((role, idx) => (
-              <div key={role.id} className="col-lg-4">
+              <div key={role.id} className="col-md-6 col-xl-3">
                 <Reveal delay={idx * 0.08} className="h-100">
                   <article className="editorial-card d-flex flex-column">
                     <div className="d-flex align-items-center justify-content-between mb-3">
@@ -294,7 +285,11 @@ export function LeadershipProjectsPage() {
           <div className="d-flex flex-column gap-4">
             {filteredProjects.map((project) => (
               <Reveal key={project.id} delay={0.04}>
-                <article className="editorial-card-static">
+                <article
+                  id={project.id}
+                  className="editorial-card-static"
+                  style={{ scrollMarginTop: "110px" }}
+                >
                   <div className="row g-4 align-items-center">
                     <div className="col-lg-5">
                       <div
@@ -403,6 +398,33 @@ export function LeadershipProjectsPage() {
                           </span>
                         ))}
                       </div>
+
+                      <div className="d-flex flex-wrap align-items-center gap-3 pt-3 mt-3 border-top">
+                        <Link
+                          to={`/gallery?project=${project.id}`}
+                          className="small fw-semibold"
+                          style={{ color: "var(--color-emerald-accessible)" }}
+                        >
+                          <i
+                            className="bi bi-images me-1"
+                            aria-hidden="true"
+                          />
+                          View project photos in gallery
+                        </Link>
+                        {project.detailPage && (
+                          <Link
+                            to={project.detailPage}
+                            className="small fw-semibold"
+                            style={{ color: "var(--color-emerald-accessible)" }}
+                          >
+                            <i
+                              className="bi bi-journal-text me-1"
+                              aria-hidden="true"
+                            />
+                            Project documentation
+                          </Link>
+                        )}
+                      </div>
                     </div>
                   </div>
                 </article>
@@ -412,68 +434,32 @@ export function LeadershipProjectsPage() {
         </div>
       </section>
 
-      {/* Interactive Field & Executive Visual Archive (Lightbox Gallery) */}
-      <section className="section-pad">
+      {/* Visual Project Archive — consolidated on the Gallery page */}
+      <section className="section-pad-sm section-surface border-top">
         <div className="container">
           <Reveal>
-            <div className="mb-5" style={{ maxWidth: "720px" }}>
-              <span className="editorial-eyebrow">Visual Project Archive</span>
-              <h2 className="mb-2">
-                Field Documentation &amp; Executive Gallery
-              </h2>
-              <p className="mb-0">
-                Select any photograph below to launch the interactive lightbox
-                gallery with full descriptions and keyboard navigation.
-              </p>
+            <div className="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+              <div style={{ maxWidth: "640px" }}>
+                <span className="editorial-eyebrow">Visual Project Archive</span>
+                <h2 className="h4 mb-2">
+                  Field Documentation &amp; Executive Gallery
+                </h2>
+                <p className="mb-0 small" style={{ color: "var(--ink-muted)" }}>
+                  The full photographic record — project evidence, media
+                  appearances, awards and certificates — is consolidated in the
+                  dedicated visual archive with search, filtering and
+                  lightbox.
+                </p>
+              </div>
+              <Link
+                to="/gallery"
+                className="btn-executive btn-executive-primary flex-shrink-0"
+              >
+                <i className="bi bi-images" aria-hidden="true" />
+                <span>Browse Visual Archive</span>
+              </Link>
             </div>
           </Reveal>
-
-          <div className="row g-3 g-md-4">
-            {LIGHTBOX_GALLERY.map((item, index) => (
-              <div key={item.id} className="col-sm-6 col-lg-3">
-                <Reveal delay={(index % 4) * 0.05}>
-                  <figure className="mb-0">
-                    <div
-                      className="media-frame media-frame-interactive mb-2"
-                      style={{ aspectRatio: "4 / 3" }}
-                      role="button"
-                      tabIndex={0}
-                      onClick={() => setLightboxIndex(index)}
-                      onKeyDown={(e) => {
-                        if (e.key === "Enter" || e.key === " ") {
-                          e.preventDefault();
-                          setLightboxIndex(index);
-                        }
-                      }}
-                      aria-label={`Open ${item.title} in full-screen lightbox`}
-                    >
-                      <img src={item.src} alt={item.alt} />
-                      <span className="media-zoom-hint" aria-hidden="true">
-                        <i className="bi bi-zoom-in" />
-                      </span>
-                    </div>
-                    <figcaption>
-                      <span
-                        className="d-block small fw-semibold"
-                        style={{ color: "var(--ink-primary)" }}
-                      >
-                        {item.title}
-                      </span>
-                      <span
-                        className="d-block"
-                        style={{
-                          fontSize: "0.78rem",
-                          color: "var(--ink-muted)",
-                        }}
-                      >
-                        {item.category}
-                      </span>
-                    </figcaption>
-                  </figure>
-                </Reveal>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -494,26 +480,60 @@ export function LeadershipProjectsPage() {
                 DFID GEMS4, and GIZ mandates.
               </p>
             </div>
-            <div className="row g-2 g-md-3">
+            <div className="d-flex flex-wrap justify-content-center gap-3 gap-md-4">
               {INSTITUTIONAL_COLLABORATIONS.map((org) => (
-                <div key={org.name} className="col-sm-6 col-lg-4">
+                <div
+                  key={org.name}
+                  className="d-flex flex-column align-items-center"
+                  style={{ width: "150px" }}
+                >
                   <div
-                    className="px-3 py-2 rounded-2 d-flex align-items-center gap-2"
+                    className="d-flex align-items-center justify-content-center w-100"
                     style={{
+                      height: "72px",
                       backgroundColor: "#ffffff",
                       border: "1px solid var(--border-subtle)",
-                      fontSize: "0.88rem",
-                      fontWeight: 500,
-                      color: "var(--ink-primary)",
+                      borderRadius: "var(--radius-sm)",
+                      padding: "10px",
                     }}
                   >
-                    <i
-                      className="bi bi-building-check"
-                      style={{ color: "var(--color-emerald-accessible)" }}
-                      aria-hidden="true"
-                    />
-                    <span>{org.name}</span>
+                    {org.logo ? (
+                      <img
+                        src={org.logo}
+                        alt={org.logoAlt || org.name}
+                        style={{
+                          maxWidth: "100%",
+                          maxHeight: "100%",
+                          objectFit: "contain",
+                        }}
+                        loading="lazy"
+                        onError={(e) => {
+                          e.currentTarget.style.display = "none";
+                        }}
+                      />
+                    ) : (
+                      <span
+                        className="small text-center fw-semibold"
+                        style={{
+                          fontSize: "0.72rem",
+                          color: "var(--ink-primary)",
+                          lineHeight: 1.3,
+                        }}
+                      >
+                        {org.name}
+                      </span>
+                    )}
                   </div>
+                  <span
+                    className="small text-center mt-2"
+                    style={{
+                      fontSize: "0.72rem",
+                      color: "var(--ink-muted)",
+                      lineHeight: 1.3,
+                    }}
+                  >
+                    {org.name}
+                  </span>
                 </div>
               ))}
             </div>
