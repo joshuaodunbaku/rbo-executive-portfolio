@@ -119,8 +119,18 @@ export function MediaRecognitionPage() {
                     style={{ borderTop: "4px solid var(--color-emerald)" }}
                   >
                     <div className="d-flex align-items-center justify-content-between gap-2 mb-3">
-                      <span className="icon-frame" aria-hidden="true">
-                        <i className="bi bi-award" />
+                      <span
+                        className="d-inline-flex align-items-center justify-content-center rounded-circle"
+                        style={{
+                          width: "52px",
+                          height: "52px",
+                          background: "var(--color-emerald)",
+                          color: "#fff",
+                          fontSize: "1.3rem",
+                        }}
+                        aria-hidden="true"
+                      >
+                        <i className="bi bi-award-fill" />
                       </span>
                       <span className="editorial-badge">{award.date}</span>
                     </div>
@@ -131,7 +141,16 @@ export function MediaRecognitionPage() {
                     >
                       {award.issuer}
                     </p>
-                    <p className="mb-0">{award.citation}</p>
+                    <blockquote
+                      className="mb-0 small fst-italic"
+                      style={{
+                        color: "var(--ink-muted)",
+                        borderLeft: "3px solid var(--color-emerald)",
+                        paddingLeft: "0.85rem",
+                      }}
+                    >
+                      {award.citation}
+                    </blockquote>
                   </article>
                 </Reveal>
               </div>
@@ -243,87 +262,133 @@ export function MediaRecognitionPage() {
             {filteredAppearances.map((item, idx) => (
               <div key={item.id} className="col-lg-6">
                 <Reveal delay={(idx % 2) * 0.06} className="h-100">
-                  <article className="editorial-card d-flex flex-column">
-                    <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
-                      <span className="editorial-badge">
-                        <i
-                          className={`bi ${
-                            item.type === "Broadcast Interview"
-                              ? "bi-broadcast"
-                              : item.type === "Institutional Forum"
-                                ? "bi-bank"
-                                : "bi-mic"
-                          }`}
-                          aria-hidden="true"
-                        />
-                        {item.type}
-                      </span>
-                      <span
-                        className="small fw-semibold"
-                        style={{ color: "var(--ink-muted)" }}
+                  <article className="editorial-card d-flex flex-column p-0 overflow-hidden">
+                    {item.thumbnail && (
+                      <a
+                        href={item.externalUrl || "#"}
+                        target={item.externalUrl ? "_blank" : undefined}
+                        rel={item.externalUrl ? "noopener noreferrer" : undefined}
+                        className="media-frame media-frame-interactive"
+                        style={{ aspectRatio: "16 / 9", borderRadius: 0 }}
+                        aria-label={`Open original source for ${item.title}`}
                       >
-                        {item.date}
-                      </span>
-                    </div>
-
-                    <p
-                      className="small fw-semibold text-uppercase mb-1"
-                      style={{
-                        color: "var(--color-emerald-accessible)",
-                        letterSpacing: "0.08em",
-                      }}
-                    >
-                      {item.outlet}
-                    </p>
-                    <h3 className="h4 mb-3">{item.title}</h3>
-                    <p className="mb-3" style={{ fontSize: "0.94rem" }}>
-                      {item.summary}
-                    </p>
-
-                    <div className="mt-auto pt-3 border-top">
-                      <p
-                        className="small fw-semibold text-uppercase mb-2"
-                        style={{
-                          color: "var(--ink-muted)",
-                          fontSize: "0.72rem",
-                          letterSpacing: "0.08em",
-                        }}
-                      >
-                        Core Discussion Themes
-                      </p>
-                      <ul className="list-unstyled mb-3 d-flex flex-column gap-1">
-                        {item.keyThemes.map((theme) => (
-                          <li
-                            key={theme}
-                            className="d-flex align-items-start gap-2 small"
-                          >
-                            <i
-                              className="bi bi-check2 mt-1"
-                              style={{
-                                color: "var(--color-emerald-accessible)",
-                                flexShrink: 0,
-                              }}
-                              aria-hidden="true"
-                            />
-                            <span>{theme}</span>
-                          </li>
-                        ))}
-                      </ul>
-
-                      {item.externalUrl && (
-                        <a
-                          href={item.externalUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="small fw-semibold d-inline-flex align-items-center gap-1"
-                        >
-                          <span>View Published Coverage</span>
+                        <img src={item.thumbnail} alt={item.thumbnailAlt} />
+                        <span className="media-zoom-hint" aria-hidden="true">
+                          <i className="bi bi-box-arrow-up-right" />
+                        </span>
+                      </a>
+                    )}
+                    <div className="p-4 d-flex flex-column flex-grow-1">
+                      <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                        <span className="editorial-badge">
                           <i
-                            className="bi bi-box-arrow-up-right"
+                            className={`bi ${
+                              item.type === "Broadcast Interview"
+                                ? "bi-broadcast"
+                                : item.type === "Institutional Forum"
+                                  ? "bi-bank"
+                                  : "bi-mic"
+                            }`}
                             aria-hidden="true"
                           />
-                        </a>
-                      )}
+                          {item.type}
+                        </span>
+                        <span
+                          className="small fw-semibold"
+                          style={{ color: "var(--ink-muted)" }}
+                        >
+                          {item.date}
+                        </span>
+                      </div>
+
+                      <div className="d-flex align-items-center gap-3 mb-3">
+                        {item.outletLogo && (
+                          <span
+                            className="d-inline-flex align-items-center justify-content-center px-2 py-1 rounded"
+                            style={{
+                              background: "#fff",
+                              border: "1px solid var(--border-subtle, #e5e0d8)",
+                              minHeight: "44px",
+                            }}
+                          >
+                            <img
+                              src={item.outletLogo}
+                              alt={`${item.outlet} logo`}
+                              style={{
+                                maxHeight: "30px",
+                                maxWidth: "130px",
+                                objectFit: "contain",
+                                filter: item.logoInvert ? "invert(1)" : "none",
+                              }}
+                            />
+                          </span>
+                        )}
+                        <p
+                          className="small fw-semibold text-uppercase mb-0"
+                          style={{
+                            color: "var(--color-emerald-accessible)",
+                            letterSpacing: "0.08em",
+                          }}
+                        >
+                          {item.outlet}
+                        </p>
+                      </div>
+                      <h3 className="h4 mb-3">{item.title}</h3>
+                      <p className="mb-3" style={{ fontSize: "0.94rem" }}>
+                        {item.summary}
+                      </p>
+
+                      <div className="mt-auto pt-3 border-top">
+                        <p
+                          className="small fw-semibold text-uppercase mb-2"
+                          style={{
+                            color: "var(--ink-muted)",
+                            fontSize: "0.72rem",
+                            letterSpacing: "0.08em",
+                          }}
+                        >
+                          Core Discussion Themes
+                        </p>
+                        <ul className="list-unstyled mb-3 d-flex flex-column gap-1">
+                          {item.keyThemes.map((theme) => (
+                            <li
+                              key={theme}
+                              className="d-flex align-items-start gap-2 small"
+                            >
+                              <i
+                                className="bi bi-check2 mt-1"
+                                style={{
+                                  color: "var(--color-emerald-accessible)",
+                                  flexShrink: 0,
+                                }}
+                                aria-hidden="true"
+                              />
+                              <span>{theme}</span>
+                            </li>
+                          ))}
+                        </ul>
+
+                        {item.externalUrl && (
+                          <a
+                            href={item.externalUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn-executive btn-executive-outline"
+                          >
+                            <span>
+                              {item.type === "Broadcast Interview"
+                                ? "Watch Original Broadcast"
+                                : item.type === "Industry Summit"
+                                  ? "View Official Summit Page"
+                                  : "View Official Coverage"}
+                            </span>
+                            <i
+                              className="bi bi-box-arrow-up-right"
+                              aria-hidden="true"
+                            />
+                          </a>
+                        )}
+                      </div>
                     </div>
                   </article>
                 </Reveal>

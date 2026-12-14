@@ -1138,8 +1138,10 @@ export const MEDIA_APPEARANCES = [
     externalUrl:
       "https://www.cnbcafrica.com/media/7756209605721/ogundele-flooding-higher-inputs-costs-insecurity-drive-paddy-production-decline/",
     thumbnail: "/images/media-cnbc-2025.jpg",
-    thumbnailAlt: "CNBC Africa broadcast interview thumbnail",
-    outletLogo: "https://www.cnbcafrica.com/static/assets/images/cnbc-africa-logo.svg",
+    thumbnailAlt:
+      "CNBC Africa broadcast still on Nigeria's 2026 paddy rice production outlook",
+    outletLogo: "/logos/logo-cnbc.png",
+    logoInvert: true,
   },
   {
     id: "media-aaes-2026",
@@ -1156,8 +1158,12 @@ export const MEDIA_APPEARANCES = [
       "Integrating agricultural intelligence into public and private extension networks",
       "Bridging evidence gaps between data institutions and smallholder advisory agents",
     ],
+    externalUrl:
+      "https://extensionafrica.zohobackstage.com/AfricaAgribusinessExtensionSummit2026",
     thumbnail: "/images/media-aaes-2026.jpg",
-    thumbnailAlt: "Africa Agricultural Extension Summit speaking engagement thumbnail",
+    thumbnailAlt:
+      "Africa Agribusiness Extension Summit 2026 in Abuja, Nigeria",
+    outletLogo: "/logos/logo-extension-africa.png",
   },
   {
     id: "media-lbs-nadih-2026",
@@ -1177,8 +1183,9 @@ export const MEDIA_APPEARANCES = [
     externalUrl:
       "https://www.lbs.edu.ng/building-agricultural-intelligence-for-better-investment-and-food-systems-outcomes/",
     thumbnail: "/images/media-lbs-nadih-2026.jpg",
-    thumbnailAlt: "Lagos Business School NADIH forum thumbnail",
-    outletLogo: "https://cdn.brandfetch.io/domain/lbs.edu.ng/fallback/lettermark/theme/light/h/400/w/400/logo?c=1bfwsmEH20zzEfSNTed",
+    thumbnailAlt:
+      "Agribusiness Data and Investment Forum panel at Lagos Business School",
+    outletLogo: "/logos/logo-lbs.png",
   },
   {
     id: "media-cnbc-2023",
@@ -1199,8 +1206,10 @@ export const MEDIA_APPEARANCES = [
     externalUrl:
       "https://www.cnbcafrica.com/media/6331748790112/how-indias-rice-ban-impacts-global-rice-market",
     thumbnail: "/images/media-cnbc-2023.jpg",
-    thumbnailAlt: "CNBC Africa rice export ban analysis thumbnail",
-    outletLogo: "https://www.cnbcafrica.com/static/assets/images/cnbc-africa-logo.svg",
+    thumbnailAlt:
+      "CNBC Africa Power Lunch West Africa segment on India's rice export ban",
+    outletLogo: "/logos/logo-cnbc.png",
+    logoInvert: true,
   },
   {
     id: "media-cnbc-sept-2019",
@@ -1220,8 +1229,10 @@ export const MEDIA_APPEARANCES = [
     externalUrl:
       "https://www.cnbcafrica.com/2019/nigeria-aims-to-checks-rice-smuggling-and-economic-implications-of-border-closures/",
     thumbnail: "/images/media-cnbc-sept-2019.jpg",
-    thumbnailAlt: "CNBC Africa border closure panel discussion thumbnail",
-    outletLogo: "https://www.cnbcafrica.com/static/assets/images/cnbc-africa-logo.svg",
+    thumbnailAlt:
+      "CNBC Africa panel on Nigeria's border closure and rice trade",
+    outletLogo: "/logos/logo-cnbc.png",
+    logoInvert: true,
   },
   {
     id: "media-cnbc-feb-2019",
@@ -1239,8 +1250,10 @@ export const MEDIA_APPEARANCES = [
     ],
     externalUrl: "https://www.youtube.com/watch?v=M_gGB0DeY2g",
     thumbnail: "/images/media-cnbc-feb-2019.jpg",
-    thumbnailAlt: "CNBC Africa rice self-sufficiency interview thumbnail",
-    outletLogo: "https://www.cnbcafrica.com/static/assets/images/cnbc-africa-logo.svg",
+    thumbnailAlt:
+      "CNBC Africa interview on Nigeria's journey to rice self-sufficiency",
+    outletLogo: "/logos/logo-cnbc.png",
+    logoInvert: true,
   },
 ];
 
