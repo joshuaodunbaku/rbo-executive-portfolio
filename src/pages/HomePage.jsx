@@ -13,7 +13,7 @@ import {
   FLAGSHIP_PROJECTS,
   INSTITUTIONAL_COLLABORATIONS,
   LIGHTBOX_GALLERY,
-  MEDIA_APPEARANCES,
+  PUBLIC_MEDIA_APPEARANCES,
   PUBLICATIONS,
 } from "../data/executiveData";
 import styles from "./HomePage.module.css";
@@ -728,7 +728,7 @@ export function HomePage() {
               </Reveal>
 
               <div className="d-flex flex-column gap-3">
-                {MEDIA_APPEARANCES.slice(0, 3).map((item, idx) => (
+                {PUBLIC_MEDIA_APPEARANCES.slice(0, 3).map((item, idx) => (
                   <Reveal key={item.id} delay={idx * 0.06}>
                     <article className="editorial-card">
                       <div className="row g-0">

@@ -7,14 +7,12 @@ import { LightboxModal } from "../components/LightboxGallery";
 import {
   HONOURS_AWARDS,
   LIGHTBOX_GALLERY,
-  MEDIA_APPEARANCES,
+  PUBLIC_MEDIA_APPEARANCES,
 } from "../data/executiveData";
 
 const MEDIA_FILTERS = [
   "All",
   "Broadcast Interview",
-  "Institutional Forum",
-  "Industry Summit",
   "Media Feature",
   "Video Feature",
 ];
@@ -79,33 +77,8 @@ function VideoFacade({ embedUrl, thumbnail, thumbnailAlt, title }) {
   );
 }
 
-const SPEAKING_TOPICS = [
-  {
-    title: "Agricultural Data Infrastructure & Investment Readiness",
-    detail:
-      "How interoperable data governance platforms like NADIH reduce investor risk and strengthen public-sector food systems planning.",
-  },
-  {
-    title: "Building Resilient Staple Grain Value Chains in West Africa",
-    detail:
-      "Balancing trade policy, import incentives, domestic milling competitiveness, flood mitigation, and security in key agricultural belts.",
-  },
-  {
-    title: "Solving Post-Harvest Losses Through Market-Led Incentives",
-    detail:
-      "Lessons from introducing Good Handling Practices (GHP), Returnable Plastic Crates, and formal retail B2B linkages in perishable corridors.",
-  },
-  {
-    title:
-      "Controlled Environment Agriculture & Inclusive Enterprise Transformation",
-    detail:
-      "Modernising domestic horticulture while addressing smallholder land tenure, extension delivery, and women's economic empowerment.",
-  },
-];
-
 /**
- * MediaRecognitionPage – Verified honours & awards, televised policy interviews
- * (CNBC Africa), speaking engagements, and institutional forum appearances.
+ * MediaRecognitionPage – selected interviews, public appearances and awards.
  */
 export function MediaRecognitionPage() {
   const [selectedType, setSelectedType] = useState("All");
@@ -113,10 +86,10 @@ export function MediaRecognitionPage() {
 
   const filteredAppearances =
     selectedType === "All"
-      ? MEDIA_APPEARANCES
-      : MEDIA_APPEARANCES.filter((m) => m.type === selectedType);
+      ? PUBLIC_MEDIA_APPEARANCES
+      : PUBLIC_MEDIA_APPEARANCES.filter((m) => m.type === selectedType);
 
-  const featuredMedia = MEDIA_APPEARANCES.filter((m) => m.featured);
+  const featuredMedia = PUBLIC_MEDIA_APPEARANCES.filter((m) => m.featured);
   const [primaryMedia, embedMedia, ...supportingMedia] = featuredMedia;
 
   const openGalleryBySrc = (src) => {
@@ -128,7 +101,7 @@ export function MediaRecognitionPage() {
     <>
       <SeoHead
         title="Media, Speaking & Recognition"
-        description="Verified honours, CNBC Africa broadcast interviews, Lagos Business School NADIH forum leadership, and Africa Agricultural Extension Summit speaking appearances of Richard Ogundele."
+        description="Selected media interviews, public appearances and professional recognition featuring Richard Ogundele."
         path="/media-recognition"
       />
 
@@ -141,19 +114,17 @@ export function MediaRecognitionPage() {
             <span aria-current="page">Media &amp; Recognition</span>
           </nav>
           <span className="editorial-eyebrow editorial-eyebrow-light">
-            Public Voice, Broadcast Policy &amp; Honours
+            Media &amp; Public Appearances
           </span>
           <h1 className="mb-3" style={{ maxWidth: "820px" }}>
-            Media Commentary, Speaking Engagements &amp; Verified Industry
-            Recognition
+            Media, Interviews &amp; Recognition
           </h1>
           <p
             className="mb-0"
             style={{ maxWidth: "710px", fontSize: "1.06rem" }}
           >
-            Contributing authoritative, evidence-grounded perspectives on
-            Nigerian and African agribusiness across television broadcasts,
-            executive forums, and continental agricultural summits.
+            Selected interviews, public appearances and professional
+            recognition related to Richard Ogundele's work in agribusiness.
           </p>
         </div>
       </section>
@@ -165,12 +136,12 @@ export function MediaRecognitionPage() {
             <Reveal>
               <div className="mb-5" style={{ maxWidth: "720px" }}>
                 <span className="editorial-eyebrow">
-                  Featured Media &amp; Recognition
+                  Selected Media
                 </span>
-                <h2 className="mb-2">Selected Evidence</h2>
+                <h2 className="mb-2">Selected Interviews and Features</h2>
                 <p className="mb-0">
-                  The strongest verified broadcasts, press coverage and
-                  recognitions from Richard Ogundele's public record.
+                  A selection of interviews and features, with links to the
+                  original sources where available.
                 </p>
               </div>
             </Reveal>
@@ -367,19 +338,18 @@ export function MediaRecognitionPage() {
         </section>
       )}
 
-      {/* Verified Honours & Industry Distinctions */}
+      {/* Awards and recognition */}
       <section className="section-pad section-surface border-bottom">
         <div className="container">
           <Reveal>
             <div className="mb-5" style={{ maxWidth: "720px" }}>
               <span className="editorial-eyebrow">
-                Verified Awards &amp; Distinctions
+                Awards &amp; Recognition
               </span>
               <h2 className="mb-2">Industry Recognition</h2>
               <p className="mb-0">
-                Formal national recognition conferred for measurable sector
-                transformation in Nigeria's horticultural post-harvest supply
-                chain.
+                Recognition for work in Nigeria's tomato sector and produce
+                handling.
               </p>
             </div>
           </Reveal>
@@ -425,6 +395,17 @@ export function MediaRecognitionPage() {
                     >
                       {award.citation}
                     </blockquote>
+                    {award.sourceUrl && (
+                      <a
+                        href={award.sourceUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="small mt-3"
+                      >
+                        Source: Richard Ogundele's profile
+                        <i className="bi bi-box-arrow-up-right ms-1" aria-hidden="true" />
+                      </a>
+                    )}
                   </article>
                 </Reveal>
               </div>
@@ -458,7 +439,7 @@ export function MediaRecognitionPage() {
                   >
                     <img
                       src="/images/media-broadcast-studio.jpg"
-                      alt="International financial television news broadcast setting for agricultural policy commentary"
+                      alt="A man seated in a television studio during an interview."
                     />
                     <span className="media-zoom-hint" aria-hidden="true">
                       <i className="bi bi-arrows-fullscreen" />
@@ -470,15 +451,12 @@ export function MediaRecognitionPage() {
                     Policy &amp; Market Commentary
                   </span>
                   <h2 className="h3 mb-3">
-                    Regular Economic &amp; Agribusiness Analyst on CNBC Africa
+                    CNBC Africa Interviews
                   </h2>
                   <p>
-                    Over multiple broadcast cycles from 2019 through 2025,
-                    Richard Ogundele has provided clear, data-backed
-                    macroeconomic commentary on CNBC Africa addressing Nigeria's
-                    staple grain production outlook, import policy distortions,
-                    cross-border smuggling, climate-induced flooding, and
-                    agricultural self-sufficiency.
+                    Richard has appeared on CNBC Africa to discuss rice
+                    production, trade and flooding in Nigeria. Browse the
+                    interviews below for the original broadcasts.
                   </p>
                   <div className="d-flex flex-wrap gap-3">
                     <Link
@@ -502,14 +480,14 @@ export function MediaRecognitionPage() {
           <Reveal>
             <div className="mb-4" style={{ maxWidth: "740px" }}>
               <span className="editorial-eyebrow">
-                Verified Appearances Archive
+                Media Archive
               </span>
               <h2 className="mb-2">
-                Broadcast Interviews, Institutional Forums &amp; Summits
+                Broadcast Interviews &amp; Public Appearances
               </h2>
               <p className="mb-0">
-                Documented television broadcasts, Lagos Business School policy
-                forums, and continental speaking appearances.
+                Interviews and public appearances, with source links where
+                available.
               </p>
             </div>
 
@@ -586,7 +564,7 @@ export function MediaRecognitionPage() {
                           className="small fw-semibold"
                           style={{ color: "var(--ink-muted)" }}
                         >
-                          {item.date || "Date pending"}
+                          {item.date || ""}
                         </span>
                       </div>
                       {item.verificationStatus === "needs_confirmation" && (
@@ -598,7 +576,7 @@ export function MediaRecognitionPage() {
                             className="bi bi-hourglass-split me-1"
                             aria-hidden="true"
                           />
-                          NV — metadata pending verification
+                          NV
                         </p>
                       )}
 
@@ -640,35 +618,6 @@ export function MediaRecognitionPage() {
                       </p>
 
                       <div className="mt-auto pt-3 border-top">
-                        <p
-                          className="small fw-semibold text-uppercase mb-2"
-                          style={{
-                            color: "var(--ink-muted)",
-                            fontSize: "0.72rem",
-                            letterSpacing: "0.08em",
-                          }}
-                        >
-                          Core Discussion Themes
-                        </p>
-                        <ul className="list-unstyled mb-3 d-flex flex-column gap-1">
-                          {item.keyThemes.map((theme) => (
-                            <li
-                              key={theme}
-                              className="d-flex align-items-start gap-2 small"
-                            >
-                              <i
-                                className="bi bi-check2 mt-1"
-                                style={{
-                                  color: "var(--color-emerald-accessible)",
-                                  flexShrink: 0,
-                                }}
-                                aria-hidden="true"
-                              />
-                              <span>{theme}</span>
-                            </li>
-                          ))}
-                        </ul>
-
                         {item.externalUrl && (
                           <a
                             href={item.externalUrl}
@@ -703,40 +652,6 @@ export function MediaRecognitionPage() {
         </div>
       </section>
 
-      {/* Speaking Themes for Event Conveners */}
-      <section className="section-pad">
-        <div className="container">
-          <Reveal>
-            <div className="mb-5" style={{ maxWidth: "720px" }}>
-              <span className="editorial-eyebrow">
-                Keynote &amp; Panel Contributions
-              </span>
-              <h2 className="mb-2">Selected Speaking Topics</h2>
-              <p className="mb-0">
-                Available for policy summits, investor forums, executive
-                education sessions, and multilateral agricultural dialogues.
-              </p>
-            </div>
-          </Reveal>
-
-          <div className="row g-4">
-            {SPEAKING_TOPICS.map((topic, idx) => (
-              <div key={topic.title} className="col-md-6">
-                <Reveal delay={(idx % 2) * 0.06} className="h-100">
-                  <div className="editorial-card">
-                    <span className="editorial-index d-block mb-2">
-                      0{idx + 1}
-                    </span>
-                    <h3 className="h5 mb-2">{topic.title}</h3>
-                    <p className="mb-0 small">{topic.detail}</p>
-                  </div>
-                </Reveal>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="section-pad-sm section-surface border-top">
         <div className="container">
           <Reveal>
@@ -758,9 +673,9 @@ export function MediaRecognitionPage() {
       </section>
 
       <ExecutiveCtaBand
-        eyebrow="Speaking & Press Desk"
-        heading="Invite Richard Ogundele for Keynote Addresses, Panels or Broadcast Analysis"
-        description="Submit event dates, programme themes, and institutional context via the executive enquiry desk."
+        eyebrow="Media & Event Enquiries"
+        heading="For media interviews and event invitations"
+        description="Use the contact page to get in touch about a media or event enquiry."
       />
 
       <LightboxModal

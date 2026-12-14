@@ -1101,20 +1101,22 @@ export const PUBLICATIONS = [
 export const HONOURS_AWARDS = [
   {
     id: "award-cvl-2015",
-    title: "Agric Legend of the Year 2015",
+    title: "Agric Legend of the Year",
     issuer:
-      "Centre for Values and Leadership (CVL), led by Prof. Pat Utomi – Lagos Business School",
+      "Centre for Values and Leadership (CVL), Lagos Business School",
     date: "November 2015",
+    sourceUrl: "https://www.linkedin.com/in/richard-ogundele-b6bb0023/",
     citation:
-      "Awarded in recognition of instituting transformative change across Nigeria's tomato value chain by championing Good Handling Practices (GHP) to curb post-harvest waste, elevate produce quality, and introduce Returnable Plastic Crates (RPCs) into national supply corridors.",
+      "Recognised for work introducing Good Handling Practices and returnable plastic crates in Nigeria's tomato sector.",
   },
   {
     id: "award-naa-2015",
     title: "Agriculture Sector Achiever 2015",
     issuer: "Nigeria Agriculture Awards (NAA 2015)",
     date: "November 2015",
+    sourceUrl: "https://www.linkedin.com/in/richard-ogundele-b6bb0023/",
     citation:
-      "Conferred in recognition of measurable sector-wide impact in Nigeria's tomato industry delivered through the DFID GEMS4 Good Handling Practices (GHP) initiative managed by Richard Ogundele.",
+      "Recognised for contributions to tomato-sector development through GEMS4's Good Handling Practices initiative.",
   },
 ];
 
@@ -1123,19 +1125,15 @@ export const MEDIA_APPEARANCES = [
     id: "media-cnbc-2025",
     featured: true,
     title:
-      "Flooding, Higher Input Costs & Insecurity Drive Paddy Production Decline",
+      "Ogundele: Flooding, Higher Input Costs & Insecurity Drive Paddy Production Decline",
     outlet: "CNBC Africa",
     date: "August 2025",
     type: "Broadcast Interview",
     summary:
-      "Macroeconomic and sector policy broadcast analysing Nigeria's 2026 paddy rice production outlook, highlighting structural threats across northern rice-producing states alongside the market-distorting impact of brown and finished rice import waivers.",
+      "Richard discusses how flooding, higher input costs and insecurity could affect Nigeria's paddy rice output.",
     mobileSummary:
-      "Analysis of Nigeria's 2026 rice production outlook amid flooding, input costs, and security challenges.",
-    keyThemes: [
-      "Security disruptions in northern paddy basins accounting for ~75% of domestic yield",
-      "Policy alignment: how import waivers undercut local production incentives and milling investments",
-      "Water management, drainage infrastructure, and flood mitigation in major river basins",
-    ],
+      "A discussion of flooding, input costs and insecurity affecting Nigeria's paddy rice output.",
+    verificationStatus: "verified",
     externalUrl:
       "https://www.cnbcafrica.com/media/7756209605721/ogundele-flooding-higher-inputs-costs-insecurity-drive-paddy-production-decline/",
     thumbnail: "/images/media-cnbc-2025.jpg",
@@ -1147,18 +1145,15 @@ export const MEDIA_APPEARANCES = [
   {
     id: "media-aaes-2026",
     title:
-      "Africa Agricultural Extension Summit (AAES 2026) – Data & Intelligence in Advisory Systems",
+      "Africa Agribusiness Extension Summit 2026",
     outlet: "Extension Africa · Abuja",
+    verificationStatus: "needs_confirmation",
     date: "September 2026",
     type: "Industry Summit",
     summary:
-      "Featured speaking engagement as Technical Lead / Director at the Nigeria Agribusiness Data & Investment Hub (NADIH), examining how reliable agricultural data infrastructure strengthens extension delivery and farmer advisory systems across Africa.",
+      "Richard is listed in site materials as a speaker at the 2026 Africa Agribusiness Extension Summit. The organiser's event page currently does not show a speaker listing, so this item is held for confirmation.",
     mobileSummary:
       "Speaking on how agricultural data infrastructure strengthens extension delivery and farmer advisory systems.",
-    keyThemes: [
-      "Integrating agricultural intelligence into public and private extension networks",
-      "Bridging evidence gaps between data institutions and smallholder advisory agents",
-    ],
     externalUrl:
       "https://extensionafrica.zohobackstage.com/AfricaAgribusinessExtensionSummit2026",
     thumbnail: "/images/media-aaes-2026.jpg",
@@ -1171,16 +1166,13 @@ export const MEDIA_APPEARANCES = [
     title:
       "Agribusiness Data & Investment Forum – Building Agricultural Intelligence",
     outlet: "Lagos Business School, Pan-Atlantic University",
-    date: "2026",
+    date: "July 2026",
+    verificationStatus: "needs_confirmation",
     type: "Institutional Forum",
     summary:
-      "High-level executive forum convened under NADIH uniting LBS Dean Prof. Olayinka David-West, Lagos State Commissioner for Agriculture & Food Systems Abisola Olusanya, financial institutions, development partners, and agribusiness leaders.",
+      "Lagos Business School's report describes a forum on agricultural data and investment. The report does not identify Richard as a participant, so this item is held for confirmation.",
     mobileSummary:
       "Executive forum on building agricultural intelligence with LBS, Lagos State government, and industry leaders.",
-    keyThemes: [
-      "Coordinating national agricultural data assets without duplicating collection",
-      "Strengthening data quality, governance, and interoperability for investors",
-    ],
     externalUrl:
       "https://www.lbs.edu.ng/building-agricultural-intelligence-for-better-investment-and-food-systems-outcomes/",
     thumbnail: "/images/media-lbs-nadih-2026.jpg",
@@ -1191,19 +1183,15 @@ export const MEDIA_APPEARANCES = [
   {
     id: "media-cnbc-2023",
     title:
-      "How India's Rice Export Ban Impacts Global and Nigerian Rice Markets",
+      "How India's Rice Ban Impacts the Global Rice Market",
     outlet: "CNBC Africa – Power Lunch West Africa",
     date: "July 2023",
     type: "Broadcast Interview",
     summary:
-      "Live broadcast analysis examining global grain market shocks following India's non-basmati rice export ban and the Black Sea Grain Deal exit, detailing actionable domestic land-expansion, flood-control, and security imperatives for Nigeria.",
+      "Richard discusses India's rice export ban and what it could mean for global and Nigerian rice markets.",
     mobileSummary:
-      "Analysis of global rice market shocks from India's export ban and implications for Nigeria's domestic production.",
-    keyThemes: [
-      "Global supply-shock exposure when ~40% of global rice exports tighten",
-      "Strategic focus on Nigeria's primary rice belt (Kebbi, Sokoto, Kano, Jigawa, Kaduna, Niger)",
-      "Cultivating additional irrigated acreage and modernising flood prevention",
-    ],
+      "A discussion of India's rice export ban and its possible effects on rice markets.",
+    verificationStatus: "verified",
     externalUrl:
       "https://www.cnbcafrica.com/media/6331748790112/how-indias-rice-ban-impacts-global-rice-market",
     thumbnail: "/images/media-cnbc-2023.jpg",
@@ -1215,18 +1203,15 @@ export const MEDIA_APPEARANCES = [
   {
     id: "media-cnbc-sept-2019",
     title:
-      "Checking Rice Smuggling & Economic Implications of Western Border Closures",
+      "Nigeria Aims to Check Rice Smuggling: Border Closure and Economic Implications",
     outlet: "CNBC Africa",
     date: "September 2019",
     type: "Broadcast Interview",
     summary:
-      "Joint economic panel alongside CFG Advisory CEO Tilewa Adebajo evaluating Nigeria's partial closure of its western border with Benin Republic, examining domestic milling incentives, cross-border smuggling, and regional trade dynamics.",
+      "Richard Ogundele and Tilewa Adebajo discuss Nigeria's border closure with Benin and the effort to curb rice smuggling.",
     mobileSummary:
-      "Panel discussion on Nigeria's border closure with Benin Republic and its impact on rice milling and trade.",
-    keyThemes: [
-      "Trade enforcement versus structural competitiveness in domestic rice milling",
-      "Consumer demand dynamics and supply-chain formalisation",
-    ],
+      "A discussion of Nigeria's border closure and rice smuggling.",
+    verificationStatus: "verified",
     externalUrl:
       "https://www.cnbcafrica.com/2019/nigeria-aims-to-checks-rice-smuggling-and-economic-implications-of-border-closures/",
     thumbnail: "/images/media-cnbc-sept-2019.jpg",
@@ -1242,13 +1227,9 @@ export const MEDIA_APPEARANCES = [
     date: "February 2019",
     type: "Broadcast Interview",
     summary:
-      "In-depth televised assessment of Nigeria's domestic rice value chain expansion, reviewing gains in paddy cultivation, regional milling distribution, and remaining bottlenecks in mechanisation and modular processing.",
+      "Richard discusses Nigeria's efforts to increase domestic rice production.",
     mobileSummary:
-      "Assessment of Nigeria's rice value chain expansion, gains in cultivation, and bottlenecks in mechanisation.",
-    keyThemes: [
-      "Domestic rice production trajectory and regional milling capacity",
-      "Role of mechanisation and modular processing units in lowering production costs",
-    ],
+      "A discussion of Nigeria's rice production.",
     externalUrl:
       "https://www.cnbcafrica.com/media/M_gGB0DeY2g/nigerias-journey-to-self-sufficiency-in-rice-production",
     embedUrl: "https://www.youtube.com/embed/M_gGB0DeY2g",
@@ -1269,13 +1250,9 @@ export const MEDIA_APPEARANCES = [
     date: "October 2018",
     type: "Broadcast Interview",
     summary:
-      "Televised interview in which Richard Ogundele, then Founder & CEO of JMSF Agribusiness Nigeria, discussed flooding risks to Nigeria's rice output and the government's ambition to halt rice imports by 2020.",
+      "Richard discusses how flooding threatened Nigeria's rice production and the country's plan to end rice imports by 2020.",
     mobileSummary:
-      "CNBC Africa interview on flooding threats to Nigeria's rice production and import policy.",
-    keyThemes: [
-      "Climate and flood risk to domestic paddy production",
-      "Import substitution policy and its market effects",
-    ],
+      "A discussion of flooding and Nigeria's rice import plans.",
     externalUrl: "https://youtu.be/PEv2cwCCAKY",
     embedUrl: "https://www.youtube.com/embed/PEv2cwCCAKY",
     resourceType: "video",
@@ -1295,17 +1272,14 @@ export const MEDIA_APPEARANCES = [
     date: "August 2019",
     type: "Broadcast Interview",
     summary:
-      "NTA Network interview with Richard Ogundele as an agribusiness expert, broadcast in the network's evening news cycle.",
+      "In this NTA interview, Richard explains backward integration and why manufacturers need reliable local supplies of raw materials.",
     mobileSummary:
-      "NTA Network evening news interview with agribusiness expert Richard Ogundele.",
-    keyThemes: [
-      "Agribusiness sector analysis and policy commentary",
-    ],
+      "Richard discusses backward integration and local sourcing.",
     externalUrl: "https://youtu.be/iCFGhqzjKU4",
     embedUrl: "https://www.youtube.com/embed/iCFGhqzjKU4",
     resourceType: "video",
     primaryPage: "media",
-    verificationStatus: "probable",
+    verificationStatus: "verified",
     thumbnail: "https://i.ytimg.com/vi/iCFGhqzjKU4/hqdefault.jpg",
     thumbnailAlt: "NTA Network interview with Richard Ogundele",
   },
@@ -1317,13 +1291,9 @@ export const MEDIA_APPEARANCES = [
     date: "January 2018",
     type: "Video Feature",
     summary:
-      "Self-published video retrospective on Richard Ogundele's 5.5 years as GEMS4 Group Intervention Manager – Agribusiness, covering rice and fresh-perishable (tomato) value-chain work on supply-chain operations, produce quality, post-harvest losses and market access.",
+      "In this video, Richard looks back at his GEMS4 work in rice and tomato value chains.",
     mobileSummary:
-      "Richard Ogundele's own retrospective on his GEMS4 agribusiness intervention work in rice and tomato value chains.",
-    keyThemes: [
-      "GEMS4 Group Intervention Manager role in rice and tomato value chains",
-      "Post-harvest loss reduction and market access",
-    ],
+      "Richard's video about his work on the GEMS4 programme.",
     externalUrl: "https://youtu.be/vTLJgOQx7Rs",
     embedUrl: "https://www.youtube.com/embed/vTLJgOQx7Rs",
     resourceType: "video",
@@ -1334,15 +1304,14 @@ export const MEDIA_APPEARANCES = [
   },
   {
     id: "media-tvc-2019",
-    title: "Agriculture in Nigeria",
+    title: "Agriculture in Nigeria — TVC News",
     outlet: "TVC News Nigeria",
     date: "2019",
     type: "Broadcast Interview",
     summary:
-      "TVC News Nigeria segment titled 'Agriculture in Nigeria'. Richard's participation and role are pending verification against the broadcast.",
+      "",
     mobileSummary:
-      "TVC News segment on Nigerian agriculture; Richard's participation pending verification.",
-    keyThemes: [],
+      "",
     externalUrl: "https://youtu.be/AZpVLyirm08",
     embedUrl: "https://www.youtube.com/embed/AZpVLyirm08",
     resourceType: "video",
@@ -1353,15 +1322,14 @@ export const MEDIA_APPEARANCES = [
   },
   {
     id: "media-yt-unverified",
-    title: "YouTube resource — pending verification",
+    title: "Unidentified YouTube video",
     outlet: "YouTube",
     date: null,
     type: "Video Feature",
     summary:
-      "YouTube link supplied for the media archive. Title, publisher, date and Richard's involvement could not be verified programmatically and are pending confirmation.",
+      "",
     mobileSummary:
-      "YouTube resource retained pending verification of title and participation.",
-    keyThemes: [],
+      "",
     externalUrl: "https://youtu.be/02voQSafe1w",
     resourceType: "video",
     primaryPage: "media",
@@ -1375,12 +1343,9 @@ export const MEDIA_APPEARANCES = [
     date: "July 2023",
     type: "Media Feature",
     summary:
-      "Feature recognition in Business Elites Africa magazine's 'Africa's 30 Most Influential Executives of 2023' edition, profiling Richard Ogundele's agribusiness work in Nigeria.",
+      "Business Elites Africa included Richard in its 2023 feature on 30 executives from across Africa.",
     mobileSummary:
-      "Named among Business Elites Africa's 30 Most Influential Executives of 2023.",
-    keyThemes: [
-      "Executive recognition for agribusiness leadership in Nigeria",
-    ],
+      "Featured in Business Elites Africa's 2023 executives issue.",
     externalUrl:
       "https://businesselitesafrica.com/africas-30-most-influential-executives-of-2023/",
     resourceType: "article",
@@ -1400,23 +1365,24 @@ export const MEDIA_APPEARANCES = [
     date: "November 2019",
     type: "Media Feature",
     summary:
-      "BusinessDay report on the Institute of Agribusiness Management Nigeria (IAMN) conference, in which Richard Ogundele — chairman of the local organising committee — argued for global market access for Nigerian food commodities and sustainable profitability for entrepreneurs.",
+      "BusinessDay reported on an IAMN conference focused on market access for Nigerian agricultural products. Richard's role at the event needs confirmation.",
     mobileSummary:
-      "BusinessDay coverage of the IAMN conference chaired by Richard Ogundele on market access for Nigerian agriculture.",
-    keyThemes: [
-      "IAMN conference on agricultural market access",
-      "Local organising committee leadership",
-    ],
+      "BusinessDay report on an IAMN conference about market access.",
+    verificationStatus: "needs_confirmation",
     externalUrl:
       "https://businessday.ng/agriculture/article/market-access-takes-centre-stage-at-agribusiness-institutes-conference/",
     resourceType: "article",
     primaryPage: "media",
-    verificationStatus: "verified",
     thumbnail: "https://cdn.businessday.ng/2019/11/IAMN-PIC.jpg",
     thumbnailAlt:
       "IAMN conference press briefing — Richard Ogundele with committee members",
   },
 ];
+
+// Keep records that still need owner confirmation out of public-facing media lists.
+export const PUBLIC_MEDIA_APPEARANCES = MEDIA_APPEARANCES.filter(
+  (item) => item.verificationStatus !== "needs_confirmation",
+);
 
 export const LIGHTBOX_GALLERY = [
   {
