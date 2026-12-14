@@ -487,6 +487,10 @@ export const EXPERTISE_DOMAINS = [
     ],
     appliedEvidence:
       "Led national rice cluster mapping across 18 major producing states and pioneered formal retail tomato supply agreements linking Mile 12 traders with Shoprite under DFID GEMS4.",
+    challenges:
+      "Fragmented input and output markets, weak farmer–buyer linkages, inconsistent quality standards, and limited investor visibility across staple and horticultural chains.",
+    stakeholders:
+      "Federal and state ministries, farmer organisations, aggregators, processors, retail and institutional buyers, and impact investors.",
   },
   {
     id: "market-systems",
@@ -504,6 +508,10 @@ export const EXPERTISE_DOMAINS = [
     ],
     appliedEvidence:
       "Served over a decade in senior market-systems leadership roles across GIZ/GTZ and Coffey International / UK DFID GEMS4, transitioning market actors toward durable private-sector business models.",
+    challenges:
+      "Underperforming markets constrained by misaligned commercial incentives, thin service provision, and limited public–private coordination in rural economies.",
+    stakeholders:
+      "Bilateral and multilateral donors, government agencies, market actors, business associations, and service providers.",
   },
   {
     id: "investment-enterprise",
@@ -521,6 +529,10 @@ export const EXPERTISE_DOMAINS = [
     ],
     appliedEvidence:
       "Founded JMSF Agribusiness Nigeria Limited (2018) to bridge investors and Nigerian agribusiness opportunities, supporting clients including World Bank, GBfoods, Heifer International, and bilateral missions.",
+    challenges:
+      "Investor uncertainty over regulatory and trade risks, bankability of smallholder-inclusive models, and enterprise governance gaps in agribusiness SMEs.",
+    stakeholders:
+      "Domestic and international investors, development finance institutions, commercial agribusinesses, agri-SMEs, and farmer outgrower schemes.",
   },
   {
     id: "programme-management",
@@ -538,6 +550,10 @@ export const EXPERTISE_DOMAINS = [
     ],
     appliedEvidence:
       "Managed multi-sector portfolios as Group Intervention Manager (DFID GEMS4) and led large-scale field delivery including structured training of ~4,000 smallholder poultry farmers in Edo State (2023–2024).",
+    challenges:
+      "Multi-state, multi-donor delivery under fiduciary accountability, results-measurement pressure, and coordination across public and private actors.",
+    stakeholders:
+      "Development partners, bilateral programmes, international NGOs, government programmes, and programme donors.",
   },
   {
     id: "post-harvest",
@@ -555,6 +571,10 @@ export const EXPERTISE_DOMAINS = [
     ],
     appliedEvidence:
       "Spearheaded Nigeria's Returnable Plastic Crates (RPC) revolution in the tomato sector–confronting 41% average woven-basket transit losses–and earning dual national industry awards in 2015.",
+    challenges:
+      "High farm-to-market losses, weak packaging and handling practices, and absent aggregation infrastructure for quality-controlled fresh produce.",
+    stakeholders:
+      "Produce traders and associations, high-value retail buyers, processors, logistics operators, and market authorities.",
   },
   {
     id: "data-infrastructure",
@@ -572,6 +592,10 @@ export const EXPERTISE_DOMAINS = [
     ],
     appliedEvidence:
       "Currently serving as Technical Director of the Nigeria Agribusiness Data & Investment Hub (NADIH), anchored at Lagos Business School, Pan-Atlantic University.",
+    challenges:
+      "Fragmented and duplicative datasets, poor interoperability and quality, and a shortage of decision-useful agricultural intelligence for investment and policy.",
+    stakeholders:
+      "Government ministries, universities and research institutes, development partners, financial institutions, and agribusiness operators.",
   },
   {
     id: "ppp-collaboration",
@@ -589,6 +613,10 @@ export const EXPERTISE_DOMAINS = [
     ],
     appliedEvidence:
       "Collaborated across LBS, state ministries of agriculture, Dutch and Danish bilateral initiatives, GIZ, UK FCDO, World Bank, and industry associations to institutionalise collaborative agricultural models.",
+    challenges:
+      "Siloed institutional mandates, weak contract frameworks, and limited mechanisms for sustained co-investment between public institutions and private operators.",
+    stakeholders:
+      "Federal and state governments, business schools, development partners, industry associations, and private enterprises.",
   },
   {
     id: "sustainable-transformation",
@@ -606,6 +634,10 @@ export const EXPERTISE_DOMAINS = [
     ],
     appliedEvidence:
       "Combines M.Phil. Environmental Management foundations with Executive Chairmanship of the Greenport Nigeria Project and public policy advocacy on climate-resilient domestic grain production.",
+    challenges:
+      "Climate volatility in rain-fed production corridors, land-tenure constraints, environmental degradation, and the need for resource-efficient protected cultivation.",
+    stakeholders:
+      "Climate and environment agencies, horticulture operators, rural communities, technology providers, and food-security programmes.",
   },
 ];
 

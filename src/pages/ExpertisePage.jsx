@@ -4,6 +4,52 @@ import { Reveal } from "../components/Reveal";
 import { ExecutiveCtaBand } from "../components/ExecutiveCtaBand";
 import { EXPERTISE_DOMAINS } from "../data/executiveData";
 
+const SERVICES_OVERVIEW = [
+  {
+    icon: "bi-briefcase",
+    title: "Advisory & Strategy",
+    services: [
+      "Management Consulting",
+      "Strategic Planning",
+      "Non-profit Consulting",
+    ],
+    description:
+      "Senior-level diagnostics, strategy formulation and governance advisory for institutions, investors and programme sponsors navigating complex agricultural markets.",
+  },
+  {
+    icon: "bi-search",
+    title: "Research, Technical & Data Services",
+    services: [
+      "Research Skills",
+      "Technical Support",
+      "Data Reporting",
+    ],
+    description:
+      "Field research, market diagnostics, evidence synthesis and structured reporting that convert fragmented agricultural data into defensible decisions.",
+  },
+  {
+    icon: "bi-mortarboard",
+    title: "Delivery, Training & Communication",
+    services: [
+      "Project Management",
+      "Program Management",
+      "Training",
+      "Content Strategy",
+    ],
+    description:
+      "End-to-end project and programme delivery, executive capacity-building, and communications that transfer technical knowledge to institutions and market actors.",
+  },
+];
+
+const ENGAGEMENT_MODES = [
+  "Technical Advisory",
+  "Strategic Planning",
+  "Project Leadership",
+  "Programme Management",
+  "Research & Analysis",
+  "Training & Capacity Building",
+];
+
 const ENGAGEMENT_FORMATS = [
   {
     icon: "bi-compass",
@@ -44,7 +90,7 @@ export function ExpertisePage() {
     <>
       <SeoHead
         title="Areas of Expertise"
-        description="Core agribusiness, market systems (M4P), agricultural investment, post-harvest logistics, data infrastructure, PPP, and sustainable agricultural transformation expertise of Richard Ogundele."
+        description="Technical advisory and professional services for agribusiness investment, market systems development, agricultural data and programme management — eight service areas across Nigeria and Africa."
         path="/expertise"
       />
 
@@ -57,21 +103,77 @@ export function ExpertisePage() {
             <span aria-current="page">Areas of Expertise</span>
           </nav>
           <span className="editorial-eyebrow editorial-eyebrow-light">
-            Practice Domains &amp; Advisory Capabilities
+            Executive Advisory &amp; Professional Services
           </span>
           <h1 className="mb-3" style={{ maxWidth: "820px" }}>
-            Multidisciplinary Expertise Across Agricultural Value Chains &amp;
-            Market Systems
+            Technical Advisory for Agribusiness Investment, Market Systems &amp;
+            Agricultural Development
           </h1>
           <p
             className="mb-0"
             style={{ maxWidth: "710px", fontSize: "1.06rem" }}
           >
-            Eight interconnected domains forged over 25 years of direct
-            operational delivery across Nigerian and African food systems,
-            international development programmes, and commercial agribusiness
-            investment.
+            Richard Ogundele is an agribusiness, market systems and project
+            management development specialist providing technical advisory
+            services for agribusiness investments — with Nigeria as the primary
+            market and Africa as the broader focus. Eight interconnected service
+            areas, forged over 25 years of operational delivery across Nigerian
+            and African food systems and international development programmes.
           </p>
+        </div>
+      </section>
+
+      {/* Professional Services Overview */}
+      <section className="section-pad-sm section-surface">
+        <div className="container">
+          <Reveal>
+            <div className="mb-4" style={{ maxWidth: "740px" }}>
+              <span className="editorial-eyebrow">Professional Services</span>
+              <h2 className="h3 mb-2">
+                Advisory, Research &amp; Delivery Services
+              </h2>
+              <p className="mb-0">
+                Beyond technical specialisation, Richard provides structured
+                professional services to institutions, investors and programme
+                sponsors — organised across three practice groups.
+              </p>
+            </div>
+          </Reveal>
+
+          <div className="row g-4">
+            {SERVICES_OVERVIEW.map((group, idx) => (
+              <div key={group.title} className="col-md-4">
+                <Reveal delay={(idx % 3) * 0.08} className="h-100">
+                  <div className="editorial-card h-100">
+                    <span className="icon-frame mb-3" aria-hidden="true">
+                      <i className={`bi ${group.icon}`} />
+                    </span>
+                    <h3 className="h5 mb-2">{group.title}</h3>
+                    <p className="small mb-3">{group.description}</p>
+                    <ul className="list-unstyled mb-0 d-flex flex-column gap-1">
+                      {group.services.map((service) => (
+                        <li
+                          key={service}
+                          className="d-flex align-items-start gap-2"
+                          style={{ fontSize: "0.85rem" }}
+                        >
+                          <i
+                            className="bi bi-check2 mt-1"
+                            style={{
+                              color: "var(--color-emerald-accessible)",
+                              flexShrink: 0,
+                            }}
+                            aria-hidden="true"
+                          />
+                          <span>{service}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </Reveal>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -99,9 +201,23 @@ export function ExpertisePage() {
         </div>
       </section>
 
-      {/* Detailed 8 Domains Showcase */}
+      {/* Detailed 8 Service Areas Showcase */}
       <section className="section-pad">
         <div className="container">
+          <Reveal>
+            <div className="mb-5" style={{ maxWidth: "740px" }}>
+              <span className="editorial-eyebrow">Service Areas</span>
+              <h2 className="mb-2">
+                Eight Advisory Service Areas &amp; Technical Foundation
+              </h2>
+              <p className="mb-0">
+                Each service area sets out what the engagement involves, the
+                challenges it addresses, Richard's applied experience, and the
+                stakeholders it serves.
+              </p>
+            </div>
+          </Reveal>
+
           <div className="d-flex flex-column gap-4">
             {EXPERTISE_DOMAINS.map((domain, idx) => (
               <Reveal key={domain.id} delay={0.04}>
@@ -119,18 +235,36 @@ export function ExpertisePage() {
                         </span>
                         <div>
                           <span className="editorial-index d-block">
-                            DOMAIN {domain.index}
+                            SERVICE AREA {domain.index}
                           </span>
                           <span
                             className="small"
                             style={{ color: "var(--ink-muted)" }}
                           >
-                            Core Advisory Pillar
+                            Advisory Service Area
                           </span>
                         </div>
                       </div>
                       <h2 className="h3 mb-3">{domain.title}</h2>
-                      <p className="mb-0">{domain.summary}</p>
+                      <p className="mb-3">{domain.summary}</p>
+                      <div className="d-flex flex-column gap-2 small">
+                        <div>
+                          <strong style={{ color: "var(--color-forest)" }}>
+                            Challenges addressed:{" "}
+                          </strong>
+                          <span style={{ color: "var(--ink-primary)" }}>
+                            {domain.challenges}
+                          </span>
+                        </div>
+                        <div>
+                          <strong style={{ color: "var(--color-forest)" }}>
+                            Who it serves:{" "}
+                          </strong>
+                          <span style={{ color: "var(--ink-primary)" }}>
+                            {domain.stakeholders}
+                          </span>
+                        </div>
+                      </div>
                     </div>
 
                     {/* Right Column: Core Capabilities + Applied Evidence */}
@@ -151,6 +285,13 @@ export function ExpertisePage() {
                         >
                           Key Technical &amp; Advisory Capabilities
                         </h3>
+                        <p
+                          className="small mb-3"
+                          style={{ color: "var(--ink-muted)" }}
+                        >
+                          What the service involves — drawn from capabilities
+                          demonstrated in live engagements.
+                        </p>
                         <ul className="list-unstyled mb-0 d-flex flex-column gap-2">
                           {domain.capabilities.map((cap) => (
                             <li
@@ -215,7 +356,7 @@ export function ExpertisePage() {
       <section className="section-pad section-surface border-top">
         <div className="container">
           <Reveal>
-            <div className="mb-5" style={{ maxWidth: "740px" }}>
+            <div className="mb-4" style={{ maxWidth: "740px" }}>
               <span className="editorial-eyebrow">Engagement Formats</span>
               <h2 className="mb-2">
                 How Institutions &amp; Investors Collaborate
@@ -225,6 +366,26 @@ export function ExpertisePage() {
                 direction formats tailored to institutional mandates across
                 Nigeria and West Africa.
               </p>
+            </div>
+          </Reveal>
+
+          <Reveal delay={0.05}>
+            <div className="d-flex flex-wrap align-items-center gap-2 mb-5">
+              <span
+                className="small fw-semibold text-uppercase me-2"
+                style={{ color: "var(--ink-muted)", letterSpacing: "0.08em" }}
+              >
+                Ways to engage:
+              </span>
+              {ENGAGEMENT_MODES.map((mode) => (
+                <span
+                  key={mode}
+                  className="filter-pill"
+                  style={{ fontSize: "0.8rem", padding: "0.35rem 0.85rem" }}
+                >
+                  {mode}
+                </span>
+              ))}
             </div>
           </Reveal>
 
@@ -256,9 +417,9 @@ export function ExpertisePage() {
       </section>
 
       <ExecutiveCtaBand
-        eyebrow="Advisory & Consulting"
-        heading="Discuss a Specific Value Chain, Policy or Investment Mandate"
-        description="Reach out to explore technical advisory, value chain diagnostics, agricultural data governance, or institutional partnership opportunities."
+        eyebrow="Professional Enquiry"
+        heading="Commission Technical Advisory, Research or Programme Leadership"
+        description="Send a professional enquiry outlining your mandate — agribusiness investment advisory, market research, strategic planning, project or programme management, or training — and Richard will respond with a scoped proposal."
       />
     </>
   );
