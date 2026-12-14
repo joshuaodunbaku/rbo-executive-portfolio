@@ -324,6 +324,26 @@ export function PublicationsPage() {
         </div>
       </section>
 
+      <section className="section-pad-sm section-surface border-top">
+        <div className="container">
+          <Reveal>
+            <div className="d-flex flex-wrap align-items-center justify-content-between gap-3">
+              <p className="mb-0 small" style={{ color: "var(--ink-muted)" }}>
+                See the visual evidence behind these publications in the
+                project photo archive.
+              </p>
+              <Link
+                to="/gallery?section=publications"
+                className="btn-executive btn-executive-outline"
+              >
+                <i className="bi bi-images" aria-hidden="true" />
+                <span>Open Publications Gallery</span>
+              </Link>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       <ExecutiveCtaBand
         eyebrow="Research & Policy Briefings"
         heading="Commission Sector Diagnostics or Institutional Research Collaborations"

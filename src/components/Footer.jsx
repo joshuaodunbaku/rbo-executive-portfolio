@@ -125,6 +125,11 @@ export function Footer() {
                   Media &amp; Recognition
                 </Link>
               </li>
+              <li>
+                <Link to="/gallery" className={styles.footerLink}>
+                  Visual Gallery
+                </Link>
+              </li>
             </ul>
           </div>
 

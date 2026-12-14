@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 
 import styles from "./LightboxGallery.module.css";
@@ -120,6 +121,50 @@ export function LightboxModal({ images, activeIndex, onClose, onSelectIndex }) {
             </span>
             <h3 className={styles.captionTitle}>{currentImage.title}</h3>
             <p className={styles.captionText}>{currentImage.caption}</p>
+
+            {(currentImage.sourceUrl ||
+              currentImage.relatedProject ||
+              currentImage.relatedMedia) && (
+              <div
+                className="d-flex flex-wrap align-items-center gap-3 mt-2"
+                style={{ fontSize: "0.82rem" }}
+              >
+                {currentImage.sourceUrl && (
+                  <a
+                    href={currentImage.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="fw-semibold"
+                    style={{ color: "var(--color-emerald)" }}
+                  >
+                    <i className="bi bi-box-arrow-up-right me-1" aria-hidden="true" />
+                    {currentImage.mediaType === "video"
+                      ? "Watch original video"
+                      : "View original source"}
+                  </a>
+                )}
+                {currentImage.relatedProject && (
+                  <Link
+                    to={`/leadership-projects#${currentImage.relatedProject}`}
+                    className="fw-semibold"
+                    style={{ color: "var(--color-emerald)" }}
+                  >
+                    <i className="bi bi-journal-text me-1" aria-hidden="true" />
+                    Related project
+                  </Link>
+                )}
+                {currentImage.relatedMedia && (
+                  <Link
+                    to="/media-recognition"
+                    className="fw-semibold"
+                    style={{ color: "var(--color-emerald)" }}
+                  >
+                    <i className="bi bi-broadcast me-1" aria-hidden="true" />
+                    Media appearance
+                  </Link>
+                )}
+              </div>
+            )}
 
             {images.length > 1 && (
               <div

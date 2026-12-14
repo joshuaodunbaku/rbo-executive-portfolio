@@ -1191,6 +1191,10 @@ export const LIGHTBOX_GALLERY = [
       "Cross-sector leadership convening government policymakers, academia, development agencies, and investors around collaborative agricultural intelligence infrastructure.",
     tags: ["forum", "data", "leadership", "institutional"],
     date: "2026",
+    location: "Lagos, Nigeria",
+    section: "forums",
+    sourceUrl:
+      "https://www.lbs.edu.ng/building-agricultural-intelligence-for-better-investment-and-food-systems-outcomes/",
     relatedProject: "proj-nadih",
   },
   {
@@ -1203,6 +1207,8 @@ export const LIGHTBOX_GALLERY = [
       "Introducing vented Returnable Plastic Crates and Good Handling Practices (GHP) to eliminate severe transit damage and connect Nigerian traders to formal retail off-takers.",
     tags: ["project", "post-harvest", "logistics", "tomato"],
     date: "2016",
+    location: "Lagos & Northern Production Corridors, Nigeria",
+    section: "projects",
     relatedProject: "proj-tomato-ghp",
   },
   {
@@ -1215,7 +1221,9 @@ export const LIGHTBOX_GALLERY = [
       "Protected greenhouse cultivation systems advancing year-round horticultural productivity, precision irrigation, and resilient urban-rural food supply chains.",
     tags: ["project", "horticulture", "greenhouse", "cea"],
     date: "2022",
-    relatedProject: "proj-greenport",
+    location: "Nigeria",
+    section: "projects",
+    relatedProject: "proj-greenport-cea",
   },
   {
     id: "gal-rice-belt",
@@ -1227,6 +1235,8 @@ export const LIGHTBOX_GALLERY = [
       "Mapping production corridors across 18 major rice-producing states to align smallholder aggregation, modular milling, and investment planning.",
     tags: ["project", "rice", "value-chain", "mapping"],
     date: "2017",
+    location: "18 Major Rice-Producing States, Nigeria",
+    section: "projects",
     relatedProject: "proj-rice-mapping",
   },
   {
@@ -1239,6 +1249,8 @@ export const LIGHTBOX_GALLERY = [
       "Structured farmer training and livelihood diagnostics reaching thousands of smallholder poultry and crop producers across Edo State and rural Nigeria.",
     tags: ["project", "smallholder", "training", "capacity-building"],
     date: "2024",
+    location: "Edo State, Nigeria",
+    section: "projects",
     relatedProject: "proj-edo-poultry",
   },
   {
@@ -1251,6 +1263,8 @@ export const LIGHTBOX_GALLERY = [
       "Translating granular geospatial cluster data and field diagnostics into actionable policy briefs and bankable agribusiness investment frameworks.",
     tags: ["research", "data", "policy", "advisory"],
     date: "2017",
+    location: "Nigeria",
+    section: "publications",
     relatedProject: "proj-rice-mapping",
   },
   {
@@ -1263,6 +1277,8 @@ export const LIGHTBOX_GALLERY = [
       "Contributing evidence-based sector perspectives on CNBC Africa covering grain markets, climate resilience, trade policy, and agricultural self-sufficiency.",
     tags: ["media", "broadcast", "cnbc", "speaking"],
     date: "2023",
+    location: "Lagos / Johannesburg Broadcast",
+    section: "media",
     relatedMedia: "media-cnbc-2023",
   },
   {
@@ -1275,6 +1291,20 @@ export const LIGHTBOX_GALLERY = [
       "Over 25 years of executive leadership advancing agricultural value chains, market systems development, and public-private partnerships across Nigeria and Africa.",
     tags: ["portrait", "executive", "profile"],
     date: "2024",
+    section: "awards",
+  },
+  {
+    id: "gal-jmsf",
+    src: "/images/jmsf-appointment.jpg",
+    alt: "JMSF Agribusiness Nigeria Limited executive appointment",
+    title: "JMSF Agribusiness Nigeria Limited",
+    category: "Founder & CEO · Private Advisory Practice",
+    caption:
+      "Founder-led agribusiness advisory and private-sector development practice delivering value chain diagnostics, market systems design and smallholder capacity programmes for multilateral, bilateral and corporate partners.",
+    tags: ["institutional", "jmsf", "advisory", "agribusiness"],
+    date: "2018",
+    location: "Abuja, Nigeria",
+    section: "institutional",
   },
 ];
 

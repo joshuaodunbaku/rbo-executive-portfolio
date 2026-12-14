@@ -1,10 +1,11 @@
 import { useState, useMemo } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { SeoHead } from "../components/SeoHead";
 import { Reveal } from "../components/Reveal";
 import { ExecutiveCtaBand } from "../components/ExecutiveCtaBand";
 import { LightboxModal } from "../components/LightboxGallery";
 import {
+  FLAGSHIP_PROJECTS,
   LIGHTBOX_GALLERY,
   PROJECT_GALLERY,
   MEDIA_GALLERY,
@@ -12,13 +13,14 @@ import {
   CERTIFICATES_GALLERY,
 } from "../data/executiveData";
 
-const GALLERY_CATEGORIES = [
+const GALLERY_SECTIONS = [
   { id: "all", label: "All Images" },
-  { id: "main", label: "Main Gallery" },
-  { id: "projects", label: "Projects" },
-  { id: "media", label: "Media & Speaking" },
-  { id: "awards", label: "Awards" },
-  { id: "certificates", label: "Certificates" },
+  { id: "projects", label: "Projects & Field Activities" },
+  { id: "forums", label: "Forums & Speaking" },
+  { id: "institutional", label: "Institutional Engagements" },
+  { id: "media", label: "Media & Broadcast" },
+  { id: "awards", label: "Awards & Milestones" },
+  { id: "publications", label: "Publications" },
 ];
 
 /**
@@ -27,34 +29,35 @@ const GALLERY_CATEGORIES = [
  * filtering, search, and lightbox functionality.
  */
 export function GalleryPage() {
-  const [selectedCategory, setSelectedCategory] = useState("all");
+  const [searchParams] = useSearchParams();
+  const [selectedCategory, setSelectedCategory] = useState(
+    searchParams.get("section") || "all",
+  );
   const [searchQuery, setSearchQuery] = useState("");
   const [lightboxIndex, setLightboxIndex] = useState(null);
+  const projectFilter = searchParams.get("project");
+  const filteredProject = projectFilter
+    ? FLAGSHIP_PROJECTS.find((p) => p.id === projectFilter)
+    : null;
 
   // Combine all gallery collections
   const allImages = useMemo(() => {
-    const collections = {
-      main: LIGHTBOX_GALLERY,
-      projects: PROJECT_GALLERY,
-      media: MEDIA_GALLERY,
-      awards: AWARDS_GALLERY,
-      certificates: CERTIFICATES_GALLERY,
-    };
+    let combined = [
+      ...LIGHTBOX_GALLERY.map((img) => ({ ...img, collection: "main" })),
+      ...PROJECT_GALLERY.map((img) => ({ ...img, collection: "projects" })),
+      ...MEDIA_GALLERY.map((img) => ({ ...img, collection: "media" })),
+      ...AWARDS_GALLERY.map((img) => ({ ...img, collection: "awards" })),
+      ...CERTIFICATES_GALLERY.map((img) => ({ ...img, collection: "certificates" })),
+    ];
 
-    let combined = [];
-    if (selectedCategory === "all") {
-      combined = [
-        ...LIGHTBOX_GALLERY.map((img) => ({ ...img, collection: "main" })),
-        ...PROJECT_GALLERY.map((img) => ({ ...img, collection: "projects" })),
-        ...MEDIA_GALLERY.map((img) => ({ ...img, collection: "media" })),
-        ...AWARDS_GALLERY.map((img) => ({ ...img, collection: "awards" })),
-        ...CERTIFICATES_GALLERY.map((img) => ({ ...img, collection: "certificates" })),
-      ];
-    } else {
-      combined = collections[selectedCategory]?.map((img) => ({
-        ...img,
-        collection: selectedCategory,
-      })) || [];
+    // Section filter (spec-aligned categories)
+    if (selectedCategory !== "all") {
+      combined = combined.filter((img) => img.section === selectedCategory);
+    }
+
+    // Deep-link filter: /gallery?project=<id> shows only that project's images
+    if (projectFilter) {
+      combined = combined.filter((img) => img.relatedProject === projectFilter);
     }
 
     // Filter by search query
@@ -75,7 +78,7 @@ export function GalleryPage() {
       const dateB = parseInt(b.date) || 0;
       return dateB - dateA;
     });
-  }, [selectedCategory, searchQuery]);
+  }, [selectedCategory, searchQuery, projectFilter]);
 
   const openLightbox = (index) => {
     setLightboxIndex(index);
@@ -114,7 +117,7 @@ export function GalleryPage() {
             <div className="col-lg-8">
               <Reveal>
                 <div className="d-flex flex-wrap gap-2">
-                  {GALLERY_CATEGORIES.map((cat) => (
+                  {GALLERY_SECTIONS.map((cat) => (
                     <button
                       key={cat.id}
                       type="button"
@@ -151,6 +154,29 @@ export function GalleryPage() {
       {/* Gallery Grid */}
       <section className="section-pad">
         <div className="container">
+          {filteredProject && (
+            <Reveal>
+              <div
+                className="editorial-card-static px-4 py-3 mb-4 d-flex flex-wrap align-items-center justify-content-between gap-2"
+                style={{ borderLeft: "4px solid var(--color-emerald)" }}
+              >
+                <div>
+                  <span className="small fw-semibold text-uppercase" style={{ color: "var(--color-emerald-accessible)", letterSpacing: "0.08em" }}>
+                    Project Photo Archive
+                  </span>
+                  <p className="mb-0 fw-semibold">{filteredProject.title}</p>
+                </div>
+                <Link
+                  to="/gallery"
+                  className="small fw-semibold"
+                  style={{ color: "var(--color-emerald-accessible)" }}
+                >
+                  <i className="bi bi-x-circle me-1" aria-hidden="true" />
+                  Show all images
+                </Link>
+              </div>
+            </Reveal>
+          )}
           {allImages.length > 0 ? (
             <div className="row g-4">
               {allImages.map((image, idx) => (
@@ -192,12 +218,46 @@ export function GalleryPage() {
                           {image.category}
                         </span>
                         <h3 className="h6 mb-2">{image.title}</h3>
-                        {image.date && (
-                          <span className="small text-muted">
-                            {image.date}
-                          </span>
+                        <div className="d-flex flex-wrap align-items-center gap-x-3 gap-y-1 mb-2">
+                          {image.date && (
+                            <span className="small text-muted">
+                              <i className="bi bi-calendar3 me-1" aria-hidden="true" />
+                              {image.date}
+                            </span>
+                          )}
+                          {image.location && (
+                            <span className="small text-muted">
+                              <i className="bi bi-geo-alt me-1" aria-hidden="true" />
+                              {image.location}
+                            </span>
+                          )}
+                          {image.mediaType === "video" && (
+                            <span
+                              className="badge"
+                              style={{
+                                backgroundColor: "var(--color-emerald)",
+                                fontSize: "0.68rem",
+                              }}
+                            >
+                              <i className="bi bi-play-circle me-1" aria-hidden="true" />
+                              Video
+                            </span>
+                          )}
+                        </div>
+                        {image.caption && (
+                          <p
+                            className="small mb-2"
+                            style={{
+                              color: "var(--ink-muted)",
+                              fontSize: "0.82rem",
+                              lineHeight: 1.45,
+                            }}
+                          >
+                            {image.caption}
+                          </p>
                         )}
-                        {image.relatedProject && (
+                        <div className="d-flex flex-wrap align-items-center gap-3">
+                          {image.relatedProject && (
                           <div className="mt-2">
                             <Link
                               to={`/leadership-projects#${image.relatedProject}`}
@@ -210,17 +270,32 @@ export function GalleryPage() {
                           </div>
                         )}
                         {image.relatedMedia && (
-                          <div className="mt-2">
-                            <Link
-                              to="/media-recognition"
-                              className="small fw-semibold"
-                              style={{ color: "var(--color-emerald-accessible)" }}
-                            >
-                              <span>View Media Appearance</span>
-                              <i className="bi bi-arrow-right ms-1 small" aria-hidden="true" />
-                            </Link>
-                          </div>
+                          <Link
+                            to="/media-recognition"
+                            className="small fw-semibold"
+                            style={{ color: "var(--color-emerald-accessible)" }}
+                          >
+                            <span>View Media Appearance</span>
+                            <i className="bi bi-arrow-right ms-1 small" aria-hidden="true" />
+                          </Link>
                         )}
+                        {image.sourceUrl && (
+                          <a
+                            href={image.sourceUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="small fw-semibold"
+                            style={{ color: "var(--color-emerald-accessible)" }}
+                          >
+                            <span>
+                              {image.mediaType === "video"
+                                ? "Watch Video"
+                                : "Original Source"}
+                            </span>
+                            <i className="bi bi-box-arrow-up-right ms-1 small" aria-hidden="true" />
+                          </a>
+                        )}
+                        </div>
                       </div>
                     </article>
                   </Reveal>
@@ -239,7 +314,12 @@ export function GalleryPage() {
                 <p className="text-muted mb-0">
                   {searchQuery
                     ? "Try adjusting your search terms or filters."
-                    : "Images will be added to this gallery as they become available."}
+                    : selectedCategory !== "all"
+                      ? `No verified ${
+                          GALLERY_SECTIONS.find((s) => s.id === selectedCategory)
+                            ?.label.toLowerCase() ?? ""
+                        } items are published yet. Check back as the archive grows.`
+                      : "Images will be added to this gallery as they become available."}
                 </p>
               </div>
             </Reveal>

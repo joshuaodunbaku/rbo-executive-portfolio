@@ -367,6 +367,26 @@ export function MediaRecognitionPage() {
         </div>
       </section>
 
+      <section className="section-pad-sm section-surface border-top">
+        <div className="container">
+          <Reveal>
+            <div className="d-flex flex-wrap align-items-center justify-content-between gap-3">
+              <p className="mb-0 small" style={{ color: "var(--ink-muted)" }}>
+                Prefer the visual record? Browse broadcast, forum and field
+                photography in the dedicated archive.
+              </p>
+              <Link
+                to="/gallery?section=media"
+                className="btn-executive btn-executive-outline"
+              >
+                <i className="bi bi-images" aria-hidden="true" />
+                <span>Open Media Gallery</span>
+              </Link>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       <ExecutiveCtaBand
         eyebrow="Speaking & Press Desk"
         heading="Invite Richard Ogundele for Keynote Addresses, Panels or Broadcast Analysis"
