@@ -116,6 +116,9 @@ export function MediaRecognitionPage() {
       ? MEDIA_APPEARANCES
       : MEDIA_APPEARANCES.filter((m) => m.type === selectedType);
 
+  const featuredMedia = MEDIA_APPEARANCES.filter((m) => m.featured);
+  const [primaryMedia, embedMedia, ...supportingMedia] = featuredMedia;
+
   const openGalleryBySrc = (src) => {
     const idx = LIGHTBOX_GALLERY.findIndex((g) => g.src === src);
     setLightboxIndex(idx >= 0 ? idx : 0);
@@ -154,6 +157,215 @@ export function MediaRecognitionPage() {
           </p>
         </div>
       </section>
+
+      {/* Featured Media & Recognition */}
+      {featuredMedia.length > 0 && (
+        <section className="section-pad section-surface border-bottom">
+          <div className="container">
+            <Reveal>
+              <div className="mb-5" style={{ maxWidth: "720px" }}>
+                <span className="editorial-eyebrow">
+                  Featured Media &amp; Recognition
+                </span>
+                <h2 className="mb-2">Selected Evidence</h2>
+                <p className="mb-0">
+                  The strongest verified broadcasts, press coverage and
+                  recognitions from Richard Ogundele's public record.
+                </p>
+              </div>
+            </Reveal>
+
+            <div className="row g-4">
+              {/* Primary feature */}
+              {primaryMedia && (
+                <div className="col-lg-7">
+                  <Reveal className="h-100">
+                    <article className="editorial-card d-flex flex-column p-0 overflow-hidden h-100">
+                      {primaryMedia.thumbnail && (
+                        <a
+                          href={primaryMedia.externalUrl || "#"}
+                          target={
+                            primaryMedia.externalUrl ? "_blank" : undefined
+                          }
+                          rel={
+                            primaryMedia.externalUrl
+                              ? "noopener noreferrer"
+                              : undefined
+                          }
+                          className="media-frame media-frame-interactive"
+                          style={{ aspectRatio: "16 / 9", borderRadius: 0 }}
+                          aria-label={`Open original source for ${primaryMedia.title}`}
+                        >
+                          <img
+                            src={primaryMedia.thumbnail}
+                            alt={primaryMedia.thumbnailAlt}
+                          />
+                          <span
+                            className="media-zoom-hint"
+                            aria-hidden="true"
+                          >
+                            <i className="bi bi-box-arrow-up-right" />
+                          </span>
+                        </a>
+                      )}
+                      <div className="p-4 d-flex flex-column flex-grow-1">
+                        <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                          <span className="editorial-badge">
+                            <i
+                              className="bi bi-star-fill"
+                              aria-hidden="true"
+                            />
+                            {primaryMedia.type}
+                          </span>
+                          <span
+                            className="small fw-semibold"
+                            style={{ color: "var(--ink-muted)" }}
+                          >
+                            {primaryMedia.date}
+                          </span>
+                        </div>
+                        <div className="d-flex align-items-center gap-3 mb-3">
+                          {primaryMedia.outletLogo && (
+                            <span
+                              className="d-inline-flex align-items-center justify-content-center px-2 py-1 rounded"
+                              style={{
+                                background: "#fff",
+                                border:
+                                  "1px solid var(--border-subtle, #e5e0d8)",
+                                minHeight: "44px",
+                              }}
+                            >
+                              <img
+                                src={primaryMedia.outletLogo}
+                                alt={`${primaryMedia.outlet} logo`}
+                                style={{
+                                  maxHeight: "30px",
+                                  maxWidth: "130px",
+                                  objectFit: "contain",
+                                  filter: primaryMedia.logoInvert
+                                    ? "invert(1)"
+                                    : "none",
+                                }}
+                              />
+                            </span>
+                          )}
+                          <p
+                            className="small fw-semibold text-uppercase mb-0"
+                            style={{
+                              color: "var(--color-emerald-accessible)",
+                              letterSpacing: "0.08em",
+                            }}
+                          >
+                            {primaryMedia.outlet}
+                          </p>
+                        </div>
+                        <h3 className="h3 mb-3">{primaryMedia.title}</h3>
+                        <p className="mb-4">{primaryMedia.summary}</p>
+                        <div className="mt-auto">
+                          <a
+                            href={primaryMedia.externalUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn-executive btn-executive-primary"
+                          >
+                            <span>
+                              {primaryMedia.type === "Media Feature"
+                                ? "Read Original Article"
+                                : "View Original Broadcast"}
+                            </span>
+                            <i
+                              className="bi bi-box-arrow-up-right"
+                              aria-hidden="true"
+                            />
+                          </a>
+                        </div>
+                      </div>
+                    </article>
+                  </Reveal>
+                </div>
+              )}
+
+              {/* Playable embed + supporting features */}
+              <div className="col-lg-5 d-flex flex-column gap-4">
+                {embedMedia && (
+                  <Reveal>
+                    <article className="editorial-card p-0 overflow-hidden">
+                      <VideoFacade
+                        embedUrl={embedMedia.embedUrl}
+                        thumbnail={embedMedia.thumbnail}
+                        thumbnailAlt={embedMedia.thumbnailAlt}
+                        title={embedMedia.title}
+                      />
+                      <div className="p-3">
+                        <span className="small fw-semibold text-uppercase" style={{ color: "var(--color-emerald-accessible)", letterSpacing: "0.08em" }}>
+                          {embedMedia.outlet} · {embedMedia.date}
+                        </span>
+                        <h3 className="h5 mb-1 mt-1">{embedMedia.title}</h3>
+                        <a
+                          href={embedMedia.externalUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="small fw-semibold"
+                          style={{ color: "var(--color-emerald-accessible)" }}
+                        >
+                          Watch on YouTube
+                          <i className="bi bi-box-arrow-up-right ms-1" aria-hidden="true" />
+                        </a>
+                      </div>
+                    </article>
+                  </Reveal>
+                )}
+                {supportingMedia.map((item) => (
+                  <Reveal key={item.id} delay={0.05}>
+                    <a
+                      href={item.externalUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="editorial-card-static d-flex align-items-center gap-3 p-3 text-decoration-none"
+                    >
+                      {item.thumbnail && (
+                        <img
+                          src={item.thumbnail}
+                          alt={item.thumbnailAlt || item.title}
+                          style={{
+                            width: "96px",
+                            height: "64px",
+                            objectFit: "cover",
+                            borderRadius: "4px",
+                            flexShrink: 0,
+                          }}
+                        />
+                      )}
+                      <span className="flex-grow-1">
+                        <span
+                          className="d-block small fw-semibold text-uppercase"
+                          style={{
+                            color: "var(--color-emerald-accessible)",
+                            letterSpacing: "0.06em",
+                          }}
+                        >
+                          {item.outlet} · {item.date}
+                        </span>
+                        <span
+                          className="d-block fw-semibold"
+                          style={{ color: "var(--ink)" }}
+                        >
+                          {item.title}
+                        </span>
+                      </span>
+                      <i
+                        className="bi bi-box-arrow-up-right"
+                        style={{ color: "var(--ink-muted)" }}
+                        aria-hidden="true"
+                      />
+                    </a>
+                  </Reveal>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Verified Honours & Industry Distinctions */}
       <section className="section-pad section-surface border-bottom">

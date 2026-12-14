@@ -1121,6 +1121,7 @@ export const HONOURS_AWARDS = [
 export const MEDIA_APPEARANCES = [
   {
     id: "media-cnbc-2025",
+    featured: true,
     title:
       "Flooding, Higher Input Costs & Insecurity Drive Paddy Production Decline",
     outlet: "CNBC Africa",
@@ -1438,6 +1439,7 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-tomato-rpc",
+    featured: true,
     src: "/images/project-tomato-crates.jpg",
     alt: "Fresh Nigerian tomatoes sorted in clean vented green Returnable Plastic Crates",
     title: "Returnable Plastic Crates (RPC) Post-Harvest Reform",
@@ -1453,6 +1455,7 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-greenport",
+    featured: true,
     src: "/images/hero-greenport-cea.jpg",
     alt: "Modern Controlled Environment Agriculture greenhouse growing tomatoes and peppers",
     title: "Controlled Environment Agriculture & Horticulture",
@@ -1541,6 +1544,7 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-jmsf",
+    featured: true,
     src: "/images/jmsf-appointment.jpg",
     alt: "JMSF Agribusiness Nigeria Limited executive appointment",
     title: "JMSF Agribusiness Nigeria Limited",
@@ -1731,6 +1735,7 @@ export const LIGHTBOX_GALLERY = [
   },
   {
     id: "gal-lib-greenport-event-17",
+    featured: true,
     src: "/images/library/Greenport_Nigeria_Project_Official_Group_Event.jpg",
     alt: "Group photograph at an outdoor event before a Greenport Nigeria backdrop",
     title: "Greenport Nigeria Project Event",

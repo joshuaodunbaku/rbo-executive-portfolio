@@ -44,6 +44,14 @@ export function GalleryPage() {
     ? FLAGSHIP_PROJECTS.find((p) => p.id === projectFilter)
     : null;
 
+  const featuredImages = LIGHTBOX_GALLERY.filter((img) => img.featured);
+  const [leadImage, secondImage, ...restFeatured] = featuredImages;
+
+  const openFeaturedLightbox = (image) => {
+    const idx = allImages.findIndex((img) => img.id === image.id);
+    openLightbox(idx >= 0 ? idx : 0);
+  };
+
   // Combine all gallery collections
   const allImages = useMemo(() => {
     let combined = [
@@ -113,6 +121,133 @@ export function GalleryPage() {
           </p>
         </div>
       </section>
+
+      {/* Selected Visual Evidence */}
+      {featuredImages.length > 0 && (
+        <section className="section-pad section-surface border-bottom">
+          <div className="container">
+            <Reveal>
+              <div className="mb-5" style={{ maxWidth: "720px" }}>
+                <span className="editorial-eyebrow">
+                  Selected Visual Evidence
+                </span>
+                <h2 className="mb-2">Executive Leadership in Practice</h2>
+                <p className="mb-0">
+                  A curated selection of the strongest verified imagery from
+                  flagship programmes, institutional forums and field
+                  engagements.
+                </p>
+              </div>
+            </Reveal>
+
+            <div className="row g-4">
+              {leadImage && (
+                <div className="col-lg-7">
+                  <Reveal className="h-100">
+                    <button
+                      type="button"
+                      className="editorial-card overflow-hidden w-100 text-start border-0 p-0"
+                      onClick={() => openFeaturedLightbox(leadImage)}
+                      aria-label={`View ${leadImage.title} in lightbox`}
+                    >
+                      <div
+                        className="position-relative"
+                        style={{ aspectRatio: "16 / 10" }}
+                      >
+                        <img
+                          src={leadImage.src}
+                          alt={leadImage.alt}
+                          className="w-100 h-100 object-fit-cover"
+                        />
+                        <span
+                          className="badge bg-dark bg-opacity-75 text-white position-absolute top-0 end-0 m-2"
+                          style={{ fontSize: "0.7rem" }}
+                        >
+                          <i className="bi bi-arrows-fullscreen me-1" aria-hidden="true" />
+                          Expand
+                        </span>
+                      </div>
+                      <div className="p-4">
+                        <span className="small fw-semibold text-uppercase" style={{ color: "var(--color-emerald-accessible)", letterSpacing: "0.08em" }}>
+                          {leadImage.category}
+                        </span>
+                        <h3 className="h4 mb-2 mt-1">{leadImage.title}</h3>
+                        <p className="mb-0 small" style={{ color: "var(--ink-muted)" }}>
+                          {leadImage.caption}
+                        </p>
+                      </div>
+                    </button>
+                  </Reveal>
+                </div>
+              )}
+              {secondImage && (
+                <div className="col-lg-5">
+                  <Reveal delay={0.08} className="h-100">
+                    <button
+                      type="button"
+                      className="editorial-card overflow-hidden w-100 text-start border-0 p-0 h-100"
+                      onClick={() => openFeaturedLightbox(secondImage)}
+                      aria-label={`View ${secondImage.title} in lightbox`}
+                    >
+                      <div
+                        className="position-relative"
+                        style={{ aspectRatio: "16 / 9" }}
+                      >
+                        <img
+                          src={secondImage.src}
+                          alt={secondImage.alt}
+                          className="w-100 h-100 object-fit-cover"
+                        />
+                      </div>
+                      <div className="p-3">
+                        <span className="small fw-semibold text-uppercase" style={{ color: "var(--color-emerald-accessible)", letterSpacing: "0.08em" }}>
+                          {secondImage.category}
+                        </span>
+                        <h3 className="h5 mb-1 mt-1">{secondImage.title}</h3>
+                      </div>
+                    </button>
+                  </Reveal>
+                </div>
+              )}
+            </div>
+
+            {restFeatured.length > 0 && (
+              <div className="row g-4 mt-1">
+                {restFeatured.map((image) => (
+                  <div key={image.id} className="col-sm-6 col-lg-3">
+                    <Reveal className="h-100">
+                      <button
+                        type="button"
+                        className="editorial-card overflow-hidden w-100 text-start border-0 p-0 h-100"
+                        onClick={() => openFeaturedLightbox(image)}
+                        aria-label={`View ${image.title} in lightbox`}
+                      >
+                        <div
+                          className="position-relative"
+                          style={{ aspectRatio: "4 / 3" }}
+                        >
+                          <img
+                            src={image.src}
+                            alt={image.alt}
+                            className="w-100 h-100 object-fit-cover"
+                            loading="lazy"
+                          />
+                        </div>
+                        <div className="p-3">
+                          <span className="small fw-semibold text-uppercase" style={{ color: "var(--color-emerald-accessible)", letterSpacing: "0.06em" }}>
+                            {image.category}
+                          </span>
+                          <h3 className="h6 mb-0 mt-1">{image.title}</h3>
+                        </div>
+                      </button>
+                    </Reveal>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        </section>
+      )}
 
       {/* Filters & Search */}
       <section className="section-pad section-surface border-bottom">
