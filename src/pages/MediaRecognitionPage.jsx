@@ -15,7 +15,69 @@ const MEDIA_FILTERS = [
   "Broadcast Interview",
   "Institutional Forum",
   "Industry Summit",
+  "Media Feature",
+  "Video Feature",
 ];
+
+/**
+ * VideoFacade – Click-to-load YouTube embed. Shows the official video
+ * thumbnail until the visitor chooses to play, keeping the page light.
+ */
+function VideoFacade({ embedUrl, thumbnail, thumbnailAlt, title }) {
+  const [playing, setPlaying] = useState(false);
+  const videoId = embedUrl?.split("/").pop();
+
+  if (playing && videoId) {
+    return (
+      <div
+        className="media-frame"
+        style={{ aspectRatio: "16 / 9", borderRadius: 0 }}
+      >
+        <iframe
+          src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`}
+          title={title}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowFullScreen
+          loading="lazy"
+          style={{ width: "100%", height: "100%", border: 0, display: "block" }}
+        />
+      </div>
+    );
+  }
+
+  return (
+    <button
+      type="button"
+      className="media-frame media-frame-interactive w-100"
+      style={{ aspectRatio: "16 / 9", borderRadius: 0, border: 0, padding: 0 }}
+      onClick={() => setPlaying(true)}
+      aria-label={`Play video: ${title}`}
+    >
+      {thumbnail && (
+        <img src={thumbnail} alt={thumbnailAlt || title} />
+      )}
+      <span
+        className="d-inline-flex align-items-center justify-content-center rounded-circle"
+        style={{
+          position: "absolute",
+          inset: 0,
+          margin: "auto",
+          width: "64px",
+          height: "64px",
+          background: "rgba(0,0,0,0.65)",
+          color: "#fff",
+          fontSize: "1.4rem",
+        }}
+        aria-hidden="true"
+      >
+        <i className="bi bi-play-fill" />
+      </span>
+      <span className="media-zoom-hint" aria-hidden="true">
+        <i className="bi bi-play-circle" />
+      </span>
+    </button>
+  );
+}
 
 const SPEAKING_TOPICS = [
   {
@@ -263,20 +325,31 @@ export function MediaRecognitionPage() {
               <div key={item.id} className="col-lg-6">
                 <Reveal delay={(idx % 2) * 0.06} className="h-100">
                   <article className="editorial-card d-flex flex-column p-0 overflow-hidden">
-                    {item.thumbnail && (
-                      <a
-                        href={item.externalUrl || "#"}
-                        target={item.externalUrl ? "_blank" : undefined}
-                        rel={item.externalUrl ? "noopener noreferrer" : undefined}
-                        className="media-frame media-frame-interactive"
-                        style={{ aspectRatio: "16 / 9", borderRadius: 0 }}
-                        aria-label={`Open original source for ${item.title}`}
-                      >
-                        <img src={item.thumbnail} alt={item.thumbnailAlt} />
-                        <span className="media-zoom-hint" aria-hidden="true">
-                          <i className="bi bi-box-arrow-up-right" />
-                        </span>
-                      </a>
+                    {item.embedUrl ? (
+                      <VideoFacade
+                        embedUrl={item.embedUrl}
+                        thumbnail={item.thumbnail}
+                        thumbnailAlt={item.thumbnailAlt}
+                        title={item.title}
+                      />
+                    ) : (
+                      item.thumbnail && (
+                        <a
+                          href={item.externalUrl || "#"}
+                          target={item.externalUrl ? "_blank" : undefined}
+                          rel={
+                            item.externalUrl ? "noopener noreferrer" : undefined
+                          }
+                          className="media-frame media-frame-interactive"
+                          style={{ aspectRatio: "16 / 9", borderRadius: 0 }}
+                          aria-label={`Open original source for ${item.title}`}
+                        >
+                          <img src={item.thumbnail} alt={item.thumbnailAlt} />
+                          <span className="media-zoom-hint" aria-hidden="true">
+                            <i className="bi bi-box-arrow-up-right" />
+                          </span>
+                        </a>
+                      )
                     )}
                     <div className="p-4 d-flex flex-column flex-grow-1">
                       <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
@@ -287,7 +360,11 @@ export function MediaRecognitionPage() {
                                 ? "bi-broadcast"
                                 : item.type === "Institutional Forum"
                                   ? "bi-bank"
-                                  : "bi-mic"
+                                  : item.type === "Media Feature"
+                                    ? "bi-newspaper"
+                                    : item.type === "Video Feature"
+                                      ? "bi-play-btn"
+                                      : "bi-mic"
                             }`}
                             aria-hidden="true"
                           />
@@ -297,9 +374,21 @@ export function MediaRecognitionPage() {
                           className="small fw-semibold"
                           style={{ color: "var(--ink-muted)" }}
                         >
-                          {item.date}
+                          {item.date || "Date pending"}
                         </span>
                       </div>
+                      {item.verificationStatus === "needs_confirmation" && (
+                        <p
+                          className="small mb-2 fw-semibold"
+                          style={{ color: "#c0392b" }}
+                        >
+                          <i
+                            className="bi bi-hourglass-split me-1"
+                            aria-hidden="true"
+                          />
+                          NV — metadata pending verification
+                        </p>
+                      )}
 
                       <div className="d-flex align-items-center gap-3 mb-3">
                         {item.outletLogo && (
@@ -376,11 +465,15 @@ export function MediaRecognitionPage() {
                             className="btn-executive btn-executive-outline"
                           >
                             <span>
-                              {item.type === "Broadcast Interview"
-                                ? "Watch Original Broadcast"
+                              {item.type === "Media Feature" ||
+                              item.resourceType === "article"
+                                ? "Read Original Article"
                                 : item.type === "Industry Summit"
                                   ? "View Official Summit Page"
-                                  : "View Official Coverage"}
+                                  : item.type === "Broadcast Interview" ||
+                                      item.type === "Institutional Forum"
+                                    ? "View Original Broadcast"
+                                    : "Watch on YouTube"}
                             </span>
                             <i
                               className="bi bi-box-arrow-up-right"

@@ -1248,18 +1248,179 @@ export const MEDIA_APPEARANCES = [
       "Domestic rice production trajectory and regional milling capacity",
       "Role of mechanisation and modular processing units in lowering production costs",
     ],
-    externalUrl: "https://www.youtube.com/watch?v=M_gGB0DeY2g",
+    externalUrl:
+      "https://www.cnbcafrica.com/media/M_gGB0DeY2g/nigerias-journey-to-self-sufficiency-in-rice-production",
+    embedUrl: "https://www.youtube.com/embed/M_gGB0DeY2g",
+    resourceType: "video",
+    primaryPage: "media",
+    verificationStatus: "verified",
     thumbnail: "/images/media-cnbc-feb-2019.jpg",
     thumbnailAlt:
       "CNBC Africa interview on Nigeria's journey to rice self-sufficiency",
     outletLogo: "/logos/logo-cnbc.png",
     logoInvert: true,
   },
+  {
+    id: "media-cnbc-floods-2018",
+    featured: true,
+    title: "Floods Threaten Nigeria's Rice Output",
+    outlet: "CNBC Africa",
+    date: "October 2018",
+    type: "Broadcast Interview",
+    summary:
+      "Televised interview in which Richard Ogundele, then Founder & CEO of JMSF Agribusiness Nigeria, discussed flooding risks to Nigeria's rice output and the government's ambition to halt rice imports by 2020.",
+    mobileSummary:
+      "CNBC Africa interview on flooding threats to Nigeria's rice production and import policy.",
+    keyThemes: [
+      "Climate and flood risk to domestic paddy production",
+      "Import substitution policy and its market effects",
+    ],
+    externalUrl: "https://youtu.be/PEv2cwCCAKY",
+    embedUrl: "https://www.youtube.com/embed/PEv2cwCCAKY",
+    resourceType: "video",
+    primaryPage: "media",
+    verificationStatus: "verified",
+    thumbnail: "https://i.ytimg.com/vi/PEv2cwCCAKY/hqdefault.jpg",
+    thumbnailAlt: "CNBC Africa segment on floods threatening Nigeria's rice output",
+    outletLogo: "/logos/logo-cnbc.png",
+    logoInvert: true,
+  },
+  {
+    id: "media-nta-2019",
+    featured: true,
+    title:
+      "Interview Session With Agro Business Expert Mr Richard Ogundele",
+    outlet: "NTA Network",
+    date: "August 2019",
+    type: "Broadcast Interview",
+    summary:
+      "NTA Network interview with Richard Ogundele as an agribusiness expert, broadcast in the network's evening news cycle.",
+    mobileSummary:
+      "NTA Network evening news interview with agribusiness expert Richard Ogundele.",
+    keyThemes: [
+      "Agribusiness sector analysis and policy commentary",
+    ],
+    externalUrl: "https://youtu.be/iCFGhqzjKU4",
+    embedUrl: "https://www.youtube.com/embed/iCFGhqzjKU4",
+    resourceType: "video",
+    primaryPage: "media",
+    verificationStatus: "probable",
+    thumbnail: "https://i.ytimg.com/vi/iCFGhqzjKU4/hqdefault.jpg",
+    thumbnailAlt: "NTA Network interview with Richard Ogundele",
+  },
+  {
+    id: "media-gems4-retro-2018",
+    featured: true,
+    title: "GEMS4 Agribusiness — Five-Year Retrospective",
+    outlet: "Richard Ogundele (YouTube)",
+    date: "January 2018",
+    type: "Video Feature",
+    summary:
+      "Self-published video retrospective on Richard Ogundele's 5.5 years as GEMS4 Group Intervention Manager – Agribusiness, covering rice and fresh-perishable (tomato) value-chain work on supply-chain operations, produce quality, post-harvest losses and market access.",
+    mobileSummary:
+      "Richard Ogundele's own retrospective on his GEMS4 agribusiness intervention work in rice and tomato value chains.",
+    keyThemes: [
+      "GEMS4 Group Intervention Manager role in rice and tomato value chains",
+      "Post-harvest loss reduction and market access",
+    ],
+    externalUrl: "https://youtu.be/vTLJgOQx7Rs",
+    embedUrl: "https://www.youtube.com/embed/vTLJgOQx7Rs",
+    resourceType: "video",
+    primaryPage: "media",
+    verificationStatus: "verified",
+    thumbnail: "https://i.ytimg.com/vi/vTLJgOQx7Rs/hqdefault.jpg",
+    thumbnailAlt: "GEMS4 agribusiness retrospective video thumbnail",
+  },
+  {
+    id: "media-tvc-2019",
+    title: "Agriculture in Nigeria",
+    outlet: "TVC News Nigeria",
+    date: "2019",
+    type: "Broadcast Interview",
+    summary:
+      "TVC News Nigeria segment titled 'Agriculture in Nigeria'. Richard's participation and role are pending verification against the broadcast.",
+    mobileSummary:
+      "TVC News segment on Nigerian agriculture; Richard's participation pending verification.",
+    keyThemes: [],
+    externalUrl: "https://youtu.be/AZpVLyirm08",
+    embedUrl: "https://www.youtube.com/embed/AZpVLyirm08",
+    resourceType: "video",
+    primaryPage: "media",
+    verificationStatus: "needs_confirmation",
+    thumbnail: "https://i.ytimg.com/vi/AZpVLyirm08/hqdefault.jpg",
+    thumbnailAlt: "TVC News segment 'Agriculture in Nigeria'",
+  },
+  {
+    id: "media-yt-unverified",
+    title: "YouTube resource — pending verification",
+    outlet: "YouTube",
+    date: null,
+    type: "Video Feature",
+    summary:
+      "YouTube link supplied for the media archive. Title, publisher, date and Richard's involvement could not be verified programmatically and are pending confirmation.",
+    mobileSummary:
+      "YouTube resource retained pending verification of title and participation.",
+    keyThemes: [],
+    externalUrl: "https://youtu.be/02voQSafe1w",
+    resourceType: "video",
+    primaryPage: "media",
+    verificationStatus: "needs_confirmation",
+  },
+  {
+    id: "media-bea-2023",
+    featured: true,
+    title: "Africa's 30 Most Influential Executives of 2023",
+    outlet: "Business Elites Africa",
+    date: "July 2023",
+    type: "Media Feature",
+    summary:
+      "Feature recognition in Business Elites Africa magazine's 'Africa's 30 Most Influential Executives of 2023' edition, profiling Richard Ogundele's agribusiness work in Nigeria.",
+    mobileSummary:
+      "Named among Business Elites Africa's 30 Most Influential Executives of 2023.",
+    keyThemes: [
+      "Executive recognition for agribusiness leadership in Nigeria",
+    ],
+    externalUrl:
+      "https://businesselitesafrica.com/africas-30-most-influential-executives-of-2023/",
+    resourceType: "article",
+    primaryPage: "media",
+    verificationStatus: "verified",
+    thumbnail:
+      "https://businesselitesafrica.com/wp-content/uploads/2023/07/Issue-127-cover-rectangle-1024x558.jpg",
+    thumbnailAlt:
+      "Business Elites Africa Issue 127 cover — Africa's 30 Most Influential Executives of 2023",
+  },
+  {
+    id: "media-businessday-2019",
+    featured: true,
+    title:
+      "Market Access Takes Centre Stage at Agribusiness Institute's Conference",
+    outlet: "BusinessDay",
+    date: "November 2019",
+    type: "Media Feature",
+    summary:
+      "BusinessDay report on the Institute of Agribusiness Management Nigeria (IAMN) conference, in which Richard Ogundele — chairman of the local organising committee — argued for global market access for Nigerian food commodities and sustainable profitability for entrepreneurs.",
+    mobileSummary:
+      "BusinessDay coverage of the IAMN conference chaired by Richard Ogundele on market access for Nigerian agriculture.",
+    keyThemes: [
+      "IAMN conference on agricultural market access",
+      "Local organising committee leadership",
+    ],
+    externalUrl:
+      "https://businessday.ng/agriculture/article/market-access-takes-centre-stage-at-agribusiness-institutes-conference/",
+    resourceType: "article",
+    primaryPage: "media",
+    verificationStatus: "verified",
+    thumbnail: "https://cdn.businessday.ng/2019/11/IAMN-PIC.jpg",
+    thumbnailAlt:
+      "IAMN conference press briefing — Richard Ogundele with committee members",
+  },
 ];
 
 export const LIGHTBOX_GALLERY = [
   {
     id: "gal-nadih",
+    featured: true,
     src: "/images/hero-nadih-forum.jpg",
     alt: "Agribusiness Data and Investment executive dialogue at Lagos Business School",
     title: "Agricultural Data & Investment Dialogue",
@@ -1929,6 +2090,91 @@ export const LIGHTBOX_GALLERY = [
       "Framed recognition poster associated with GEMS4 branding. Award title, issuer and date require confirmation before publication.",
     tags: ["gems4", "recognition", "poster"],
     section: "awards",
+    verificationStatus: "needs_confirmation",
+  },
+  // ------------------------------------------------------------------
+  // Broadcast video appearances (thumbnails are the publishers' official
+  // video stills; playback happens on the Media & Recognition page)
+  // ------------------------------------------------------------------
+  {
+    id: "gal-vid-cnbc-floods-2018",
+    src: "https://i.ytimg.com/vi/PEv2cwCCAKY/hqdefault.jpg",
+    alt: "CNBC Africa segment on floods threatening Nigeria's rice output",
+    title: "Floods Threaten Nigeria's Rice Output",
+    category: "CNBC Africa · Broadcast Interview",
+    caption:
+      "Televised interview on flooding risks to Nigeria's rice output and import-substitution policy.",
+    tags: ["video", "broadcast", "cnbc", "rice"],
+    date: "October 2018",
+    section: "media",
+    mediaType: "video",
+    sourceUrl: "https://youtu.be/PEv2cwCCAKY",
+    relatedMedia: "media-cnbc-floods-2018",
+    verificationStatus: "verified",
+  },
+  {
+    id: "gal-vid-cnbc-selfsuff-2019",
+    featured: true,
+    src: "/images/media-cnbc-feb-2019.jpg",
+    alt: "CNBC Africa interview on Nigeria's journey to rice self-sufficiency",
+    title: "Nigeria's Journey to Self-Sufficiency in Rice Production",
+    category: "CNBC Africa · Broadcast Interview",
+    caption:
+      "Televised assessment of Nigeria's domestic rice value chain expansion and remaining bottlenecks.",
+    tags: ["video", "broadcast", "cnbc", "rice"],
+    date: "February 2019",
+    section: "media",
+    mediaType: "video",
+    sourceUrl: "https://www.cnbcafrica.com/media/M_gGB0DeY2g/nigerias-journey-to-self-sufficiency-in-rice-production",
+    relatedMedia: "media-cnbc-feb-2019",
+    verificationStatus: "verified",
+  },
+  {
+    id: "gal-vid-nta-2019",
+    src: "https://i.ytimg.com/vi/iCFGhqzjKU4/hqdefault.jpg",
+    alt: "NTA Network interview with agribusiness expert Richard Ogundele",
+    title: "NTA Network Agribusiness Interview",
+    category: "NTA Network · Broadcast Interview",
+    caption:
+      "NTA Network interview with Richard Ogundele as an agribusiness expert in the evening news cycle.",
+    tags: ["video", "broadcast", "nta", "interview"],
+    date: "August 2019",
+    section: "media",
+    mediaType: "video",
+    sourceUrl: "https://youtu.be/iCFGhqzjKU4",
+    relatedMedia: "media-nta-2019",
+    verificationStatus: "probable",
+  },
+  {
+    id: "gal-vid-gems4-retro-2018",
+    src: "https://i.ytimg.com/vi/vTLJgOQx7Rs/hqdefault.jpg",
+    alt: "GEMS4 agribusiness retrospective video thumbnail",
+    title: "GEMS4 Agribusiness Retrospective",
+    category: "Richard Ogundele · Video Feature",
+    caption:
+      "Self-published retrospective on five and a half years as GEMS4 Group Intervention Manager – Agribusiness across rice and tomato value chains.",
+    tags: ["video", "gems4", "retrospective"],
+    date: "January 2018",
+    section: "media",
+    mediaType: "video",
+    sourceUrl: "https://youtu.be/vTLJgOQx7Rs",
+    relatedMedia: "media-gems4-retro-2018",
+    verificationStatus: "verified",
+  },
+  {
+    id: "gal-vid-tvc-2019",
+    src: "https://i.ytimg.com/vi/AZpVLyirm08/hqdefault.jpg",
+    alt: "TVC News segment 'Agriculture in Nigeria'",
+    title: "Agriculture in Nigeria — TVC News",
+    category: "TVC News · Broadcast",
+    caption:
+      "TVC News Nigeria segment on Nigerian agriculture; Richard's participation is pending verification.",
+    tags: ["video", "broadcast", "tvc"],
+    date: "2019",
+    section: "media",
+    mediaType: "video",
+    sourceUrl: "https://youtu.be/AZpVLyirm08",
+    relatedMedia: "media-tvc-2019",
     verificationStatus: "needs_confirmation",
   },
 ];
