@@ -362,7 +362,7 @@ export const EDUCATION_QUALIFICATIONS = [
     location: "Abuja / Lagos, Nigeria",
     specialization: "Agribusiness Management & Executive Leadership",
     category: "Executive & International Training",
-    logo: "/images/logo-lbs.png",
+    logo: "/logos/logo-lbs.png",
     logoAlt: "Lagos Business School logo",
   },
   {
@@ -373,7 +373,7 @@ export const EDUCATION_QUALIFICATIONS = [
     location: "Port Harcourt, Rivers State, Nigeria",
     specialization: "Waste Management & Sanitary Landfill Technology",
     category: "Academic Degree",
-    logo: "/images/logo-rsu.svg",
+    logo: "/logos/logo-rsu.svg",
     logoAlt: "Rivers State University logo",
   },
   {
@@ -384,7 +384,7 @@ export const EDUCATION_QUALIFICATIONS = [
     location: "Ibadan, Oyo State, Nigeria",
     specialization: "Botany and Plant Biology",
     category: "Academic Degree",
-    logo: "/images/logo-ui.gif",
+    logo: "/logos/logo-ui.gif",
     logoAlt: "University of Ibadan logo",
   },
   {
@@ -394,7 +394,7 @@ export const EDUCATION_QUALIFICATIONS = [
     institution: "GIZ Headquarters Training Unit",
     location: "Eschborn, Germany",
     category: "Executive & International Training",
-    logo: "/images/logo-giz.svg",
+    logo: "/logos/logo-giz.svg",
     logoAlt: "GIZ logo",
   },
   {
@@ -404,7 +404,7 @@ export const EDUCATION_QUALIFICATIONS = [
     institution: "International Training Centre of the ILO (ITC-ILO)",
     location: "Turin, Italy",
     category: "Executive & International Training",
-    logo: "/images/logo-itcilo.svg",
+    logo: "/logos/logo-itcilo.svg",
     logoAlt: "ITC-ILO logo",
   },
   {
@@ -415,7 +415,7 @@ export const EDUCATION_QUALIFICATIONS = [
     institution: "DITSL, University of Kassel",
     location: "Witzenhausen, Germany",
     category: "Executive & International Training",
-    logo: "/images/logo-kassel.svg",
+    logo: "/logos/logo-kassel.svg",
     logoAlt: "University of Kassel logo",
   },
   {
@@ -444,7 +444,7 @@ export const EDUCATION_QUALIFICATIONS = [
     institution: "GTC London",
     location: "London, United Kingdom",
     category: "Executive & International Training",
-    logo: "/images/logo-gtc-london.png",
+    logo: "/logos/logo-gtc-london.png",
     logoAlt: "GTC London logo",
   },
 ];
@@ -456,7 +456,7 @@ export const PROFESSIONAL_AFFILIATIONS = [
     period: "March 2019 – Present",
     description:
       "Professional body uniting trained agribusiness leaders and sector specialists advancing ethical, competitive agribusiness practice across Nigeria.",
-    logo: "/images/logo-iamn.png",
+    logo: "/logos/logo-iamn.png",
     logoAlt: "IAMN logo",
   },
   {
@@ -466,7 +466,7 @@ export const PROFESSIONAL_AFFILIATIONS = [
     period: "2018 – Present",
     description:
       "Actively contributes industry insight and executive mentorship to emerging agribusiness founders and senior managers enrolled in Pan-Atlantic University's flagship AgMP.",
-    logo: "/images/logo-lbs.png",
+    logo: "/logos/logo-lbs.png",
     logoAlt: "Lagos Business School logo",
   },
   {
@@ -476,7 +476,7 @@ export const PROFESSIONAL_AFFILIATIONS = [
     period: "November 2025 – Present",
     description:
       "Registered professional society advancing horticultural science, safe produce practices, and post-harvest excellence across Nigeria; a member society of the International Society for Horticultural Science (ISHS).",
-    logo: "/images/logo-fhsn.png",
+    logo: "/logos/logo-fhsn.png",
     logoAlt: "Horticultural Society of Nigeria logo",
   },
   {
@@ -802,7 +802,7 @@ export const FLAGSHIP_PROJECTS = [
 export const INSTITUTIONAL_COLLABORATIONS = [
   {
     name: "Lagos Business School, Pan-Atlantic University",
-    logo: "/images/logo-lbs.png",
+    logo: "/logos/logo-lbs.png",
     logoAlt: "Lagos Business School logo",
   },
   {
@@ -812,84 +812,84 @@ export const INSTITUTIONAL_COLLABORATIONS = [
   },
   {
     name: "UK FCDO (formerly DFID)",
-    logo: "/images/logo-fcdo.png",
+    logo: "/logos/logo-fcdo.png",
     logoAlt: "UK FCDO logo",
     note: "Download from UK Government Brand Portal: https://www.brand.gov.uk/department/foreign-commonwealth-development-office/",
   },
   {
     name: "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)",
-    logo: "/images/logo-giz.svg",
+    logo: "/logos/logo-giz.svg",
     logoAlt: "GIZ logo",
   },
   {
     name: "International Institute of Tropical Agriculture (IITA)",
-    logo: "/images/logo-iita.png",
+    logo: "/logos/logo-iita.png",
     logoAlt: "IITA logo",
   },
   {
     name: "International Labour Organization (ILO)",
-    logo: "/images/logo-ilo.png",
+    logo: "/logos/logo-ilo.svg",
     logoAlt: "ILO logo",
     note: "Permission required from brand@ilo.org",
   },
   {
     name: "Government of the Netherlands",
-    logo: "/images/logo-netherlands.png",
+    logo: "/logos/logo-netherlands.svg",
     logoAlt: "Government of the Netherlands logo",
   },
   {
     name: "Royal Danish Government",
-    logo: "/images/logo-denmark.png",
+    logo: "/logos/logo-denmark.webp",
     logoAlt: "Royal Danish Government logo",
   },
   {
     name: "Heifer International",
-    logo: "/images/logo-heifer.png",
+    logo: "/logos/logo-heifer.svg",
     logoAlt: "Heifer International logo",
   },
   {
     name: "TechnoServe",
-    logo: "/images/logo-technoserve.png",
+    logo: "/logos/logo-technoserve.png",
     logoAlt: "TechnoServe logo",
   },
   {
     name: "International Fertilizer Development Center (IFDC)",
-    logo: "/images/logo-ifdc.png",
+    logo: "/logos/logo-ifdc.png",
     logoAlt: "IFDC logo",
   },
   {
     name: "Global Alliance for Improved Nutrition (GAIN)",
-    logo: "/images/logo-gain.png",
+    logo: "/logos/logo-gain.svg",
     logoAlt: "GAIN logo",
   },
   {
     name: "Pyxera Global",
-    logo: "/images/logo-pyxera.png",
+    logo: "/logos/logo-pyxera.svg",
     logoAlt: "Pyxera Global logo",
   },
   {
     name: "AFOS Foundation",
-    logo: "/images/logo-afos.png",
+    logo: "/logos/logo-afos.png",
     logoAlt: "AFOS Foundation logo",
   },
   {
     name: "GBfoods",
-    logo: "/images/logo-gbfoods.png",
+    logo: "/logos/logo-gbfoods.jpg",
     logoAlt: "GBfoods logo",
   },
   {
     name: "Augmentum Advisory",
-    logo: "/images/logo-augmentum.png",
+    logo: "/logos/logo-augmentum.svg",
     logoAlt: "Augmentum Advisory logo",
   },
   {
     name: "Coffey International",
-    logo: "/images/logo-coffey.png",
+    logo: "/logos/logo-coffey.png",
     logoAlt: "Coffey International logo",
   },
   {
     name: "Institute of Agribusiness Management Nigeria (IAMN)",
-    logo: "/images/logo-iamn.png",
+    logo: "/logos/logo-iamn.png",
     logoAlt: "IAMN logo",
   },
 ];
