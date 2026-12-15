@@ -34,10 +34,8 @@ const GALLERY_SECTIONS = [
  * filtering, search, and lightbox functionality.
  */
 export function GalleryPage() {
-  const [searchParams] = useSearchParams();
-  const [selectedCategory, setSelectedCategory] = useState(
-    searchParams.get("section") || "all",
-  );
+  const [searchParams, setSearchParams] = useSearchParams();
+  const selectedCategory = searchParams.get("section") || "all";
   const [searchQuery, setSearchQuery] = useState("");
   const [lightboxIndex, setLightboxIndex] = useState(null);
   const projectFilter = searchParams.get("project");
@@ -97,6 +95,15 @@ export function GalleryPage() {
     setLightboxIndex(index);
   };
 
+  // Category pills own the URL: picking a section clears any ?project=
+  // deep-link so the two filters never conflict, and "All" drops the param.
+  const handleCategorySelect = (id) => {
+    const next = new URLSearchParams();
+    if (id !== "all") next.set("section", id);
+    setSearchParams(next);
+    setSearchQuery("");
+  };
+
   return (
     <>
       <SeoHead
@@ -154,11 +161,22 @@ export function GalleryPage() {
                         className="position-relative"
                         style={{ aspectRatio: "16 / 10" }}
                       >
-                        <img
-                          src={leadImage.src}
-                          alt={leadImage.alt}
-                          className="w-100 h-100 object-fit-cover"
-                        />
+                        {leadImage.src ? (
+                          <img
+                            src={leadImage.src}
+                            alt={leadImage.alt}
+                            className="w-100 h-100 object-fit-cover"
+                          />
+                        ) : (
+                          <div
+                            className="w-100 h-100 d-flex align-items-center justify-content-center p-4 text-center"
+                            style={{ background: "var(--bg-subtle)", color: "var(--ink-muted)" }}
+                            role="img"
+                            aria-label={leadImage.alt}
+                          >
+                            {leadImage.alt}
+                          </div>
+                        )}
                         <span
                           className="badge bg-dark bg-opacity-75 text-white position-absolute top-0 end-0 m-2"
                           style={{ fontSize: "0.7rem" }}
@@ -193,11 +211,22 @@ export function GalleryPage() {
                         className="position-relative"
                         style={{ aspectRatio: "16 / 9" }}
                       >
-                        <img
-                          src={secondImage.src}
-                          alt={secondImage.alt}
-                          className="w-100 h-100 object-fit-cover"
-                        />
+                        {secondImage.src ? (
+                          <img
+                            src={secondImage.src}
+                            alt={secondImage.alt}
+                            className="w-100 h-100 object-fit-cover"
+                          />
+                        ) : (
+                          <div
+                            className="w-100 h-100 d-flex align-items-center justify-content-center p-4 text-center"
+                            style={{ background: "var(--bg-subtle)", color: "var(--ink-muted)" }}
+                            role="img"
+                            aria-label={secondImage.alt}
+                          >
+                            {secondImage.alt}
+                          </div>
+                        )}
                       </div>
                       <div className="p-3">
                         <span className="small fw-semibold text-uppercase" style={{ color: "var(--color-emerald-accessible)", letterSpacing: "0.08em" }}>
@@ -226,12 +255,23 @@ export function GalleryPage() {
                           className="position-relative"
                           style={{ aspectRatio: "4 / 3" }}
                         >
-                          <img
-                            src={image.src}
-                            alt={image.alt}
-                            className="w-100 h-100 object-fit-cover"
-                            loading="lazy"
-                          />
+                          {image.src ? (
+                            <img
+                              src={image.src}
+                              alt={image.alt}
+                              className="w-100 h-100 object-fit-cover"
+                              loading="lazy"
+                            />
+                          ) : (
+                            <div
+                              className="w-100 h-100 d-flex align-items-center justify-content-center p-3 text-center"
+                              style={{ background: "var(--bg-subtle)", color: "var(--ink-muted)", fontSize: "0.8rem" }}
+                              role="img"
+                              aria-label={image.alt}
+                            >
+                              {image.alt}
+                            </div>
+                          )}
                         </div>
                         <div className="p-3">
                           <span className="small fw-semibold text-uppercase" style={{ color: "var(--color-emerald-accessible)", letterSpacing: "0.06em" }}>
@@ -265,7 +305,7 @@ export function GalleryPage() {
                           ? "btn-executive btn-executive-primary"
                           : "btn-outline"
                       }`}
-                      onClick={() => setSelectedCategory(cat.id)}
+                      onClick={() => handleCategorySelect(cat.id)}
                       aria-pressed={selectedCategory === cat.id}
                     >
                       {cat.label}
