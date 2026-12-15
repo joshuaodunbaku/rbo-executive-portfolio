@@ -5,27 +5,20 @@ import { Reveal } from "../components/Reveal";
 import { ExecutiveCtaBand } from "../components/ExecutiveCtaBand";
 import { LightboxModal } from "../components/LightboxGallery";
 import { CaptionWithNotes } from "../components/CaptionWithNotes";
+import { FLAGSHIP_PROJECTS } from "../data/executiveData";
 import {
-  FLAGSHIP_PROJECTS,
-  LIGHTBOX_GALLERY,
-  PROJECT_GALLERY,
-  MEDIA_GALLERY,
-  AWARDS_GALLERY,
-  CERTIFICATES_GALLERY,
-} from "../data/executiveData";
+  GALLERY_CATEGORIES,
+  VISUAL_RESOURCES,
+} from "../data/visualResources";
+import {
+  normalizeCategoryId,
+  filterResources,
+  sortResourcesByPriority,
+} from "../data/gallerySelectors";
 
 const GALLERY_SECTIONS = [
   { id: "all", label: "All Images" },
-  { id: "projects", label: "Verified Projects" },
-  { id: "tomato", label: "Fresh Produce & Tomato" },
-  { id: "postharvest", label: "Post-Harvest & Crates" },
-  { id: "fieldwork", label: "Fieldwork & Engagement" },
-  { id: "livestock", label: "Livestock & Value Chains" },
-  { id: "greenport", label: "Greenport Nigeria" },
-  { id: "nadih", label: "NADIH & Forums" },
-  { id: "media", label: "Speaking, Broadcast & Recognition" },
-  { id: "awards", label: "Awards & Milestones" },
-  { id: "publications", label: "Publications & Resources" },
+  ...GALLERY_CATEGORIES,
 ];
 
 /**
@@ -35,7 +28,7 @@ const GALLERY_SECTIONS = [
  */
 export function GalleryPage() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const selectedCategory = searchParams.get("section") || "all";
+  const selectedCategory = normalizeCategoryId(searchParams.get("section"));
   const [searchQuery, setSearchQuery] = useState("");
   const [lightboxIndex, setLightboxIndex] = useState(null);
   const projectFilter = searchParams.get("project");
@@ -43,7 +36,9 @@ export function GalleryPage() {
     ? FLAGSHIP_PROJECTS.find((p) => p.id === projectFilter)
     : null;
 
-  const featuredImages = LIGHTBOX_GALLERY.filter((img) => img.featured);
+  const featuredImages = sortResourcesByPriority(
+    VISUAL_RESOURCES.filter((img) => img.featured),
+  );
   const [leadImage, secondImage, ...restFeatured] = featuredImages;
 
   const openFeaturedLightbox = (image) => {
@@ -51,45 +46,20 @@ export function GalleryPage() {
     openLightbox(idx >= 0 ? idx : 0);
   };
 
-  // Combine all gallery collections
-  const allImages = useMemo(() => {
-    let combined = [
-      ...LIGHTBOX_GALLERY.map((img) => ({ ...img, collection: "main" })),
-      ...PROJECT_GALLERY.map((img) => ({ ...img, collection: "projects" })),
-      ...MEDIA_GALLERY.map((img) => ({ ...img, collection: "media" })),
-      ...AWARDS_GALLERY.map((img) => ({ ...img, collection: "awards" })),
-      ...CERTIFICATES_GALLERY.map((img) => ({ ...img, collection: "certificates" })),
-    ];
-
-    // Section filter (spec-aligned categories)
-    if (selectedCategory !== "all") {
-      combined = combined.filter((img) => img.section === selectedCategory);
-    }
-
-    // Deep-link filter: /gallery?project=<id> shows only that project's images
-    if (projectFilter) {
-      combined = combined.filter((img) => img.relatedProject === projectFilter);
-    }
-
-    // Filter by search query
-    const normalizedQuery = searchQuery.trim().toLowerCase();
-    if (normalizedQuery) {
-      combined = combined.filter(
-        (img) =>
-          img.title.toLowerCase().includes(normalizedQuery) ||
-          img.caption.toLowerCase().includes(normalizedQuery) ||
-          img.category.toLowerCase().includes(normalizedQuery) ||
-          (img.tags && img.tags.some((tag) => tag.toLowerCase().includes(normalizedQuery)))
-      );
-    }
-
-    // Sort by date (newest first)
-    return combined.sort((a, b) => {
-      const dateA = parseInt(a.date) || 0;
-      const dateB = parseInt(b.date) || 0;
-      return dateB - dateA;
-    });
-  }, [selectedCategory, searchQuery, projectFilter]);
+  // Canonical collection filtered by category, project deep-link,
+  // keyword search (incl. linked projects/roles/media) and sorted by
+  // source-link priority — all derived, no duplicated state.
+  const allImages = useMemo(
+    () =>
+      filterResources({
+        // A ?project= deep-link shows the project's full evidence set,
+        // so it takes precedence over any stale ?section= param.
+        categoryId: projectFilter ? "all" : selectedCategory,
+        projectId: projectFilter,
+        query: searchQuery,
+      }),
+    [selectedCategory, searchQuery, projectFilter],
+  );
 
   const openLightbox = (index) => {
     setLightboxIndex(index);
@@ -441,7 +411,7 @@ export function GalleryPage() {
                               {image.location}
                             </span>
                           )}
-                          {image.mediaType === "video" && (
+                          {image.resourceType === "video" && (
                             <span
                               className="badge"
                               style={{
@@ -498,7 +468,7 @@ export function GalleryPage() {
                             style={{ color: "var(--color-emerald-accessible)" }}
                           >
                             <span>
-                              {image.mediaType === "video"
+                              {image.resourceType === "video"
                                 ? "Watch Video"
                                 : "Original Source"}
                             </span>

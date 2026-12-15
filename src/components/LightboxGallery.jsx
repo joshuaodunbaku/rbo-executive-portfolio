@@ -159,7 +159,8 @@ export function LightboxModal({ images, activeIndex, onClose, onSelectIndex }) {
                     style={{ color: "var(--color-emerald)" }}
                   >
                     <i className="bi bi-box-arrow-up-right me-1" aria-hidden="true" />
-                    {currentImage.mediaType === "video"
+                    {(currentImage.resourceType === "video" ||
+                      currentImage.mediaType === "video")
                       ? "Watch original video"
                       : "View original source"}
                   </a>
