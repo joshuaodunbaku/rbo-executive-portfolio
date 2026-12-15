@@ -3,10 +3,8 @@ import { Link } from "react-router-dom";
 import { SeoHead } from "../components/SeoHead";
 import { Reveal } from "../components/Reveal";
 import { ExecutiveCtaBand } from "../components/ExecutiveCtaBand";
-import { LightboxModal } from "../components/LightboxGallery";
 import {
   HONOURS_AWARDS,
-  LIGHTBOX_GALLERY,
   PUBLIC_MEDIA_APPEARANCES,
 } from "../data/executiveData";
 
@@ -82,7 +80,6 @@ function VideoFacade({ embedUrl, thumbnail, thumbnailAlt, title }) {
  */
 export function MediaRecognitionPage() {
   const [selectedType, setSelectedType] = useState("All");
-  const [lightboxIndex, setLightboxIndex] = useState(null);
 
   const filteredAppearances =
     selectedType === "All"
@@ -91,11 +88,6 @@ export function MediaRecognitionPage() {
 
   const featuredMedia = PUBLIC_MEDIA_APPEARANCES.filter((m) => m.featured);
   const [primaryMedia, embedMedia, ...supportingMedia] = featuredMedia;
-
-  const openGalleryBySrc = (src) => {
-    const idx = LIGHTBOX_GALLERY.findIndex((g) => g.src === src);
-    setLightboxIndex(idx >= 0 ? idx : 0);
-  };
 
   return (
     <>
@@ -421,30 +413,20 @@ export function MediaRecognitionPage() {
             <div className="editorial-card-static p-4 p-lg-5">
               <div className="row g-4 align-items-center">
                 <div className="col-lg-5">
-                  <div
-                    className="media-frame media-frame-interactive"
-                    style={{ aspectRatio: "16 / 10" }}
-                    role="button"
-                    tabIndex={0}
-                    onClick={() =>
-                      openGalleryBySrc("/images/media-broadcast-studio.jpg")
-                    }
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault();
-                        openGalleryBySrc("/images/media-broadcast-studio.jpg");
-                      }
-                    }}
-                    aria-label="Inspect broadcast studio imagery in lightbox"
+                  <Link
+                    to="/gallery?section=media"
+                    className="media-frame media-frame-interactive d-block"
+                    style={{ aspectRatio: "16 / 10", textDecoration: "none" }}
+                    aria-label="Browse broadcast and media photos in the gallery"
                   >
                     <img
                       src="/images/media-broadcast-studio.jpg"
                       alt="A man seated in a television studio during an interview."
                     />
                     <span className="media-zoom-hint" aria-hidden="true">
-                      <i className="bi bi-arrows-fullscreen" />
+                      <i className="bi bi-images" />
                     </span>
-                  </div>
+                  </Link>
                 </div>
                 <div className="col-lg-7">
                   <span className="editorial-eyebrow">
@@ -678,12 +660,6 @@ export function MediaRecognitionPage() {
         description="Use the contact page to get in touch about a media or event enquiry."
       />
 
-      <LightboxModal
-        images={LIGHTBOX_GALLERY}
-        activeIndex={lightboxIndex}
-        onClose={() => setLightboxIndex(null)}
-        onSelectIndex={setLightboxIndex}
-      />
     </>
   );
 }
