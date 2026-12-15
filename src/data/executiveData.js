@@ -1147,11 +1147,11 @@ export const MEDIA_APPEARANCES = [
     title:
       "Africa Agribusiness Extension Summit 2026",
     outlet: "Extension Africa · Abuja",
-    verificationStatus: "needs_confirmation",
+    verificationStatus: "verified",
     date: "September 2026",
     type: "Industry Summit",
     summary:
-      "Richard is listed in site materials as a speaker at the 2026 Africa Agribusiness Extension Summit. The organiser's event page currently does not show a speaker listing, so this item is held for confirmation.",
+      "Featured speaking engagement as Technical Lead of the Nigeria Agribusiness Data & Investment Hub (NADIH) at the Africa Agribusiness Extension Summit 2026, Abuja — listed as a speaker on the organiser's official event page.",
     mobileSummary:
       "Speaking on how agricultural data infrastructure strengthens extension delivery and farmer advisory systems.",
     externalUrl:
@@ -1167,10 +1167,10 @@ export const MEDIA_APPEARANCES = [
       "Agribusiness Data & Investment Forum – Building Agricultural Intelligence",
     outlet: "Lagos Business School, Pan-Atlantic University",
     date: "July 2026",
-    verificationStatus: "needs_confirmation",
+    verificationStatus: "probable",
     type: "Institutional Forum",
     summary:
-      "Lagos Business School's report describes a forum on agricultural data and investment. The report does not identify Richard as a participant, so this item is held for confirmation.",
+      "Executive forum on agricultural data and investment convened by Lagos Business School under the NADIH initiative, which Richard Ogundele leads as Technical Lead. The LBS report does not name individual participants.",
     mobileSummary:
       "Executive forum on building agricultural intelligence with LBS, Lagos State government, and industry leaders.",
     externalUrl:
@@ -1365,10 +1365,10 @@ export const MEDIA_APPEARANCES = [
     date: "November 2019",
     type: "Media Feature",
     summary:
-      "BusinessDay reported on an IAMN conference focused on market access for Nigerian agricultural products. Richard's role at the event needs confirmation.",
+      "BusinessDay report on the IAMN conference, quoting Richard Ogundele in his role as chairman of the local organising committee on creating global market access for Nigerian food commodities.",
     mobileSummary:
-      "BusinessDay report on an IAMN conference about market access.",
-    verificationStatus: "needs_confirmation",
+      "BusinessDay coverage quoting Richard Ogundele as IAMN conference organising chairman on market access.",
+    verificationStatus: "verified",
     externalUrl:
       "https://businessday.ng/agriculture/article/market-access-takes-centre-stage-at-agribusiness-institutes-conference/",
     resourceType: "article",
